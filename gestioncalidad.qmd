@@ -1,9 +1,84 @@
 ---
 text: Gestión de la calidad
 ---
-# Gestión de la calidad
+# Servicios
+
+## Gestión de la calidad
 
 **El principio TQM se reconoce en la biblioteca:**
+
+## Auditoría TQM: Evidencias vs. Brechas en la Biblioteca
+
+```{mermaid}
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 30, 'rankSpacing': 50}}}%%
+flowchart LR
+  subgraph SI ["✅ Principios TQM Reconocidos<br/>&nbsp;"]
+    direction TB
+    A1["<br/><b>Mejora Continua PDCA</b><br/>Memorias e informes periódicos<br/>para auditar y planificar<br/>&nbsp;"]
+    A2["<br/><b>Enfoque al Usuario</b><br/>Adaptación a Comunicación, Doc. y Odontología<br/>Biblioguías y clasificación <i>ad hoc</i><br/>&nbsp;"]
+    A3["<br/><b>Gestión por Procesos</b><br/>Flujos interconectados: Granatensis,<br/>préstamos y espacio Bibliomaker<br/>&nbsp;"]
+  end
+
+  subgraph NO ["⚠️ Brechas TQM No Reconocidas<br/>&nbsp;"]
+    direction TB
+    B1["<br/><b>Déficit de Indicadores</b><br/>Falta de métricas objetivas de rendimiento<br/>y satisfacción en uso del catálogo<br/>&nbsp;"]
+    B2["<br/><b>Control Externo Ausente</b><br/>Sin mecanismos de control de calidad<br/>ni SLAs con proveedores externos<br/>&nbsp;"]
+  end
+
+  SI <-->|Diagnóstico de Madurez| NO
+
+  style SI fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style NO fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
+  style A1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style A2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style A3 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style B1 fill:#ffffff,stroke:#fab6b6,stroke-width:1px
+  style B2 fill:#ffffff,stroke:#fab6b6,stroke-width:1px
+```
+
+| Pilar TQM | Estado | Evidencia / Diagnóstico en la Biblioteca |
+| :--- | :---: | :--- |
+| **Mejora Continua (Ciclo PDCA)** | Sí | Elaboración formal de memorias e informes periódicos para auditar recursos, revisar el funcionamiento y planificar mantenimiento/actualizaciones. |
+| **Orientación al Usuario** | Sí | Servicios adaptados a **Comunicación y Documentación** y **Odontología** (colecciones especializadas, biblioguías, bibliografía recomendada y clasificación *ad hoc*). |
+| **Enfoque basado en Procesos** | Sí | Flujos de trabajo estructurados e interconectados: ensamblaje en **Granatensis**, gestión de préstamos y espacios tecnológicos (**Bibliomaker**). |
+| **Toma de Decisiones basada en Datos** | No | Decisiones apoyadas en descripciones de infraestructura; faltan datos objetivos sobre rendimiento del servicio y satisfacción en consulta del catálogo. |
+| **Gestión de Relaciones (Proveedores)** | No | No se documentan mecanismos formales de control de calidad ni **Acuerdos de Nivel de Servicio (SLA)** con proveedores externos. |
+
+---
+
+## Evaluación de las Dimensiones de Calidad de la Información
+
+```{mermaid}
+flowchart TD
+  D[Dimensiones de Calidad] --> OK[Con Respaldo Empírico ✅]
+  D --> GAP[Brecha Crítica ❌]
+
+  OK --> D1[<b>Intrínseca</b><br/>Datos exactos infraestructura]
+  OK --> D2[<b>Contextual</b><br/>Adecuación docente/investigadora]
+  OK --> D3[<b>Representacional</b><br/>CDU, alfabético y Ad Hoc]
+  OK --> D5[<b>Percibida</b><br/>Encuestas LibQual+]
+
+  GAP --> D4[<b>Accesibilidad Técnica</b><br/>Sin métricas de velocidad, servidores o seguridad]
+
+  style OK fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style GAP fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+```
+
+| Dimensión | Respaldo Real | Evidencia / Datos Concretos |
+| :--- | :---: | :--- |
+| **Calidad intrínseca** | Sí | Ficha oficial con datos exactos y objetivos: **489 m²** de superficie, **170 puestos** de consulta y **63 ordenadores** de trabajo. |
+| **Calidad contextual** | Sí | Ficha oficial y Biblioguías con selección temática ajustada a las necesidades docentes e investigadoras de **Comunicación, Documentación y Odontología**. |
+| **Calidad representacional** | Sí | Ficha oficial con descripción estandarizada del acervo: **CDU**, orden alfabético para revistas y sistema **Ad Hoc** para Odontología. |
+| **Calidad percibida** | Sí | Medición sistemática de expectativas y percepción mediante el modelo **LibQual+**. |
+| **Calidad de accesibilidad** | No | **Punto ciego:** Inexistencia de registros objetivos sobre facilidad/velocidad de acceso técnico al catálogo, disponibilidad de servidores o métricas de seguridad. |
+
+::: {.callout-warning appearance="simple"}
+## Conclusión Clave para la Toma de Decisiones
+Mientras las dimensiones **intrínseca, contextual y representacional** están sólidamente documentadas, la **calidad de accesibilidad** representa la principal vulnerabilidad del sistema por ausencia de monitorización técnica y métricas de experiencia de usuario en el entorno digital.
+:::
+
+
+### Información Básica
 
 - Precisamente el principio de esforzarse por la mejora continua (el ciclo PDCA de Deming): algo que me llamó la atención en una de mis primeras visitas al sitio web de la biblioteca es la práctica formal de preparar memorias e informes periódicos que permiten auditar los recursos, revisar el funcionamiento del centro, así como planificar acciones de mantenimiento o actualización.
 
@@ -28,3 +103,4 @@ text: Gestión de la calidad
 | **Calidad percibida** | sí | Se mide utilizando el modelo LibQual+, como se sugirió en clase. |
 
 - La calidad de la accesibilidad carece de datos reales o indicadores objetivos. A diferencia de la calidad intrínseca, contextual y representacional, existe una falta de información sobre la accesibilidad técnica y la experiencia del usuario en este campo específico.
+

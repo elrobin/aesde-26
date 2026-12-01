@@ -4,65 +4,91 @@ text: Flujos de trabajo
 
 # **Parte 1. Caracterización de flujos y servicios por nivel**
 
+## Modelo de Análisis: De la Infraestructura al Impacto
+
 ```{mermaid}
 flowchart LR
-  A[Nivel técnico] --> B[Nivel semántico] --> C[Nivel efectivo]
+  subgraph N1 [1. Nivel Técnico]
+    direction TB
+    T1[Infraestructura y Equipos]
+    T2[Ordenación Física y Software]
+  end
+
+  subgraph N2 [2. Nivel Semántico]
+    direction TB
+    S1[Lenguaje Documental / CDU]
+    S2[Claridad de Normas y Avisos]
+  end
+
+  subgraph N3 [3. Nivel Efectivo]
+    direction TB
+    E1[Autonomía y Uso Real]
+    E2[Satisfacción y Retorno]
+  end
+
+  N1 -->|Soporta| N2 -->|Condiciona| N3
+
+  N1 -.->|Mide| D1([System Quality])
+  N2 -.->|Mide| D2([Information Quality])
+  N3 -.->|Mide| D3([Use & User Satisfaction])
+
+  style N1 fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style N2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style N3 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
 ```
 
-#### **Flujo 1. Localización y acceso a los documentos en las estanterías**
+---
 
-- **Nivel técnico.** Tendría que fallar la ubicación física del documento: tejuelos o signaturas deteriorados o ilegibles, libros mal colocados o falta de señalización. Al ser un fondo en acceso libre, un ejemplar mal ubicado equivale a un ejemplar perdido.
+## Bloque A: Flujos del Espacio Físico y Colección
 
-- **Nivel semántico.** Aunque el documento esté en su sitio, el usuario puede no interpretar la organización. Conviven dos lógicas de clasificación (CDU y la clasificación propia de Odontología), y las revistas se ordenan por título y no por materia. Un estudiante puede no entender por qué lo que busca no está donde espera.
+```{mermaid}
+flowchart TD
+  U((Usuario en Sala)) --> F1[Flujo 1: Estanterías]
+  U --> F2[Flujo 2: Puestos y TIC]
+  
+  F1 --> R1{¿Encuentra y entiende?}
+  F2 --> R2{¿Funciona y respeta?}
+  
+  R1 -->|No| M[Derivación al Mostrador]
+  R2 -->|No| A[Abandono de la Sala]
+```
 
-- **Nivel efectivo.** De este flujo depende la decisión del usuario de buscar por sí mismo, pedir ayuda en el mostrador o abandonar la búsqueda, y también que vuelva a utilizar la colección.
+| Flujo de Trabajo | Nivel Técnico (Fallo Físico/TIC) | Nivel Semántico (Fallo de Comprensión) | Nivel Efectivo (Impacto Conductual) |
+| :--- | :--- | :--- | :--- |
+| **1. Localización y acceso en estanterías** *(Acceso libre)* | Tejuelos/signaturas deteriorados o ilegibles, falta de señalización o libros mal colocados (= ejemplar perdido). | Convivencia de **CDU + Clasificación propia de Odontología**; revistas ordenadas por título y no por materia. | Decisión de buscar por sí mismo, pedir ayuda en mostrador o abandonar la búsqueda y retorno a la colección. |
+| **2. Uso de sala, puestos y ordenadores** | Ordenadores averiados, caída de red/Wi-Fi, falta de enchufes o fallos de impresión (crítico en exámenes). | Sesiones que caducan sin aviso claro; normas de silencio o reserva ambiguas; carteles sin distinguir zonas de estudio/consulta. | Permanencia en la biblioteca para estudiar vs. abandono, cumplimiento de normas y satisfacción general. |
 
-#### **Flujo 2. Uso de la sala, los puestos de consulta y los ordenadores**
+---
 
-- **Nivel técnico.** Tendría que fallar el equipamiento o la infraestructura: ordenadores averiados, caída de la red o del wifi, falta de enchufes o problemas de impresión. En época de exámenes, una avería afecta a muchos usuarios a la vez.
+## Bloque B: Flujos de Sistemas, Préstamo y Mediación
 
-- **Nivel semántico.** El servicio funciona, pero las normas y los avisos no se entienden: sesiones de ordenador que caducan sin aviso claro, normas de silencio o de reserva de puesto ambiguas, o carteles que no distinguen las zonas de estudio y de consulta.
+```{mermaid}
+flowchart LR
+  OPAC[Flujo 4: Catálogo] -->|Localiza| PREST[Flujo 5: Préstamo]
+  MOST[Flujo 3: Mostrador] -->|Orienta| OPAC
+  FORM[Flujo 6: Formación] -->|Capacita| OPAC
+  
+  PREST --> RES((Cumplimiento Plazos))
+  MOST --> CONF((Confianza Usuario))
+  FORM --> COMP((Competencia Info.))
+```
 
-- **Nivel efectivo.** Depende del comportamiento del estudiante: si permanece en la biblioteca para estudiar o se marcha a otro lugar, y si respeta las normas de convivencia. El nivel de uso y de satisfacción depende de que el servicio funcione y se comprenda.
+| Flujo de Trabajo | Nivel Técnico (Disponibilidad/Sistema) | Nivel Semántico (Lenguaje/Interfaz) | Nivel Efectivo (Resultado Final) |
+| :--- | :--- | :--- | :--- |
+| **3. Atención y orientación en mostrador** | Plantilla reducida (**1 jefa + 4 técnicos**); una ausencia deja el mostrador descubierto. Fallos en teléfono, correo o info de horarios. | Vocabulario técnico interno (*"periódicas"*, *"fondo de Odontología"*, signatura CDU) o info publicada distinta a la práctica. | Confianza en el personal, recurrencia al preguntar y uso del resto de servicios (condiciona conducta futura). |
+| **4. Consulta del catálogo en línea** | Caída del sitio web que impide acceder al catálogo. | Códigos, abreviaturas y términos de indexación demasiado técnicos que perjudican la búsqueda. | Comprensión de la información, localización del libro y solicitud efectiva. |
+| **5. Préstamo de libros en mostrador** | Fallo del lector de códigos de barras o del sistema informático que impide registrar el préstamo. | Resguardo impreso incompleto (obliga a volver al mostrador para confirmar el plazo verbalmente). | Comprensión del plazo de devolución, cumplimiento a tiempo y evitación de multas. |
+| **6. Formación de usuarios** | Avería del proyector u otros equipos durante la sesión formativa sobre bases de datos. | Formador emplea términos demasiado técnicos sin explicarlos, asumiendo dominio previo del público. | Comprensión de técnicas de búsqueda y aplicación real en los trabajos académicos. |
 
-#### **Flujo 3. Atención y orientación en el mostrador**
-
-- **Nivel técnico.** Tendría que fallar la disponibilidad del servicio: la plantilla es reducida (una jefa de servicio y cuatro técnicos), de modo que una ausencia deja el mostrador sin cubrir. También pueden fallar los medios de contacto (teléfono, correo) o la información sobre horarios.
-
-- **Nivel semántico.** El personal responde, pero el usuario no entiende la respuesta si se usa vocabulario propio de la biblioteca ("está en periódicas", "en el fondo de Odontología", una signatura CDU) o si la información publicada no coincide con lo que ocurre en la práctica.
-
-- **Nivel efectivo.** De la atención depende que el usuario confíe en el personal, vuelva a preguntar y utilice el resto de servicios. Una mala experiencia condiciona su conducta futura.
-
-**Flujo 4: Consulta del catálogo en línea**
-
-• Técnico: El sitio web falla y el usuario no puede acceder al catálogo.
-
-• Semántico: El catálogo funciona, pero presenta códigos o abreviaturas que el usuario no entiende, o términos de indexación demasiado técnicos que el usuario no domina, por lo que su búsqueda se ve perjudicada.
-
-• Efectivo: El usuario encuentra y comprende la información, localiza el libro y consigue solicitarlo.
-
-**Flujo 5: Préstamo de libros en el mostrador**
-
-• Técnico: El lector de códigos de barras o el sistema informático fallan y no se puede registrar el préstamo.
-
-• Semántico: El resguardo no imprime toda la información necesaria, por lo que el usuario vuelve al mostrador para preguntar al bibliotecario responsable y confirmar el plazo.
-
-• Efectivo: El usuario comprende el plazo de devolución, lo cumple y evita multas.
-
-**Flujo 6: Formación de usuarios**
-
-• Técnico: Se imparte una formación sobre bases de datos y el proyector se estropea, lo que dificulta la formación.
-
-• Semántico: El formador utiliza términos demasiado técnicos sin explicarlos, dando por sentado que el público domina el tema tanto como él, lo que dificulta la comprensión.
-
-• Efectivo: Los alumnos comprenden las técnicas de búsqueda y logran aplicarlas en sus trabajos, por lo que la formación ha sido un éxito.
+---
 
 ## Inventario de documentación disponible por dimensión
 
 | Dimensión | Hay datos reales (sí/no) | Fuente |
-|:-----------------------|:----------------------:|:-----------------------|
-| Calidad del Sistema (System Quality) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Normas complementarias (Colegio Máximo / Bibliomaker) |
-| Calidad de la Información (Information Quality) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Criterios de Aceptación de Donaciones y Reglamento de la BUG (NCG158/2) |
-| Calidad del Servicio (Service Quality) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Código Ético de la BUG y Reglamento / Derechos de Personas Usuarias |
-| Uso / Intención de Uso (Use / Intention to Use) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Guía de Préstamo de la BUG y Normas de uso de instalaciones/equipos |
-| Satisfacción del Usuario (User Satisfaction) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (Gestión de Quejas y Sugerencias) |
+| :--- | :---: | :--- |
+| **Calidad del Sistema** *(System Quality)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Normas complementarias (Colegio Máximo / Bibliomaker) |
+| **Calidad de la Información** *(Information Quality)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Criterios de Aceptación de Donaciones y Reglamento de la BUG (NCG158/2) |
+| **Calidad del Servicio** *(Service Quality)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Código Ético de la BUG y Reglamento / Derechos de Personas Usuarias |
+| **Uso / Intención de Uso** *(Use / Intention to Use)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Guía de Préstamo de la BUG y Normas de uso de instalaciones/equipos |
+| **Satisfacción del Usuario** *(User Satisfaction)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (Gestión de Quejas y Sugerencias) |
+  

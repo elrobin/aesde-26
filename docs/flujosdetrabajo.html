@@ -214,6 +214,9 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#parte-1.-caracterización-de-flujos-y-servicios-por-nivel" id="toc-parte-1.-caracterización-de-flujos-y-servicios-por-nivel" class="nav-link active" data-scroll-target="#parte-1.-caracterización-de-flujos-y-servicios-por-nivel"><strong>Parte 1. Caracterización de flujos y servicios por nivel</strong></a>
   <ul class="collapse">
+  <li><a href="#modelo-de-análisis-de-la-infraestructura-al-impacto" id="toc-modelo-de-análisis-de-la-infraestructura-al-impacto" class="nav-link" data-scroll-target="#modelo-de-análisis-de-la-infraestructura-al-impacto">Modelo de Análisis: De la Infraestructura al Impacto</a></li>
+  <li><a href="#bloque-a-flujos-del-espacio-físico-y-colección" id="toc-bloque-a-flujos-del-espacio-físico-y-colección" class="nav-link" data-scroll-target="#bloque-a-flujos-del-espacio-físico-y-colección">Bloque A: Flujos del Espacio Físico y Colección</a></li>
+  <li><a href="#bloque-b-flujos-de-sistemas-préstamo-y-mediación" id="toc-bloque-b-flujos-de-sistemas-préstamo-y-mediación" class="nav-link" data-scroll-target="#bloque-b-flujos-de-sistemas-préstamo-y-mediación">Bloque B: Flujos de Sistemas, Préstamo y Mediación</a></li>
   <li><a href="#inventario-de-documentación-disponible-por-dimensión" id="toc-inventario-de-documentación-disponible-por-dimensión" class="nav-link" data-scroll-target="#inventario-de-documentación-disponible-por-dimensión">Inventario de documentación disponible por dimensión</a></li>
   </ul></li>
   </ul>
@@ -227,62 +230,175 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="parte-1.-caracterización-de-flujos-y-servicios-por-nivel" class="level1">
 <h1><strong>Parte 1. Caracterización de flujos y servicios por nivel</strong></h1>
+<section id="modelo-de-análisis-de-la-infraestructura-al-impacto" class="level2">
+<h2 class="anchored" data-anchor-id="modelo-de-análisis-de-la-infraestructura-al-impacto">Modelo de Análisis: De la Infraestructura al Impacto</h2>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
 <pre class="mermaid mermaid-js">flowchart LR
-  A[Nivel técnico] --&gt; B[Nivel semántico] --&gt; C[Nivel efectivo]
+  subgraph N1 [1. Nivel Técnico]
+    direction TB
+    T1[Infraestructura y Equipos]
+    T2[Ordenación Física y Software]
+  end
+
+  subgraph N2 [2. Nivel Semántico]
+    direction TB
+    S1[Lenguaje Documental / CDU]
+    S2[Claridad de Normas y Avisos]
+  end
+
+  subgraph N3 [3. Nivel Efectivo]
+    direction TB
+    E1[Autonomía y Uso Real]
+    E2[Satisfacción y Retorno]
+  end
+
+  N1 --&gt;|Soporta| N2 --&gt;|Condiciona| N3
+
+  N1 -.-&gt;|Mide| D1([System Quality])
+  N2 -.-&gt;|Mide| D2([Information Quality])
+  N3 -.-&gt;|Mide| D3([Use &amp; User Satisfaction])
+
+  style N1 fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style N2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style N3 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
 </pre>
 </div>
 <p></p></figure><p></p>
 </div>
 </div>
 </div>
-<section id="flujo-1.-localización-y-acceso-a-los-documentos-en-las-estanterías" class="level4">
-<h4 class="anchored" data-anchor-id="flujo-1.-localización-y-acceso-a-los-documentos-en-las-estanterías"><strong>Flujo 1. Localización y acceso a los documentos en las estanterías</strong></h4>
-<ul>
-<li><p><strong>Nivel técnico.</strong> Tendría que fallar la ubicación física del documento: tejuelos o signaturas deteriorados o ilegibles, libros mal colocados o falta de señalización. Al ser un fondo en acceso libre, un ejemplar mal ubicado equivale a un ejemplar perdido.</p></li>
-<li><p><strong>Nivel semántico.</strong> Aunque el documento esté en su sitio, el usuario puede no interpretar la organización. Conviven dos lógicas de clasificación (CDU y la clasificación propia de Odontología), y las revistas se ordenan por título y no por materia. Un estudiante puede no entender por qué lo que busca no está donde espera.</p></li>
-<li><p><strong>Nivel efectivo.</strong> De este flujo depende la decisión del usuario de buscar por sí mismo, pedir ayuda en el mostrador o abandonar la búsqueda, y también que vuelva a utilizar la colección.</p></li>
-</ul>
+<hr>
 </section>
-<section id="flujo-2.-uso-de-la-sala-los-puestos-de-consulta-y-los-ordenadores" class="level4">
-<h4 class="anchored" data-anchor-id="flujo-2.-uso-de-la-sala-los-puestos-de-consulta-y-los-ordenadores"><strong>Flujo 2. Uso de la sala, los puestos de consulta y los ordenadores</strong></h4>
-<ul>
-<li><p><strong>Nivel técnico.</strong> Tendría que fallar el equipamiento o la infraestructura: ordenadores averiados, caída de la red o del wifi, falta de enchufes o problemas de impresión. En época de exámenes, una avería afecta a muchos usuarios a la vez.</p></li>
-<li><p><strong>Nivel semántico.</strong> El servicio funciona, pero las normas y los avisos no se entienden: sesiones de ordenador que caducan sin aviso claro, normas de silencio o de reserva de puesto ambiguas, o carteles que no distinguen las zonas de estudio y de consulta.</p></li>
-<li><p><strong>Nivel efectivo.</strong> Depende del comportamiento del estudiante: si permanece en la biblioteca para estudiar o se marcha a otro lugar, y si respeta las normas de convivencia. El nivel de uso y de satisfacción depende de que el servicio funcione y se comprenda.</p></li>
-</ul>
+<section id="bloque-a-flujos-del-espacio-físico-y-colección" class="level2">
+<h2 class="anchored" data-anchor-id="bloque-a-flujos-del-espacio-físico-y-colección">Bloque A: Flujos del Espacio Físico y Colección</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  U((Usuario en Sala)) --&gt; F1[Flujo 1: Estanterías]
+  U --&gt; F2[Flujo 2: Puestos y TIC]
+  
+  F1 --&gt; R1{¿Encuentra y entiende?}
+  F2 --&gt; R2{¿Funciona y respeta?}
+  
+  R1 --&gt;|No| M[Derivación al Mostrador]
+  R2 --&gt;|No| A[Abandono de la Sala]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Flujo de Trabajo</th>
+<th style="text-align: left;">Nivel Técnico (Fallo Físico/TIC)</th>
+<th style="text-align: left;">Nivel Semántico (Fallo de Comprensión)</th>
+<th style="text-align: left;">Nivel Efectivo (Impacto Conductual)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Localización y acceso en estanterías</strong> <em>(Acceso libre)</em></td>
+<td style="text-align: left;">Tejuelos/signaturas deteriorados o ilegibles, falta de señalización o libros mal colocados (= ejemplar perdido).</td>
+<td style="text-align: left;">Convivencia de <strong>CDU + Clasificación propia de Odontología</strong>; revistas ordenadas por título y no por materia.</td>
+<td style="text-align: left;">Decisión de buscar por sí mismo, pedir ayuda en mostrador o abandonar la búsqueda y retorno a la colección.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Uso de sala, puestos y ordenadores</strong></td>
+<td style="text-align: left;">Ordenadores averiados, caída de red/Wi-Fi, falta de enchufes o fallos de impresión (crítico en exámenes).</td>
+<td style="text-align: left;">Sesiones que caducan sin aviso claro; normas de silencio o reserva ambiguas; carteles sin distinguir zonas de estudio/consulta.</td>
+<td style="text-align: left;">Permanencia en la biblioteca para estudiar vs.&nbsp;abandono, cumplimiento de normas y satisfacción general.</td>
+</tr>
+</tbody>
+</table>
+<hr>
 </section>
-<section id="flujo-3.-atención-y-orientación-en-el-mostrador" class="level4">
-<h4 class="anchored" data-anchor-id="flujo-3.-atención-y-orientación-en-el-mostrador"><strong>Flujo 3. Atención y orientación en el mostrador</strong></h4>
-<ul>
-<li><p><strong>Nivel técnico.</strong> Tendría que fallar la disponibilidad del servicio: la plantilla es reducida (una jefa de servicio y cuatro técnicos), de modo que una ausencia deja el mostrador sin cubrir. También pueden fallar los medios de contacto (teléfono, correo) o la información sobre horarios.</p></li>
-<li><p><strong>Nivel semántico.</strong> El personal responde, pero el usuario no entiende la respuesta si se usa vocabulario propio de la biblioteca (“está en periódicas”, “en el fondo de Odontología”, una signatura CDU) o si la información publicada no coincide con lo que ocurre en la práctica.</p></li>
-<li><p><strong>Nivel efectivo.</strong> De la atención depende que el usuario confíe en el personal, vuelva a preguntar y utilice el resto de servicios. Una mala experiencia condiciona su conducta futura.</p></li>
-</ul>
-<p><strong>Flujo 4: Consulta del catálogo en línea</strong></p>
-<p>• Técnico: El sitio web falla y el usuario no puede acceder al catálogo.</p>
-<p>• Semántico: El catálogo funciona, pero presenta códigos o abreviaturas que el usuario no entiende, o términos de indexación demasiado técnicos que el usuario no domina, por lo que su búsqueda se ve perjudicada.</p>
-<p>• Efectivo: El usuario encuentra y comprende la información, localiza el libro y consigue solicitarlo.</p>
-<p><strong>Flujo 5: Préstamo de libros en el mostrador</strong></p>
-<p>• Técnico: El lector de códigos de barras o el sistema informático fallan y no se puede registrar el préstamo.</p>
-<p>• Semántico: El resguardo no imprime toda la información necesaria, por lo que el usuario vuelve al mostrador para preguntar al bibliotecario responsable y confirmar el plazo.</p>
-<p>• Efectivo: El usuario comprende el plazo de devolución, lo cumple y evita multas.</p>
-<p><strong>Flujo 6: Formación de usuarios</strong></p>
-<p>• Técnico: Se imparte una formación sobre bases de datos y el proyector se estropea, lo que dificulta la formación.</p>
-<p>• Semántico: El formador utiliza términos demasiado técnicos sin explicarlos, dando por sentado que el público domina el tema tanto como él, lo que dificulta la comprensión.</p>
-<p>• Efectivo: Los alumnos comprenden las técnicas de búsqueda y logran aplicarlas en sus trabajos, por lo que la formación ha sido un éxito.</p>
+<section id="bloque-b-flujos-de-sistemas-préstamo-y-mediación" class="level2">
+<h2 class="anchored" data-anchor-id="bloque-b-flujos-de-sistemas-préstamo-y-mediación">Bloque B: Flujos de Sistemas, Préstamo y Mediación</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  OPAC[Flujo 4: Catálogo] --&gt;|Localiza| PREST[Flujo 5: Préstamo]
+  MOST[Flujo 3: Mostrador] --&gt;|Orienta| OPAC
+  FORM[Flujo 6: Formación] --&gt;|Capacita| OPAC
+  
+  PREST --&gt; RES((Cumplimiento Plazos))
+  MOST --&gt; CONF((Confianza Usuario))
+  FORM --&gt; COMP((Competencia Info.))
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Flujo de Trabajo</th>
+<th style="text-align: left;">Nivel Técnico (Disponibilidad/Sistema)</th>
+<th style="text-align: left;">Nivel Semántico (Lenguaje/Interfaz)</th>
+<th style="text-align: left;">Nivel Efectivo (Resultado Final)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Atención y orientación en mostrador</strong></td>
+<td style="text-align: left;">Plantilla reducida (<strong>1 jefa + 4 técnicos</strong>); una ausencia deja el mostrador descubierto. Fallos en teléfono, correo o info de horarios.</td>
+<td style="text-align: left;">Vocabulario técnico interno (<em>“periódicas”</em>, <em>“fondo de Odontología”</em>, signatura CDU) o info publicada distinta a la práctica.</td>
+<td style="text-align: left;">Confianza en el personal, recurrencia al preguntar y uso del resto de servicios (condiciona conducta futura).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Consulta del catálogo en línea</strong></td>
+<td style="text-align: left;">Caída del sitio web que impide acceder al catálogo.</td>
+<td style="text-align: left;">Códigos, abreviaturas y términos de indexación demasiado técnicos que perjudican la búsqueda.</td>
+<td style="text-align: left;">Comprensión de la información, localización del libro y solicitud efectiva.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. Préstamo de libros en mostrador</strong></td>
+<td style="text-align: left;">Fallo del lector de códigos de barras o del sistema informático que impide registrar el préstamo.</td>
+<td style="text-align: left;">Resguardo impreso incompleto (obliga a volver al mostrador para confirmar el plazo verbalmente).</td>
+<td style="text-align: left;">Comprensión del plazo de devolución, cumplimiento a tiempo y evitación de multas.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>6. Formación de usuarios</strong></td>
+<td style="text-align: left;">Avería del proyector u otros equipos durante la sesión formativa sobre bases de datos.</td>
+<td style="text-align: left;">Formador emplea términos demasiado técnicos sin explicarlos, asumiendo dominio previo del público.</td>
+<td style="text-align: left;">Comprensión de técnicas de búsqueda y aplicación real en los trabajos académicos.</td>
+</tr>
+</tbody>
+</table>
+<hr>
 </section>
 <section id="inventario-de-documentación-disponible-por-dimensión" class="level2">
 <h2 class="anchored" data-anchor-id="inventario-de-documentación-disponible-por-dimensión">Inventario de documentación disponible por dimensión</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 30%">
+<col style="width: 38%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -293,27 +409,27 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Calidad del Sistema (System Quality)</td>
+<td style="text-align: left;"><strong>Calidad del Sistema</strong> <em>(System Quality)</em></td>
 <td style="text-align: center;">Sí</td>
 <td style="text-align: left;">Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Normas complementarias (Colegio Máximo / Bibliomaker)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Calidad de la Información (Information Quality)</td>
+<td style="text-align: left;"><strong>Calidad de la Información</strong> <em>(Information Quality)</em></td>
 <td style="text-align: center;">Sí</td>
 <td style="text-align: left;">Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Criterios de Aceptación de Donaciones y Reglamento de la BUG (NCG158/2)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Calidad del Servicio (Service Quality)</td>
+<td style="text-align: left;"><strong>Calidad del Servicio</strong> <em>(Service Quality)</em></td>
 <td style="text-align: center;">Sí</td>
 <td style="text-align: left;">Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Código Ético de la BUG y Reglamento / Derechos de Personas Usuarias</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Uso / Intención de Uso (Use / Intention to Use)</td>
+<td style="text-align: left;"><strong>Uso / Intención de Uso</strong> <em>(Use / Intention to Use)</em></td>
 <td style="text-align: center;">Sí</td>
 <td style="text-align: left;">Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Guía de Préstamo de la BUG y Normas de uso de instalaciones/equipos</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Satisfacción del Usuario (User Satisfaction)</td>
+<td style="text-align: left;"><strong>Satisfacción del Usuario</strong> <em>(User Satisfaction)</em></td>
 <td style="text-align: center;">Sí</td>
 <td style="text-align: left;">Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (Gestión de Quejas y Sugerencias)</td>
 </tr>

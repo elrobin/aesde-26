@@ -6,25 +6,30 @@ title: Datos generales
 La Biblioteca del Colegio Máximo forma parte de la Biblioteca Universitaria de la Universidad pública de Granada, y actúa como biblioteca para las dos facultades que comparten el edificio del Colegio Máximo de Cartuja. Su función principal es gestionar y facilitar el acceso a los recursos informativos y documentales necesarios para la docencia, el aprendizaje, la investigación y la gestión universitaria. 
 
 Atiende a todo el mundo, pero se centra en los miembros de la Universidad de Granada, en particular a los que forman parte de ambas facultades, tanto profesores, alumnos e investigadores.
-![Colegio Máximo de Cartuja](https://granadasingular.com/wp-content/uploads/2024/09/118.webp)
+
+![Colegio Máximo de Cartuja](https://granadasingular.com/wp-content/uploads/2024/09/118.webp){fig-align="center"}
 
 ## Ubicación
+
+::: {style="display: flex; justify-content: center;"}
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3178.2939167650275!2d-3.5990852244799414!3d37.19324777213828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd71fd897a9d9d67%3A0x39dd0712996e7c9e!2sBiblioteca%20del%20Colegio%20M%C3%A1ximo%20de%20Cartuja%20de%20la%20Universidad%20de%20Granada!5e0!3m2!1ses!2ses!4v1796746750288!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+:::
 
 ## Servicios que ofrece
 La biblioteca ofrece diferentes servicios
 
-* **Consulta y referencia**: Consulta de libros y otros materiales, con fondos disponibles en acceso libre y de forma remota, aunque solo a personal universitario. Y orientación sobre el uso de la biblioteca, sus recursos y la localización de información, tanto presencial como remota.
+- **Consulta y referencia**: Consulta de libros y otros materiales, con fondos disponibles en acceso libre y de forma remota, aunque solo a personal universitario. Y orientación sobre el uso de la biblioteca, sus recursos y la localización de información, tanto presencial como remota.
 
-* **Prestamo**: Ofrece diferentes prestamos, como el interbibliotecario, pero las exigencia de tiempo y tipo de material cambia según el tipo de usuario.
+- **Prestamo**: Ofrece diferentes prestamos, como el interbibliotecario, pero las exigencia de tiempo y tipo de material cambia según el tipo de usuario.
 
-* **Formación de usuarios**: Cursos sobre el uso de la biblioteca, en su mayoría.
+- **Formación de usuarios**: Cursos sobre el uso de la biblioteca, en su mayoría.
 
-* **Recursos digitales**: Bases de datos, revistas electrónicas, libros electrónicos del ambito de estudio de la odontología, comunicación y documentación.
+- **Recursos digitales**: Bases de datos, revistas electrónicas, libros electrónicos del ambito de estudio de la odontología, comunicación y documentación.
 
-* **Espacios de estudio y lectura**: Salas y puestos para consultar materiales, estudiar y realizar trabajos.
+- **Espacios de estudio y lectura**: Salas y puestos para consultar materiales, estudiar y realizar trabajos.
 
-* **Bibliomaker**: Un espacio de creación donde se proporcionan las herramientas para llevar variados proyectos para todo los usuarios de la biblioteca. 
+- **Bibliomaker**: Un espacio de creación donde se proporcionan las herramientas para llevar variados proyectos para todo los usuarios de la biblioteca.
+
 
 
 

@@ -8,40 +8,37 @@ website:
     left:
       - href: index.qmd
         text: Inicio
-    sidebar:
-      style: "docked"
-      search: true
-      collapse-level: 1 # Opcional: hace que las secciones empiecen cerradas por defecto
+  sidebar:
+    style: "docked"
+    search: true
+    collapse-level: 1 # Opcional: hace que las secciones empiecen cerradas por defecto
+    contents:
+    - section: "Inicio"
       contents:
-        - section: "Introducción"
-          contents:
-            - href: index.qmd
-
-        - section: "Biblioteca Colegio Máximo"
-          contents:
-            - href: "presentacion de la biblioteca/t1s1.qmd"
-              text: "Datos generales"
-            - href: "presentacion de la biblioteca/elcontextodelaorganizacion.qmd"
-              text: "El contexto de la organización"
-
-        - section: "Sistema de información"
-          contents:
-            - href: "descripcion del sistema/flujosdetrabajo.qmd"
-              text: "Flujos de trabajo"
-
-          content: 
-              - href: /evaluacion del sistema/gestioncalidad.qmd
-                text: Gestión de la calidad
-              - href: /evaluacion del sistema/disenodelisntrumento.qmd
-                text: Propuesta de diseño del instrumento de calidad percibida
-              - href: /evaluacion del sistema/estandarescalidad.qmd
-                text: Los estandares de calidad del Colegio Máximo
-              - href: /evaluacion del sistema/iso.qmd
-                text: ISOs
-              - href: /benchmarking/benchmarking.qmd
-                text: Benckmarking
-              - href: /benchmarking/benchmarkingpracticaguiada.qmd
-                text: Benckmarking - Práctica Guiada
+        - href: index.qmd
+    - section: "Biblioteca Colegio Máximo"
+      contents:
+        - href: "presentacion de la biblioteca/t1s1.qmd"
+          text: "Datos generales"
+        - href: "presentacion de la biblioteca/elcontextodelaorganizacion.qmd"
+          text: "El contexto de la organización"
+    - section: "Sistema de información"
+      contents:
+        - href: "descripcion del sistema/flujosdetrabajo.qmd"
+          text: "Flujos de trabajo"
+    content: 
+        - href: /evaluacion del sistema/gestioncalidad.qmd
+          text: Gestión de la calidad
+        - href: /evaluacion del sistema/disenodelisntrumento.qmd
+          text: Propuesta de diseño del instrumento de calidad percibida
+        - href: /evaluacion del sistema/estandarescalidad.qmd
+          text: Los estandares de calidad del Colegio Máximo
+        - href: /evaluacion del sistema/iso.qmd
+          text: ISOs
+        - href: /benchmarking/benchmarking.qmd
+          text: Benckmarking
+        - href: /benchmarking/benchmarkingpracticaguiada.qmd
+          text: Benckmarking - Práctica Guiada
             
 
 format:

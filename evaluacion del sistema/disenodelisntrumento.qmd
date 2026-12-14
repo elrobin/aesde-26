@@ -60,6 +60,6 @@ flowchart TD
 ```
 
 ::: {.callout-note appearance="simple"}
-## Clave para la Presentación Oral
+## Clave 
 La **UX en bibliotecas académicas** no se reduce a la interfaz del catálogo: exige cruzar **acceso digital, cultura espacial y trato humano** para captar cómo conviven dos comunidades con hábitos de investigación opuestos (**Odontología** vs. **Comunicación y Documentación**).
 :::

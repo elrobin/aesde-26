@@ -4,60 +4,62 @@ text: Propuesta de diseño del instrumento de calidad percibida
 
 # Diseño del instrumento de calidad percibida
 
-**Paso 1 — Revisión de brechas en la Sesión 2**
+## **Diseño del Instrumento de Calidad Percibida (LibQUAL+)**
 
-La dimensión asociada a “Calidad de Accesibilidad” quedó sin datos reales que la respalden. El diseño de este instrumento se enfoca en cubrir este vacío utilizando las categorías e ítems oficiales del modelo LibQUAL+ aplicado específicamente a la Biblioteca del Colegio Máximo (Documentación y Odontología).
+### Arquitectura Metodológica: Del Vacío Empírico a la Segmentación
 
-**Paso 2 y 3 — Diseño de elementos y Decisión por parte de la comunidad**
+```{mermaid}
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 30, 'rankSpacing': 50}}}%%
+flowchart LR
+  P1["<br/><b>Paso 1: Diagnóstico</b><br/>Brecha en <i>Calidad de Accesibilidad</i><br/>(sin datos reales previos)<br/>&nbsp;"]
+  
+  subgraph P23 ["Pasos 2 y 3: Instrumento LibQUAL+ (Escala 1 a 9)<br/>&nbsp;"]
+    direction TB
+    COM["<br/><b>Ítems Comunes (1 y 4)</b><br/>Acceso remoto + Empatía personal<br/><i>Requisitos transversales universales</i><br/>&nbsp;"]
+    DIF["<br/><b>Ítems Diferenciados (2 y 3)</b><br/>Odontología vs. Com. y Documentación<br/><i>Colección impresa y uso del espacio</i><br/>&nbsp;"]
+  end
 
-\*CUESTIONARIO
+  P4["<br/><b>Paso 4: Enfoque UX Integral</b><br/>Interfaz + Espacio + Trato humano<br/>en el ecosistema del Colegio Máximo<br/>&nbsp;"]
 
-Responda a todos los ítems con una escala del 1 (totalmente en desacuerdo) al 9 (totalmente de acuerdo).
+  P1 -->|Cubre vacío| P23 -->|Evalúa ecosistema| P4
 
-**Ítem 1 (Dimensión: Control de la información)**
+  style P23 fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style P1 fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
+  style P4 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style COM fill:#ffffff,stroke:#90caf9,stroke-width:1px
+  style DIF fill:#ffffff,stroke:#90caf9,stroke-width:1px
+```
 
-Pregunta: "El acceso a recursos electrónicos es factible desde mi casa u oficina".
+---
 
-Respuesta de 1 a 9: ---
+### Matriz del Cuestionario *(Escala: 1 Totalmente en desacuerdo — 9 Totalmente de acuerdo)*
 
-Comunidad: Común.
+| Ítem y Dimensión LibQUAL+ | Segmentación | Formulación de la Pregunta | Justificación Analítica |
+| :--- | :---: | :--- | :--- |
+| **Ítem 1**<br/>*Control de la Información* | **Común** | *"El acceso a recursos electrónicos es factible desde mi casa u oficina."* | La accesibilidad técnica remota es un requisito universal; mide directamente la **brecha estructural en accesibilidad** detectada. |
+| **Ítem 2**<br/>*Control de la Información* | **Diferenciada** | **Odontología:** *"Los manuales clínicos y el fondo especializado en Ciencias de la Salud en formato impreso cubren mis necesidades de información."*<br/><br/>**Com. y Doc.:** *"La bibliografía impresa sobre comunicación, bibliometría y organización del conocimiento cubre mis necesidades de información."* | Fondos estructuralmente distintos (Odontología usa clasificación *ad hoc*; Documentación requiere metodología y evaluación científica). Evita ocultar colecciones desactualizadas. |
+| **Ítem 3**<br/>*La Biblioteca como Espacio* | **Diferenciada** | **Odontología:** *"La biblioteca dispone de espacios aislados y de silencio absoluto, fundamentales para mi estudio y concentración individual."*<br/><br/>**Com. y Doc.:** *"La biblioteca ofrece espacios tecnológicos y zonas colaborativas adecuadas para el desarrollo de mis proyectos en grupo."* | Culturas espaciales opuestas: estudio intensivo aislado (Odontología) frente a trabajo práctico colaborativo con infraestructura TIC (Com. y Doc.). |
+| **Ítem 4**<br/>*Valor Afectivo del Servicio* | **Común** | *"El personal comprende las necesidades de sus usuarios."* | La empatía, comprensión y proactividad humana son competencias transversales evaluadas por igual en todas las titulaciones. |
 
-Justificación: La accesibilidad técnica remota y el acceso a plataformas en línea son requisitos universales que afectan por igual a todos los usuarios de la institución, sirviendo para medir directamente la brecha estructural en accesibilidad.
+---
 
-**Ítem 2 (Dimensión: Control de la información)**
+### Síntesis: Experiencia de Usuario (UX) en el Ecosistema Bibliotecario
 
-Pregunta para Odontología: "Los manuales clínicos y el fondo especializado en Ciencias de la Salud en formato impreso cubren mis necesidades de información."
+```{mermaid}
+flowchart TD
+  UX((<b>Experiencia de Usuario Integral - UX</b><br/>Colegio Máximo))
+  
+  UX --> C1["<b>1. Control de la Información</b><br/>Acceso técnico remoto + pertinencia documental<br/><i>(Comportamiento informativo en búsqueda)</i>"]
+  UX --> C2["<b>2. Biblioteca como Espacio</b><br/>Adecuación de infraestructura física<br/><i>(Silencio individual vs. zonas TIC grupales)</i>"]
+  UX --> C3["<b>3. Valor Afectivo del Servicio</b><br/>Efectividad y empatía en la interacción humana<br/><i>(Soporte bibliotecario transversal)</i>"]
 
-Pregunta para Comunicación y Documentación: "La bibliografía impresa sobre comunicación, bibliometría y organización del conocimiento cubre mis necesidades de información."
+  style UX fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style C1 fill:#ffffff,stroke:#e6a23c,stroke-width:1px
+  style C2 fill:#ffffff,stroke:#e6a23c,stroke-width:1px
+  style C3 fill:#ffffff,stroke:#e6a23c,stroke-width:1px
+```
 
-Respuesta de 1 a 9: ---
-
-Comunidad: Diferenciada.
-
-Justificación: Las necesidades de información del fondo físico son estructuralmente distintas. Las monografías de Odontología tienen una peculiaridad tan marcada que requieren un método de clasificación ad hoc, mientras que Documentación se centra en metodología científica y evaluación de la ciencia. Preguntar por "materiales impresos" de forma genérica impediría detectar si una de las dos colecciones específicas está desactualizada o es insuficiente.
-
-**Ítem 3 (Dimensión: La Biblioteca como Espacio)**
-
-Pregunta para Odontología: "La biblioteca dispone de espacios aislados y de silencio absoluto, fundamentales para mi estudio y concentración individual."
-
-Pregunta para Comunicación y Documentación: "La biblioteca ofrece espacios tecnológicos y zonas colaborativas adecuadas para el desarrollo de mis proyectos en grupo."
-
-Respuesta de 1 a 9: ---
-
-Comunidad: Diferenciada.
-
-Justificación: La cultura de uso del espacio físico varía profundamente. Los estudiantes de Odontología tienden a valorar y exigir un entorno libre de distracciones para el estudio intensivo, lo que contrasta radicalmente con la necesidad de interactuar y utilizar infraestructuras tecnológicas para el trabajo práctico en grupo por parte de la comunidad de Comunicación y Documentación. Una pregunta común no mediría la verdadera calidad espacial percibida por cada perfil.
-
-**Ítem 4 (Dimensión: Valor Afectivo del Servicio)**
-
-Pregunta: “El personal comprende las necesidades de sus usuarios”.
-
-Respuesta de 1 a 9: ---
-
-Comunidad: Común.
-
-Justificación: La empatía, la comprensión y la proactividad por parte del personal bibliotecario son habilidades transversales evaluadas de manera idéntica en todos los cursos, lo que refleja la calidad universal del apoyo humano.
-
-**Paso 4: Reflexión final**
-
-En mi opinión, las dimensiones elegidas se alinean con las métricas del estudio LibQUAL+ indicadas para consulta. Se priorizó el Control de la Información para abordar la falta de datos documentales en la evaluación técnica que identifiqué en la sección 2, ya que es un aspecto crítico para comprender los patrones de comportamiento informativo de los estudiantes al buscar recursos. Además, se incluyeron La Biblioteca como Espacio y el Valor Afectivo del Servicio para evaluar la calidad de la infraestructura física y la efectividad de la interacción humana. Habiendo experimentado la realidad de un estudiante del área de Documentación, que cursó la asignatura de comportamiento informativo el año pasado, reconozco que es evidente que la experiencia del usuario (UX) no se limita a las interfaces del catálogo; también abarca el entorno físico y la empatía en la atención humana. Evaluar estas dimensiones en conjunto es la única manera de capturar con precisión cómo dos comunidades con necesidades de investigación y culturas de estudio tan dispares (Documentación y Comunicación y Odontología) coexisten y se apropian del ecosistema integral del Colégio Máximo.
+::: {.callout-note appearance="simple"}
+## Clave para la Presentación Oral
+La **UX en bibliotecas académicas** no se reduce a la interfaz del catálogo: exige cruzar **acceso digital, cultura espacial y trato humano** para captar cómo conviven dos comunidades con hábitos de investigación opuestos (**Odontología** vs. **Comunicación y Documentación**).
+:::

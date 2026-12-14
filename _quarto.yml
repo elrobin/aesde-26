@@ -1,18 +1,36 @@
 project:
   type: website
   output-dir: docs
-  
+
 website:
-  title: "Página Biblioteca Colegio Máximo"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Inicio
+  title: "Biblioteca Colegio Máximo"
   sidebar:
     style: "docked"
     search: true
-    collapse-level: 1 # Opcional: hace que las secciones empiecen cerradas por defecto
-    
+    collapse-level: 1
+    contents:
+      - section: "Introducción"
+        contents:
+          - href: index.qmd
+            text: "Inicio"
+
+      - section: "Biblioteca Colegio Máximo"
+        contents:
+          - href: "presentacion de la biblioteca/t1s1.qmd"
+            text: "Datos generales"
+          - href: "presentacion de la biblioteca/elcontextodelaorganizacion.qmd"
+            text: "El contexto de la organización"
+
+      - section: "Sistema de información"
+        contents:
+          - href: "descripcion del sistema/flujosdetrabajo.qmd"
+            text: "Flujos de trabajo"
+          - href: "evaluacion del sistema/gestioncalidad.qmd"
+            text: "Gestión de la calidad"
+          - href: "evaluacion del sistema/disenodelisntrumento.qmd"
+            text: "Diseño del instrumento"
+          - href: "evaluación del sistema/iso.qmd"
+            text: "Normas ISO"
 
 format:
   html:

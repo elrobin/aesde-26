@@ -73,6 +73,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 <link rel="stylesheet" href="../styles.css">
@@ -181,6 +184,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Diseño del instrumento</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../evaluación del sistema/iso.qmd" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Normas ISO</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -193,7 +202,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#aula-los-estándares-de-calidad" id="toc-aula-los-estándares-de-calidad" class="nav-link active" data-scroll-target="#aula-los-estándares-de-calidad">Aula: Los estándares de calidad</a></li>
+  <li><a href="#los-estándares-de-calidad" id="toc-los-estándares-de-calidad" class="nav-link active" data-scroll-target="#los-estándares-de-calidad">Los estándares de calidad</a>
+  <ul class="collapse">
+  <li><a href="#ítem-1-arquitectura-de-gobernanza-sistema-bug-vs.-subsistema-colegio-máximo" id="toc-ítem-1-arquitectura-de-gobernanza-sistema-bug-vs.-subsistema-colegio-máximo" class="nav-link" data-scroll-target="#ítem-1-arquitectura-de-gobernanza-sistema-bug-vs.-subsistema-colegio-máximo">Ítem 1 — Arquitectura de Gobernanza: Sistema (BUG) vs.&nbsp;Subsistema (Colegio Máximo)</a></li>
+  <li><a href="#ítem-2-auditoría-de-los-7-principios-de-gestión-de-la-calidad-iso-9001-efqm" id="toc-ítem-2-auditoría-de-los-7-principios-de-gestión-de-la-calidad-iso-9001-efqm" class="nav-link" data-scroll-target="#ítem-2-auditoría-de-los-7-principios-de-gestión-de-la-calidad-iso-9001-efqm">Ítem 2 — Auditoría de los 7 Principios de Gestión de la Calidad (ISO 9001 / EFQM)</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -203,112 +216,217 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<section id="aula-los-estándares-de-calidad" class="level1">
-<h1>Aula: Los estándares de calidad</h1>
-<p><strong>Ítem 1 - Clasificación entre Sistema y Subsistema</strong></p>
-<p>*El Reglamento de la Biblioteca Universitaria:</p>
-<p>Nivel / Responsabilidad: BUG (Sistema, Organización Matriz)</p>
-<p>Justificación: Corresponde al marco reglamentario general aprobado por el Consejo de Gobierno de la UGR para toda la red bibliotecaria. Establece los estándares comunes y la normativa básica del sistema.</p>
-<p>URL / Fuente consultada: https://biblioteca.ugr.es/informacion/documentos (e documento “Los estándares de calidad – AESDE.pdf”, págs. 69-71)</p>
-<p>*Las normas de acceso y uso complementarias de la Biblioteca del Colegio Máximo:</p>
-<p>Nivel / Responsabilidad: Colegio Máximo (Subsistema, Unidad Local)</p>
-<p>Justificación: Son disposiciones específicas aprobadas para adaptar la utilización de los espacios, salas de lectura y fondos locales a las necesidades particulares de las Facultades de Comunicación y Documentación y de Odontología.</p>
-<p>URL / Fuente consultada: https://biblioteca.ugr.es/informacion/organizacion/colegio-maximo/normativa (e documento “Biblioteca del Colegio Máximo | Biblioteca UGR”)</p>
-<p>*El Sello de Excelencia Europea EFQM 600+:</p>
-<p>Nivel / Responsabilidad: BUG (Sistema, Organización Matriz)</p>
-<p>Justificación: Forma parte de la marca, de la reputación y del reconocimiento institucional global. La certificación del Sistema de Gestión evalúa a la BUG en su totalidad y no a una sala de forma aislada.</p>
-<p>URL / Fuente consultada: https://biblioteca.ugr.es/pages/biblioteca_ugr/evaluacion/efqm-500/memoria5002016renovacion (e documento “Dialnet-ElProcesoDeEvaluacionSegunElModeloEFQM-6530614.pdf”, pág. 100)</p>
-<p>*El horario de apertura de la sala de lectura:</p>
-<p>Nivel / Responsabilidad: Colegio Máximo (Subsistema, Unidad Local)</p>
-<p>Justificación: En el diagrama teórico de gestión de la información, el “Horario” se sitúa explícitamente en la Unidad Local, una vez que responde a la gestión operacional del edificio y del staff presencial.</p>
-<p>URL / Fuente consultada: https://biblioteca.ugr.es/pages/biblioteca_ugr/bibliotecas_centros/colegio_maximo e https://bibliotecaugr.libguides.com/maximo</p>
-<p>*La Carta de Servicios:</p>
-<p>Nivel / Responsabilidad: Ambos (Aprobada por la BUG, implementada en la Unidad Local)</p>
-<p>Justificación: La Carta de Servicios es aprobada de forma centralizada por la UGR y publicada en el BOJA, pero sus compromisos de calidad son desdoblados, aplicados y medidos en el servicio diario del Colegio Máximo.</p>
-<p>URL / Fuente consultada: https://cartaservicios.ugr.es/ (e documentos “Servicios | Biblioteca UGR” e “Dialnet-ElProcesoDeEvaluacionSegunElModeloEFQM-6530614.pdf”, págs. 86-87)</p>
-<p>*La encuesta de satisfacción de usuarios:</p>
-<p>Nivel / Responsabilidad: Ambos (Diseño y análisis BUG / Recogida local)</p>
-<p>Justificación: El diseño metodológico, el tratamiento estadístico y la integración en el Cuadro de Mando Integral (CMI) son centralizados, pero la recogida de datos proviene de la percepción directa de los usuarios en la unidad local.</p>
-<p>URL / Fuente consultada: https://biblioteca.ugr.es/ (e documento “Dialnet-ElProcesoDeEvaluacionSegunElModeloEFQM-6530614.pdf”, págs. 89, 96)</p>
-<p>*Las quejas y sugerencias presentadas en el mostrador del Colegio Máximo:</p>
-<p>Nivel / Responsabilidad: Colegio Máximo (Atención presencial) / Ambos (Tramitación)</p>
-<p>Justificación: El diagrama sitúa el triaje inicial de “Quejas” en la Unidad Local debido al contacto directo en el mostrador, aunque, en términos de procedimientos, sean canalizadas a través del sistema general de la UGR.</p>
-<p>URL / Fuente consultada: https://biblioteca.ugr.es/informacion/contacto/quejas-sugerencias (e documento “Los estándares de calidad – AESDE.pdf”, pág. 70)</p>
-<p>*Las estadísticas anuales de préstamo:</p>
-<p>Nivel / Responsabilidad: Ambos (Registro local / Consolidación en el CMI)</p>
-<p>Justificación: Son generadas a través de las transacciones diarias de los usuarios en el punto de atención local, pero son consolidadas y exploradas estadísticamente a escala del sistema, dentro del CMI de la BUG. URL / Fuente consultada: https://biblioteca.ugr.es/servicios/prestamo (e documento “Dialnet-ElProcesoDeEvaluacionSegunElModeloEFQM-6530614.pdf”, págs. 90-91)</p>
-<p><strong>Ítem 2</strong></p>
+<section id="los-estándares-de-calidad" class="level1">
+<h1>Los estándares de calidad</h1>
+<section id="ítem-1-arquitectura-de-gobernanza-sistema-bug-vs.-subsistema-colegio-máximo" class="level2">
+<h2 class="anchored" data-anchor-id="ítem-1-arquitectura-de-gobernanza-sistema-bug-vs.-subsistema-colegio-máximo">Ítem 1 — Arquitectura de Gobernanza: Sistema (BUG) vs.&nbsp;Subsistema (Colegio Máximo)</h2>
+<div style="display: flex; justify-content: center;">
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 30, 'rankSpacing': 45}}}%%
+flowchart TD
+  subgraph SYS ["🏛️ BUG (Sistema / Organización Matriz)&lt;br/&gt;&amp;nbsp;"]
+    direction LR
+    S1["&lt;br/&gt;&lt;b&gt;Marco Normativo General&lt;/b&gt;&lt;br/&gt;Reglamento BUG (Consejo Gobierno UGR)&lt;br/&gt;&amp;nbsp;"]
+    S2["&lt;br/&gt;&lt;b&gt;Acreditación Global&lt;/b&gt;&lt;br/&gt;Sello Excelencia Europea EFQM 600+&lt;br/&gt;&amp;nbsp;"]
+  end
+
+  subgraph AMB ["🔄 Nivel Compartido (Ambos)&lt;br/&gt;&amp;nbsp;"]
+    direction LR
+    A1["&lt;br/&gt;&lt;b&gt;Compromisos y Calidad&lt;/b&gt;&lt;br/&gt;Carta de Servicios (BOJA) + Encuestas&lt;br/&gt;&amp;nbsp;"]
+    A2["&lt;br/&gt;&lt;b&gt;Operación y Control (CMI)&lt;/b&gt;&lt;br/&gt;Estadísticas préstamo + Tramitación quejas&lt;br/&gt;&amp;nbsp;"]
+  end
+
+  subgraph SUB ["📍 Colegio Máximo (Subsistema / Unidad Local)&lt;br/&gt;&amp;nbsp;"]
+    direction LR
+    L1["&lt;br/&gt;&lt;b&gt;Adaptación Local&lt;/b&gt;&lt;br/&gt;Normas complementarias (Com./Doc. y Odontología)&lt;br/&gt;&amp;nbsp;"]
+    L2["&lt;br/&gt;&lt;b&gt;Operativa Presencial&lt;/b&gt;&lt;br/&gt;Horario sala lectura + Triaje inicial quejas&lt;br/&gt;&amp;nbsp;"]
+  end
+
+  SYS &lt;--&gt;|Despliegue y Consolidación| AMB
+  AMB &lt;--&gt;|Ejecución y Recogida| SUB
+
+  style SYS fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style AMB fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style SUB fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style S1 fill:#ffffff,stroke:#90caf9,stroke-width:1px
+  style S2 fill:#ffffff,stroke:#90caf9,stroke-width:1px
+  style A1 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style A2 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style L1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style L2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Principio</th>
-<th style="text-align: left;">Evidencia</th>
-<th style="text-align: left;">Fuente</th>
-<th style="text-align: left;">Nivel (BUG / Colegio Máximo / Ambos)</th>
-<th style="text-align: left;">¿Se aplica o solo se declara?</th>
+<th style="text-align: left;">Elemento Evaluado</th>
+<th style="text-align: center;">Nivel / Responsabilidad</th>
+<th style="text-align: left;">Justificación Analítica</th>
+<th style="text-align: left;">Fuentes y Referencias</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Enfoque al cliente</strong></td>
-<td style="text-align: left;">Elaboración y seguimiento de la Carta de Servicios publicada en el BOJA; realización de encuestas periódicas y gestión de quejas y sugerencias.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 86-87, 89, 96. https://cartaservicios.ugr.es/ https://biblioteca.ugr.es/informacion/contacto/quejas-sugerencias</td>
-<td style="text-align: left;">BUG (Si cerrase el Colegio Máximo, la Carta de Servicios y las encuestas de la BUG seguirían existiendo).</td>
-<td style="text-align: left;">Se aplica de forma real. Registra seguimiento anual de compromisos, publicación en la web y tendencias positivas.</td>
+<td style="text-align: left;"><strong>Reglamento de la Biblioteca Universitaria</strong></td>
+<td style="text-align: center;"><strong>BUG</strong><br><em>(Sistema)</em></td>
+<td style="text-align: left;">Marco reglamentario general aprobado por el Consejo de Gobierno UGR para toda la red; fija estándares y normativa básica.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/informacion/documentos">Documentos BUG</a><br>• <em>Estándares de calidad – AESDE</em> (págs. 69-71)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Liderazgo</strong></td>
-<td style="text-align: left;">Redacción de la Guía de Liderazgo con indicadores evaluados anualmente desde 2013, aprobación del Código Ético e implicación activa de la Dirección en las autoevaluaciones EFQM.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 87, 89, 96. https://biblioteca.ugr.es/pages/biblioteca_ugr/evaluacion/efqm-500/memoria5002016renovacion</td>
-<td style="text-align: left;">BUG (El modelo de liderazgo y el Plan Estratégico se definen centralmente por la Dirección).</td>
-<td style="text-align: left;">Se aplica de forma fáctica. La dirección participa en los comités y los indicadores de liderazgo se miden y revisan anualmente. En la biblioteca del Colégio Máximo, las cosas solo se exponen, no se aplican en la práctica.</td>
+<td style="text-align: left;"><strong>Normas de acceso y uso complementarias</strong></td>
+<td style="text-align: center;"><strong>Colegio Máximo</strong><br><em>(Subsistema)</em></td>
+<td style="text-align: left;">Disposiciones específicas para adaptar espacios, salas de lectura y fondos a <strong>Com. y Documentación</strong> y <strong>Odontología</strong>.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/informacion/organizacion/colegio-maximo/normativa">Normativa Colegio Máximo</a><br>• <em>Biblioteca del Colegio Máximo | BUG</em></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Compromiso de las personas</strong></td>
-<td style="text-align: left;">Ausencia de organigrama formal. La responsabilidad recae directamente en la Directora de la Biblioteca, encargada de motivar al personal, coordinar al equipo y distribuir las tareas y funciones entre los miembros de la plantilla, apoyándose en el Plan de Reconocimiento, Jornadas de Buenas Prácticas y el Plan de Creatividad e Innovación.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 91-93, 96-97. https://investigacion.ugr.es/informacion/directorio-personal/entidades/biblioteca-universitaria</td>
-<td style="text-align: left;">BUG (Los planes de gestión de personal, reconocimiento y formación cubren a toda la plantilla).</td>
-<td style="text-align: left;">Se aplica realmente. Se mide la satisfacción laboral, la eficacia de la formación y la alta participación voluntaria en equipos de mejora. En la biblioteca del Colégio Máximo, las cosas solo se exponen, no se aplican en la práctica.</td>
+<td style="text-align: left;"><strong>Sello de Excelencia Europea EFQM 600+</strong></td>
+<td style="text-align: center;"><strong>BUG</strong><br><em>(Sistema)</em></td>
+<td style="text-align: left;">Marca y reputación institucional global; evalúa el Sistema de Gestión de la BUG en su totalidad, no una sala aislada.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/pages/biblioteca_ugr/evaluacion/efqm-500/memoria5002016renovacion">Memoria EFQM</a><br>• <em>Dialnet – Evaluación EFQM</em> (pág. 100)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Enfoque a procesos</strong></td>
-<td style="text-align: left;">Certificación y renovación continuada del Sistema de Gestión de la Calidad según la norma ISO 9001 (desde 2007) y mapa de procesos formalizado.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 86, 95. https://biblioteca.ugr.es/informacion/documentos</td>
-<td style="text-align: left;">BUG (La certificación ISO 9001 y la normalización de procesos cubren a toda la red bibliotecaria).</td>
-<td style="text-align: left;">Se aplica efectivamente. Se somete a revisiones anuales del sistema y auditorías externas periódicas de renovación.</td>
+<td style="text-align: left;"><strong>Horario de apertura de la sala de lectura</strong></td>
+<td style="text-align: center;"><strong>Colegio Máximo</strong><br><em>(Subsistema)</em></td>
+<td style="text-align: left;">Situado en la Unidad Local en el diagrama de gestión: responde a la operativa del edificio y del personal presencial.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/pages/biblioteca_ugr/bibliotecas_centros/colegio_maximo">Web Colegio Máximo</a><br>• <a href="https://bibliotecaugr.libguides.com/maximo">LibGuide Máximo</a></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Mejora</strong></td>
-<td style="text-align: left;">Autoevaluaciones bajo el modelo EFQM (Sellos 400+, 500+ y renovaciones), constitución de Grupos de Mejora y Premio Iberoamericano de la Calidad.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 87, 96, 98. https://biblioteca.ugr.es/pages/biblioteca_ugr/evaluacion/efqm-500/memoria5002016renovacion</td>
-<td style="text-align: left;">BUG (La metodología EFQM y el reconocimiento de excelencia pertenecen a la organización).</td>
-<td style="text-align: left;">Se aplica de manera consolidada. Acredita planes de mejora anuales derivados de evaluaciones internas y externas.</td>
+<td style="text-align: left;"><strong>Carta de Servicios</strong></td>
+<td style="text-align: center;"><strong>Ambos</strong><br><em>(Aprob. BUG / Uso Local)</em></td>
+<td style="text-align: left;">Aprobada centralmente por la UGR (publicada en BOJA), pero sus compromisos se aplican y miden diariamente en el Colegio Máximo.</td>
+<td style="text-align: left;">• <a href="https://cartaservicios.ugr.es/">Carta Servicios UGR</a><br>• <em>Servicios BUG</em> y <em>Dialnet EFQM</em> (págs. 86-87)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Toma de decisiones basada en la evidencia</strong></td>
-<td style="text-align: left;">Explotación del Cuadro de Mando Integral (CMI) con indicadores de rendimiento, análisis de cargas de trabajo por punto de servicio y el repositorio DIGIBUG.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 90, 91, 97. https://biblioteca.ugr.es/investigacion/digibug</td>
-<td style="text-align: left;">BUG (El CMI y la recogida estadística consolidada se gestionan centralmente).</td>
-<td style="text-align: left;">Se aplica de forma fáctica. Los datos del CMI y los estudios de carga fundamentan la planificación y los análisis DAFO.</td>
+<td style="text-align: left;"><strong>Encuesta de satisfacción de usuarios</strong></td>
+<td style="text-align: center;"><strong>Ambos</strong><br><em>(Diseño BUG / Recogida Local)</em></td>
+<td style="text-align: left;">Diseño metodológico, estadística e integración en el <strong>CMI</strong> centralizados; recogida basada en percepción directa local.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/">Web BUG</a><br>• <em>Dialnet – Evaluación EFQM</em> (págs. 89, 96)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Gestión de las relaciones</strong></td>
-<td style="text-align: left;">Diseño del Mapa de Alianzas, integración en consorcios (CBUA, REBIUN), convenios de impacto social (ONCE, centros penitenciarios) y proveedores.</td>
-<td style="text-align: left;">Moreno Pascual (2016), págs. 89-90, 93-95, 97. https://biblioteca.ugr.es/servicios https://bibliotecaugr.libguides.com/maximo</td>
-<td style="text-align: left;">Ambos (Los consorcios y acuerdos marco son a nivel BUG; las actividades sociales y culturales se adaptan localmente).</td>
-<td style="text-align: left;">Se aplica activamente. Existen acuerdos formalizados, evaluación de resultados y proyectos conjuntos vigentes con el entorno.</td>
+<td style="text-align: left;"><strong>Quejas y sugerencias en mostrador</strong></td>
+<td style="text-align: center;"><strong>Colegio Máximo / Ambos</strong><br><em>(Triaje Local / Trámite UGR)</em></td>
+<td style="text-align: left;">Triaje inicial en el mostrador de la Unidad Local por contacto directo; tramitación canalizada por el sistema general UGR.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/informacion/contacto/quejas-sugerencias">Quejas y Sugerencias</a><br>• <em>Estándares de calidad – AESDE</em> (pág. 70)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Estadísticas anuales de préstamo</strong></td>
+<td style="text-align: center;"><strong>Ambos</strong><br><em>(Registro Local / CMI BUG)</em></td>
+<td style="text-align: left;">Generadas por transacciones diarias en el punto local, pero consolidadas y explotadas estadísticamente en el <strong>CMI</strong> de la BUG.</td>
+<td style="text-align: left;">• <a href="https://biblioteca.ugr.es/servicios/prestamo">Servicio Préstamo</a><br>• <em>Dialnet – Evaluación EFQM</em> (págs. 90-91)</td>
 </tr>
 </tbody>
 </table>
+<hr>
+</section>
+<section id="ítem-2-auditoría-de-los-7-principios-de-gestión-de-la-calidad-iso-9001-efqm" class="level2">
+<h2 class="anchored" data-anchor-id="ítem-2-auditoría-de-los-7-principios-de-gestión-de-la-calidad-iso-9001-efqm">Ítem 2 — Auditoría de los 7 Principios de Gestión de la Calidad (ISO 9001 / EFQM)</h2>
+<div style="display: flex; justify-content: center;">
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  P["&lt;b&gt;7 Principios de Gestión de la Calidad&lt;/b&gt;"] --&gt; G1["&lt;b&gt;Aplicación Real Transversal (BUG + Local)&lt;/b&gt;&lt;br/&gt;• Enfoque al cliente • Enfoque a procesos&lt;br/&gt;• Mejora (EFQM) • Decisiones con evidencia (CMI)&lt;br/&gt;• Gestión de relaciones (CBUA, REBIUN, ONCE)"]
+  P --&gt; G2["&lt;b&gt;Brecha de Despliegue Local (Colegio Máximo)&lt;/b&gt;&lt;br/&gt;• Liderazgo • Compromiso de las personas&lt;br/&gt;&lt;i&gt;(Aplicados en BUG, pero solo declarados/expuestos&lt;br/&gt;sin práctica efectiva en la unidad local)&lt;/i&gt;"]
+
+  style P fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style G1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style G2 fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Principio de Calidad</th>
+<th style="text-align: left;">Evidencia Documentada</th>
+<th style="text-align: left;">Nivel y Alcance</th>
+<th style="text-align: left;">Diagnóstico: ¿Se aplica o solo se declara?</th>
+<th style="text-align: left;">Fuentes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Enfoque al cliente</strong></td>
+<td style="text-align: left;">Carta de Servicios (BOJA), encuestas periódicas y gestión de quejas/sugerencias.</td>
+<td style="text-align: left;"><strong>BUG</strong><br><em>(Persistiría sin el Colegio Máximo)</em></td>
+<td style="text-align: left;">✅ <strong>Aplicación real:</strong> Seguimiento anual de compromisos, publicación web y tendencias positivas.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 86-87, 89, 96<br><a href="https://cartaservicios.ugr.es/">Carta Servicios</a> · <a href="https://biblioteca.ugr.es/informacion/contacto/quejas-sugerencias">Quejas</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Liderazgo</strong></td>
+<td style="text-align: left;">Guía de Liderazgo (indicadores desde 2013), Código Ético e implicación directa en EFQM.</td>
+<td style="text-align: left;"><strong>BUG</strong><br><em>(Definido centralmente)</em></td>
+<td style="text-align: left;">⚠️ <strong>Asimetría:</strong> Fáctica en la Dirección BUG (comités y revisión anual), pero <strong>en el Colegio Máximo solo se expone, no se aplica en la práctica</strong>.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 87, 89, 96<br><a href="https://biblioteca.ugr.es/pages/biblioteca_ugr/evaluacion/efqm-500/memoria5002016renovacion">Memoria EFQM</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Compromiso de las personas</strong></td>
+<td style="text-align: left;">Sin organigrama formal; gestión directa por Directora BUG + Plan Reconocimiento, Buenas Prácticas e Innovación.</td>
+<td style="text-align: left;"><strong>BUG</strong><br><em>(Cubre toda la plantilla)</em></td>
+<td style="text-align: left;">⚠️ <strong>Asimetría:</strong> Real en BUG (medición satisfacción laboral y equipos de mejora), pero <strong>en el Colegio Máximo solo se expone, sin aplicación práctica</strong>.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 91-93, 96-97<br><a href="https://investigacion.ugr.es/informacion/directorio-personal/entidades/biblioteca-universitaria">Directorio UGR</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Enfoque a procesos</strong></td>
+<td style="text-align: left;">Certificación y renovación continua <strong>ISO 9001</strong> (desde 2007) y mapa de procesos formalizado.</td>
+<td style="text-align: left;"><strong>BUG</strong><br><em>(Toda la red)</em></td>
+<td style="text-align: left;">✅ <strong>Aplicación efectiva:</strong> Revisiones anuales del sistema y auditorías externas periódicas de renovación.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 86, 95<br><a href="https://biblioteca.ugr.es/informacion/documentos">Documentos BUG</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. Mejora</strong></td>
+<td style="text-align: left;">Autoevaluaciones <strong>EFQM</strong> (Sellos 400+, 500+), Grupos de Mejora y Premio Iberoamericano de la Calidad.</td>
+<td style="text-align: left;"><strong>BUG</strong><br><em>(Organización matriz)</em></td>
+<td style="text-align: left;">✅ <strong>Aplicación consolidada:</strong> Acredita planes de mejora anuales derivados de evaluaciones internas y externas.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 87, 96, 98<br><a href="https://biblioteca.ugr.es/pages/biblioteca_ugr/evaluacion/efqm-500/memoria5002016renovacion">Memoria EFQM</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>6. Decisiones basadas en evidencia</strong></td>
+<td style="text-align: left;">Explotación del <strong>CMI</strong> (indicadores rendimiento), cargas de trabajo por punto y repositorio <strong>DIGIBUG</strong>.</td>
+<td style="text-align: left;"><strong>BUG</strong><br><em>(Gestión centralizada)</em></td>
+<td style="text-align: left;">✅ <strong>Aplicación fáctica:</strong> Datos del CMI y estudios de carga fundamentan la planificación y análisis DAFO.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 90, 91, 97<br><a href="https://biblioteca.ugr.es/investigacion/digibug">DIGIBUG</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>7. Gestión de las relaciones</strong></td>
+<td style="text-align: left;">Mapa de Alianzas, consorcios (<strong>CBUA, REBIUN</strong>), convenios sociales (<strong>ONCE</strong>, centros penitenciarios) y proveedores.</td>
+<td style="text-align: left;"><strong>Ambos</strong><br><em>(Marcos BUG / Acción local)</em></td>
+<td style="text-align: left;">✅ <strong>Aplicación activa:</strong> Acuerdos formalizados, evaluación de resultados y proyectos conjuntos vigentes con el entorno.</td>
+<td style="text-align: left;">Moreno Pascual (2016), págs. 89-90, 93-95, 97<br><a href="https://biblioteca.ugr.es/servicios">Servicios</a> · <a href="https://bibliotecaugr.libguides.com/maximo">LibGuide</a></td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-simple callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Hallazgo Crítico
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Aunque la <strong>BUG</strong> demuestra una madurez institucional sólida (ISO 9001, EFQM 600+, CMI), existe una <strong>brecha de aterrizaje operativo</strong> en la unidad local (<strong>Colegio Máximo</strong>): principios como el <strong>Liderazgo</strong> y el <strong>Compromiso de las personas</strong> quedan documentados en el plano declarativo sin trasladarse efectivamente a la gestión diaria de la sala.</p>
+</div>
+</div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

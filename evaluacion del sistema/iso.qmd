@@ -2,34 +2,100 @@
 text: ISOs
 ---
 
+---
+title: "ISO 9001, ISO 9004 y EFQM"
+---
 
-# Aula: ISO 9001, ISO 9004 y EFQM
+# **Sistema de Gestión de la Calidad (ISO 9001 y EFQM)**
 
-**TAREA A:**
+## Arquitectura Sistémica y Ciclo PDCA (Colegio Máximo)
 
-| Parte del sistema | ¿Qué entra dentro del Colegio Máximo? | ¿Quién lo decide: el Colegio Máximo, la BUG o la UGR? |
-|:-----------------------|:-----------------------|:-----------------------|
-| **Entradas** | Presupuesto asignado, equipamiento tecnológico (63 ordenadores, escáneres, arcos antihurto, impresoras 3D del Bibliomaker), solicitudes y necesidades de información de la comunidad universitaria de Comunicación, Documentación y Odontología, y directrices normativas procedentes de la matriz. | **BUG / UGR** La UGR asigna el presupuesto general e infraestructuras; la BUG gestiona las adquisiciones centralizadas de suscripciones e infraestructura global; el Colegio Máximo canaliza y transmite las necesidades locales de sus facultades. |
-| **Frontera (alcance)** | Los límites físicos y operativos de la unidad local: espacio de 489 m² (1.ª planta de Comunicación y Documentación), 170 puestos de consulta, colección especializada en acceso libre e instalaciones del Bibliomaker. El alcance de la ISO 9001 no es un certificado propio, sino que se integra en el certificado anual global de la UGR, sometiéndose a auditorías en bibliotecas de centro seleccionadas. | **UGR / BUG** La UGR establece el alcance de la certificación de calidad institucional de toda la universidad; la BUG organiza la inclusión de las bibliotecas en el ciclo de auditorías; el Colegio Máximo no tiene margen de decisión sobre su alcance certificado. |
-| **Liderazgo** | Articulación del liderazgo a nivel de punto de servicio: coordinación del equipo presencial, motivación de la plantilla local, organización del mostrador de atención al público y distribución de tareas operativas diarias. | **BUG (definición) / Colegio Máximo (ejecución)** La BUG define formalmente la Guía de Liderazgo, el Código Ético y la estructura de puestos; la persona responsable del Colegio Máximo ejerce el liderazgo operativo diario coordinando a su equipo local. |
-| **Planificar** | Definición de metas locales alineadas con la Estrategia BUG 2024–2031 y el Plan Director UGR: previsión de horarios de sala según el calendario oficial, organización de turnos de atención y planificación de talleres formativos locales. | **BUG / UGR (estratégico) y Colegio Máximo (operativo local)** Los planes estratégicos, la Carta de Servicios y los compromisos de calidad son fijados por la BUG/UGR; el Colegio Máximo adapta la planificación operativa a su calendario y necesidades locales. |
-| **Hacer** | Ejecución directa de las operaciones cotidianas: préstamo y devolución de documentos, atención e información en mostrador, gestión del acceso libre a colecciones, ordenación física de fondos (CDU y método Ad Hoc), uso del Bibliomaker Máximo y alfabetización informacional. | **Colegio Máximo** El personal de la unidad local ejecuta directamente los servicios cotidianos, aplicando los procedimientos normalizados y las herramientas del sistema centralizado (catálogo Granatensis) fijados por la BUG. |
-| **Verificar** | Recogida de evidencias e indicadores locales: recuento de préstamos y accesos presenciales, registro de quejas y sugerencias en mostrador, participación en encuestas de satisfacción (LibQUAL, encuestas UGR) e inspecciones/auditorías internas de ISO 9001. | **BUG / UGR** La BUG diseña los instrumentos de evaluación, centraliza el Cuadro de Mando Integral (CMI/Scrumtegy) y coordina las auditorías ISO 9001; el Colegio Máximo es el punto de recogida de datos y la unidad auditada. |
-| **Actuar** | Aplicación de acciones correctoras tras auditorías ISO 9001, resolución de incidencias en el mostrador e integración del personal local en Equipos de Mejora (EM) y Grupos de Trabajo (GT) para perfeccionar los procesos. | **BUG (decisión estratégica) / Colegio Máximo (ejecución local)** La BUG aprueba los Planes de Mejora formales e inversión de recursos; el Colegio Máximo ejecuta las correcciones operativas directas en la sala de lectura y mostradores. |
-| **Salidas** | Resultados finales prestados: usuarios atendidos, documentos prestados, puestos de estudio utilizados, formación impartida, prototipos en el Bibliomaker, satisfacción registrada e informes/memorias de actividad. | **Ambos (Colegio Máximo como emisor operativo / BUG como consolidador)** Las salidas se producen por la prestación directa del servicio en el Colegio Máximo, pero son evaluadas y consolidadas globalmente por la BUG en el Anuario institucional. |
+::: {style="display: flex; justify-content: center;"}
+```{mermaid}
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
+flowchart TD
+  ENT["<br/><b>ENTRADAS</b><br/>Presupuesto, 63 PCs, Bibliomaker,<br/>demandas usuarios y normativa<br/><i>(Decide: UGR / BUG)</i><br/>&nbsp;"]
 
-**TAREA B:**
+  subgraph FR ["FRONTERA Y ALCANCE: 489 m² · 170 puestos · Colección libre · Certificado global UGR<br/>&nbsp;"]
+    direction TB
+    LID["<br/><b>LIDERAZGO (Eje Central)</b><br/>Define BUG (Guía/Código Ético) → Ejecuta Colegio Máximo<br/>&nbsp;"]
+    
+    subgraph PDCA ["Ciclo Operativo PDCA<br/>&nbsp;"]
+      direction TB
+      subgraph R1 [" "]
+        direction LR
+        P["<br/><b>1. Planificar</b><br/>Estrategia 2024–31 +<br/>Turnos/Horarios locales<br/>&nbsp;"]
+        H["<br/><b>2. Hacer</b><br/>Préstamo, CDU/Ad Hoc,<br/>Granatensis, Bibliomaker<br/>&nbsp;"]
+      end
+      subgraph R2 [" "]
+        direction LR
+        A["<br/><b>4. Actuar</b><br/>Acciones correctoras,<br/>EM y Grupos Trabajo<br/>&nbsp;"]
+        V["<br/><b>3. Verificar</b><br/>CMI/Scrumtegy, LibQUAL<br/>y auditorías ISO 9001<br/>&nbsp;"]
+      end
+      P --> H
+      H --> V
+      V --> A
+      A --> P
+    end
 
-| Evidencia (sesión 1) | Principio | Cláusula que demuestra | ¿Documento o evidencia de resultados? |
-|:-----------------|:-----------------|:-----------------|:-----------------|
-| **Carta de Servicios (publicada en el BOJA) e informes anuales de seguimiento de compromisos.** | Enfoque al cliente | Cláusula 8.2.1 (Comunicación con el cliente) y Cláusula 5.1.2 (Enfoque al cliente por la Alta Dirección). | Carta de Servicios: Documento (Información documentada pública de compromisos). Seguimiento anual: Evidencia de resultados (Registros de cumplimiento de compromisos). |
-| **Encuestas periódicas de satisfacción (LibQUAL+ / UGR), grupos focales y gestión de quejas y sugerencias.** | Enfoque al cliente | Cláusula 9.1.2 (Satisfacción del cliente) y Cláusula 10.2 (No conformidad y acción correctiva a partir de quejas). | Evidencia de resultados (Datos empíricos de percepción, estadísticas e informes de resolución). |
-| **Guía de Liderazgo (con indicadores evaluados anualmente) y Código Ético.** | Liderazgo | Cláusula 5.1.1 (Liderazgo y compromiso), Cláusula 5.2 (Política de la calidad) y Cláusula 5.3 (Roles y responsabilidades). | Guía y Código Ético: Documento (Directrices normativas del modelo directivo). Evaluación de indicadores: Evidencia de resultados (Auditoría anual de liderazgo). |
-| **Ausencia de organigrama formal a nivel de la unidad local del Colegio Máximo.** | Compromiso de las personas | ⚠️ No demuestra ningún requisito concreto. Al contrario, supone un incumplimiento parcial de la Cláusula 5.3 (Roles, responsabilidades y autoridades) y Cláusula 7.1.2 (Personas). | Ausencia documental (Deficiencia en la especificación formal de la estructura organizativa local). |
-| **Plan de Reconocimiento, Jornadas de Buenas Prácticas y Plan de Creatividad e Innovación.** | Compromiso de las personas | Cláusula 7.2 (Competencia), Cláusula 7.3 (Toma de conciencia) y Cláusula 10.1 (Mejora). | Plans: Documento (Metodología de incentivos y capacitación). Participación y evaluaciones de satisfacción laboral: Evidencia de resultados (Registros de participación y eficacia). |
-| **Certificación ISO 9001 (mantenida desde 2007) y Mapa de Procesos formalizado.** | Enfoque a procesos | Cláusula 4.4 (Sistema de gestión de la calidad y sus procesos) y Cláusula 8.1 (Planificación y control operacional). | Mapa de Procesos: Documento (Descripción e interacción de procesos). Certificado AENOR/ISO e informes de auditoría: Evidencia de resultados (Acreditación oficial externa). |
-| **Autoevaluaciones EFQM (Sellos 400+, 500+), constitución de Grupos de Mejora (GM) y Premio Iberoamericano.** | Mejora | Cláusula 10.1 (Mejora continua), Cláusula 10.3 (Mejora del SGC) y Cláusula 9.3 (Revisión por la dirección). | Evidencia de resultados (Memorias de autoevaluación, sellos concedidos e informes de proyectos de mejora finalizados). |
-| **Cuadro de Mando Integral (CMI / Scrumtegy), análisis de cargas de trabajo por punto y repositorio DIGIBUG.** | Toma de decisiones basada en la evidencia | Cláusula 9.1.1 (Seguimiento, medición, análisis y evaluación) y Cláusula 9.1.3 (Análisis y evaluación de datos). | Evidencia de resultados (Métricas cuantitativas, indicadores de rendimiento explotados y datos históricos). |
-| **Mapa de Alianzas, integración en consorcios (CBUA, REBIUN) y convenios de impacto social (ONCE, prisiones).** | Gestión de las relaciones | Cláusula 8.4 (Control de los procesos, productos y servicios suministrados externamente) y Cláusula 4.2 (Partes interesadas). | Mapa y Convenios: Documento (Acuerdos formalizados y marco de relación). Proyectos conjuntos y servicios consorciados: Evidencia de resultados (Memorias de cooperación activas). |
+    LID --> PDCA
+  end
 
-NO CONFORMIDAD: Cláusula 5.3 — Roles, responsabilidades y autoridades en la organización: Infracción: Ausencia de un organigrama formal publicado o de una definición documental explícita de puestos, responsabilidades y autoridades operativas para la plantilla propia de la Biblioteca del Colegio Máximo.
+  SAL["<br/><b>SALIDAS</b><br/>Usuarios atendidos, préstamos,<br/>formación, prototipos y Anuario<br/><i>(Emite Local / Consolida BUG)</i><br/>&nbsp;"]
+
+  ENT ==> FR ==> SAL
+
+  style FR fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style PDCA fill:#ffffff,stroke:#90caf9,stroke-width:1px
+  style R1 fill:none,stroke:none
+  style R2 fill:none,stroke:none
+  style LID fill:#fdf6ec,stroke:#e6a23c,stroke-width:1px
+  style ENT fill:#f4f4f5,stroke:#909399,stroke-width:1px
+  style SAL fill:#f0f9eb,stroke:#67c23a,stroke-width:1px
+```
+:::
+
+| Parte del Sistema | ¿Qué entra dentro del Colegio Máximo? | Decisión / Responsabilidad (UGR · BUG · Local) |
+| :--- | :--- | :--- |
+| **Entradas** | Presupuesto asignado, equipamiento TIC (**63 ordenadores**, escáneres, arcos antihurto, impresoras 3D Bibliomaker), demandas de **Com., Doc. y Odontología** y directrices matriz. | **BUG / UGR:** UGR asigna presupuesto/infraestructura; BUG gestiona compras centralizadas; Colegio Máximo canaliza necesidades locales. |
+| **Frontera (alcance)** | Límites físicos y operativos: **489 m²** (1.ª planta Com. y Doc.), **170 puestos**, colección libre y Bibliomaker. Integrado en el **certificado ISO 9001 global UGR** (sin certificado propio). | **UGR / BUG:** UGR fija el alcance institucional; BUG organiza el ciclo de auditorías en centros; Colegio Máximo no decide su alcance certificado. |
+| **Liderazgo** | Articulación en punto de servicio: coordinación equipo presencial, motivación de plantilla, organización de mostrador y reparto diario de tareas. | **BUG (definición) / Colegio Máximo (ejecución):** BUG define Guía de Liderazgo, Código Ético y puestos; responsable local ejerce liderazgo operativo. |
+| **Planificar** | Metas locales alineadas con **Estrategia BUG 2024–2031** y **Plan Director UGR**: horarios según calendario oficial, turnos y talleres formativos locales. | **BUG / UGR (estratégico) y Colegio Máximo (operativo):** BUG/UGR fijan planes y Carta de Servicios; unidad local adapta calendario y operativa. |
+| **Hacer** | Ejecución cotidiana: préstamo/devolución, atención en mostrador, acceso libre, ordenación (**CDU y Ad Hoc**), Bibliomaker Máximo y alfabetización informacional. | **Colegio Máximo:** Personal local ejecuta servicios diarios aplicando procedimientos normalizados y catálogo **Granatensis** de la BUG. |
+| **Verificar** | Recogida de evidencias: recuento de préstamos/accesos, quejas en mostrador, encuestas (**LibQUAL / UGR**) e inspecciones/auditorías internas ISO 9001. | **BUG / UGR:** BUG diseña instrumentos, centraliza **CMI / Scrumtegy** y coordina auditorías; Colegio Máximo recoge datos y es auditado. |
+| **Actuar** | Acciones correctoras tras auditorías ISO 9001, resolución de incidencias en mostrador e integración en **Equipos de Mejora (EM)** y **Grupos de Trabajo (GT)**. | **BUG (decisión) / Colegio Máximo (ejecución):** BUG aprueba Planes de Mejora e inversión; unidad local aplica correcciones en sala y mostrador. |
+| **Salidas** | Usuarios atendidos, documentos prestados, puestos usados, formación impartida, prototipos Bibliomaker, satisfacción registrada e informes/memorias. | **Ambos (Emisor Local / Consolidador BUG):** Se generan por prestación directa local, pero BUG los evalúa y consolida en el Anuario institucional. |
+
+---
+
+## Trazabilidad Normativa (ISO 9001) y Evidencias Empíricas
+
+::: {style="display: flex; justify-content: center;"}
+```{mermaid}
+flowchart TD
+  EV["<b>Auditoría de Evidencias (Sesión 1 → ISO 9001)</b>"] --> OK["<b>✅ Conformidad Documental y de Resultados</b><br/>Cláusulas 4.2, 4.4, 5.1, 5.2, 7.2, 7.3, 8.1, 8.2.1, 8.4, 9.1, 9.3, 10.1–10.3<br/><i>(Carta Servicios BOJA, LibQUAL+, ISO 9001, EFQM 500+, CMI/Scrumtegy, DIGIBUG)</i>"]
+  EV --> NC["<b>🚨 NO CONFORMIDAD DETECTADA (Cláusula 5.3)</b><br/><i>Roles, responsabilidades y autoridades en la organización</i><br/>Ausencia de organigrama formal publicado o definición explícita<br/>de puestos y responsabilidades para la plantilla del Colegio Máximo"]
+
+  style EV fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style OK fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style NC fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
+```
+:::
+
+| Evidencia Analizada | Principio | Cláusula ISO 9001 | Tipología de Evidencia (Documento vs. Resultados) |
+| :--- | :--- | :--- | :--- |
+| **Carta de Servicios (BOJA) e informes anuales de seguimiento** | Enfoque al cliente | **8.2.1** (Comunicación cliente)<br/>**5.1.2** (Enfoque Alta Dirección) | • **Carta:** Documento *(compromisos públicos)*<br/>• **Seguimiento:** Evidencia de resultados *(cumplimiento)* |
+| **Encuestas periódicas (LibQUAL+ / UGR), grupos focales y quejas/sugerencias** | Enfoque al cliente | **9.1.2** (Satisfacción cliente)<br/>**10.2** (No conformidad y acción correctiva) | • **Evidencia de resultados:** Datos empíricos de percepción, estadísticas e informes de resolución. |
+| **Guía de Liderazgo (indicadores anuales) y Código Ético** | Liderazgo | **5.1.1** (Liderazgo/compromiso)<br/>**5.2** (Política) · **5.3** (Roles) | • **Guía/Código:** Documento *(directrices directivas)*<br/>• **Indicadores:** Evidencia de resultados *(auditoría anual)* |
+| **Ausencia de organigrama formal en el Colegio Máximo** | Compromiso de las personas | ⚠️ **Incumplimiento parcial:**<br/>**5.3** (Roles/autoridades)<br/>**7.1.2** (Personas) | • **Ausencia documental:** Deficiencia en la especificación formal de la estructura organizativa local. |
+| **Plan de Reconocimiento, Buenas Prácticas y Creatividad e Innovación** | Compromiso de las personas | **7.2** (Competencia)<br/>**7.3** (Toma conciencia) · **10.1** (Mejora) | • **Planes:** Documento *(metodología incentivos)*<br/>• **Satisfacción laboral:** Evidencia de resultados *(participación)* |
+| **Certificación ISO 9001 (desde 2007) y Mapa de Procesos formalizado** | Enfoque a procesos | **4.4** (SGC y procesos)<br/>**8.1** (Planificación/control operacional) | • **Mapa Procesos:** Documento *(interacción procesos)*<br/>• **Certificado AENOR/ISO:** Evidencia de resultados *(acreditación)* |
+| **Autoevaluaciones EFQM (400+, 500+), Grupos Mejora (GM) y Premio Iberoamericano** | Mejora | **10.1** (Mejora continua)<br/>**10.3** (Mejora SGC) · **9.3** (Revisión) | • **Evidencia de resultados:** Memorias de autoevaluación, sellos concedidos e informes de proyectos finalizados. |
+| **CMI / Scrumtegy, cargas de trabajo por punto y repositorio DIGIBUG** | Decisiones basadas en evidencia | **9.1.1** (Seguimiento/medición)<br/>**9.1.3** (Análisis y evaluación datos) | • **Evidencia de resultados:** Métricas cuantitativas, indicadores de rendimiento explotados y datos históricos. |
+| **Mapa de Alianzas, consorcios (CBUA, REBIUN) y convenios (ONCE, prisiones)** | Gestión de las relaciones | **8.4** (Control suministros externos)<br/>**4.2** (Partes interesadas) | • **Mapa/Convenios:** Documento *(acuerdos formalizados)*<br/>• **Proyectos conjuntos:** Evidencia de resultados *(memorias)* |
+
+::: {.callout-caution appearance="simple"}
+## Hallazgo de Auditoría — No Conformidad (Cláusula 5.3 ISO 9001)
+* **Requisito incumplido:** *Cláusula 5.3 — Roles, responsabilidades y autoridades en la organización.*
+* **Infracción detectada:** Ausencia de un organigrama formal publicado o de una definición documental explícita de puestos, responsabilidades y autoridades operativas para la plantilla propia de la **Biblioteca del Colegio Máximo**.
+:::

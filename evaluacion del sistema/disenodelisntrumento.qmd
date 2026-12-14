@@ -4,7 +4,7 @@ text: Propuesta de diseño del instrumento de calidad percibida
 
 # Diseño del instrumento de calidad percibida
 
-## **Diseño del Instrumento de Calidad Percibida (LibQUAL+)**
+## **LibQUAL+**
 
 ### Arquitectura Metodológica: Del Vacío Empírico a la Segmentación
 

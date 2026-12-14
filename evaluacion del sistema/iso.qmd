@@ -2,10 +2,6 @@
 text: ISOs
 ---
 
----
-title: "ISO 9001, ISO 9004 y EFQM"
----
-
 # **Sistema de Gestión de la Calidad (ISO 9001 y EFQM)**
 
 ## Arquitectura Sistémica y Ciclo PDCA (Colegio Máximo)

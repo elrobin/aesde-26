@@ -29,7 +29,7 @@ website:
             text: "Gestión de la calidad"
           - href: "evaluacion del sistema/disenodelisntrumento.qmd"
             text: "Diseño del instrumento"
-          - href: "evaluación del sistema/iso.qmd"
+          - href: "evaluacion del sistema/iso.qmd"
             text: "Normas ISO"
 
 format:

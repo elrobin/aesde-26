@@ -1,0 +1,115 @@
+---
+text: Indicadores 
+---
+---
+title: Indicadores de gestión y evaluación
+---
+
+# Indicadores y Criterios SMART
+
+## Marco Metodológico: Criterios SMART Aplicados al Sistema
+
+::: {style="display: flex; justify-content: center;"}
+```{mermaid}
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
+flowchart TD
+  S["<br/><b>S — Específicos (Specific)</b><br/>Desagregar por Colegio Máximo, servicio concreto<br/>y comunidad (Com./Doc. vs. Odontología)<br/>&nbsp;"]
+  M["<br/><b>M — Medibles (Measurable)</b><br/>Tasas, medias (1–5 / 0–10), % ocupación y volúmenes<br/><i>(≥85% 1.º contacto, ≥90% disp., ≥75% sala, ≥4/5)</i><br/>&nbsp;"]
+  A["<br/><b>A — Alcanzables (Achievable)</b><br/>Explotar sistemas institucionales existentes<br/><i>(Alma/Granatensis, PRADO, Secaba Lab, DIGIBUG, CMI)</i><br/>&nbsp;"]
+  R["<br/><b>R — Relevantes (Relevant)</b><br/>Cubrir brechas locales reales: accesibilidad,<br/>tiempos de envío, UX, saturación y exclusividad<br/>&nbsp;"]
+  T["<br/><b>T — De duración determinada (Time-bound)</b><br/>Curso 2026–27; periodicidad diaria, mensual,<br/>trimestral, anual o series históricas 2017–2025<br/>&nbsp;"]
+
+  S --> M --> A --> R --> T
+
+  style S fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style M fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style A fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style R fill:#f4f4f5,stroke:#606266,stroke-width:2px
+  style T fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
+```
+:::
+
+---
+
+## Arquitectura General del Cuadro de Indicadores (1–20)
+
+::: {style="display: flex; justify-content: center;"}
+```{mermaid}
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 45}}}%%
+flowchart TD
+  subgraph CAT ["Sistema de Indicadores — Biblioteca del Colegio Máximo / BUG (1–20)<br/>&nbsp;"]
+    direction TB
+    subgraph B1 ["Bloque I: Préstamo Domiciliario, Bibliografía y Cooperación CBUA (1–4)<br/>&nbsp;"]
+      direction LR
+      K1["<b>1. Disp. Bibliografía Rec.</b><br/>Leganto/PRADO + Alma"]
+      K2["<b>2. Satisfacción Préstamo</b><br/>Tótems + Secaba Lab"]
+      K3["<b>3. Éxito Intercampus/CBUA</b><br/>Flujo Alma/Primo"]
+      K4["<b>4. Tiempo Medio Entrega</b><br/>Días hábiles + calendario"]
+    end
+    subgraph B2 ["Bloque II: Atención en Mostrador, Espacios, Formación y Dispositivos (5–13)<br/>&nbsp;"]
+      direction LR
+      O1["<b>5–6. Mostrador</b><br/>≥85% 1.º contacto · Media 1–5"]
+      O2["<b>7–8. Bibliomaker y PCs</b><br/>Reservas · 63 equipos"]
+      O3["<b>9–11. Formación y Portátiles</b><br/>eCampus · ≥90% disp. · ≥4/5"]
+      O4["<b>12–13. Sala de Lectura</b><br/>≥75% ocup. · ≥4/5"]
+    end
+    subgraph B3 ["Bloque III: Nuevos Indicadores Transversales y Sostenibilidad (14–20)<br/>&nbsp;"]
+      direction LR
+      N1["<b>14–16. PI, Granatensis y Digitalización</b><br/>Tasa PI · 63,13 acc./us. · +133,3% dig."]
+      N2["<b>17–18. DIGIBUG, APC y Desideratas</b><br/>93.606 obj. · 649 APC · ISO 10.2"]
+      N3["<b>19–20. Colección Física y Sostenibilidad</b><br/>61% exclusividad · kWh/CO₂ · NEAE"]
+    end
+  end
+
+  style CAT fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
+  style B1 fill:#ffffff,stroke:#90caf9,stroke-width:1px
+  style B2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style B3 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+```
+:::
+
+---
+
+## Bloque I (Indicadores 1–4): Préstamo, Bibliografía y Cooperación
+
+| ID e Indicador | Datos Reales BUG (*Anuario 2024* / *2024–25*) | Datos Locales Colegio Máximo | Norma / Marco y Brecha de Cálculo |
+| :--- | :--- | :--- | :--- |
+| **1. Tasa de disponibilidad inmediata de bibliografía recomendada** | • **Préstamo domicilio UGR:** 158.389 (2020), 210.742 (2021), 325.225 (2022), 280.743 (2023), **312.618** (2024).<br/>• **CBUA:** 536 (2020), 350 (2021), 1.289 (2022), 1.387 (2023), **1.556** (2024).<br/>• **PI servidos / solicitados:** 2.916/2.468 (2020), 3.464/2.690 (2021), 3.044/2.094 (2022), 3.294/2.328 (2023), **3.421/2.284** (2024).<br/>• **2024:** **422.876 €** bibliografía básica; **895.730** tít. / **1.444.953** ej. monografías papel; **4.436.770** consultas Granatensis (**68,18**/usuario); **Leganto** integrado en todas las asignaturas de grado en **PRADO**; revisión de perfiles y ejemplares en préstamo; **Sanción Solidaria:** **522** ítems (2024); renovaciones automáticas sin reservas previas. | • **489 m²**, **170** puestos, **63** ordenadores.<br/>• Acceso libre: **CDU**, revistas alfabéticas, Odontología **Ad Hoc**.<br/>• **Biblioguía** enlaza a Granatensis (Com./Doc. y Odontología).<br/>• **Plantilla 2024:** **5** personas (1 A1, 4 C1/GIII).<br/>• **Horario:** L–V 8:30–20:30 h (8:30/9:00–20:30/21:00 según calendario UGR). | • **ISO 9000:2026:** **3.7.17** *eficacia*, **3.5.12** *confiabilidad*, **3.10.1** *característica* (Nota 3d: puntualidad, confiabilidad, disponibilidad, continuidad).<br/>• **Brecha:** Sin datos estadísticos de uso/disponibilidad en Leganto ni tasa local; requiere **analítica de Alma** filtrada por ubicación y lista Leganto. |
+| **2. Índice de satisfacción global con el préstamo domiciliario** | • **Encuestas 2024/2025** (tótems + **Secaba Lab**, n = **7.969**): global **4,83/5**; **Affect of Service** **8,35** (+1,46%); **Library as Place** **8,02** (+0,38%); **Information Control** **7,92** (+1,28%).<br/>• **2024:** **94%** NPS directivos UGR; **4,50/5** (78% NPS) partners/proveedores; **4,48/5** formación; **8,09** satisfacción personal (**87,09%** satisfechos).<br/>• **312.618** préstamos domicilio UGR; devolución en origen/buzones y Sanción Solidaria; trabajo Equipo Mejora (LibQUAL 2023, grupos focales, benchmarking). | • Sin informes locales de encuestas de satisfacción.<br/>• Única vía directa referenciada en web del centro: formulario *Quejas, sugerencias y felicitaciones*. | • **LibQUAL+** agrupa ServQual en *Affect of Service* (fiabilidad, capacidad de respuesta, empatía, seguridad), *Information Control* y *Library as Place*; **ISO 9000:2026 3.9.13** (*satisfacción del cliente*).<br/>• **Brecha:** Filtrar registros internos **Secaba Lab / tótems / LibQUAL+** por usuarios del Colegio Máximo e ítem específico de préstamo domiciliario. |
+| **3. Tasa de cumplimiento (éxito) intercampus y CBUA** | • **CBUA:** **1.556** (2024); **PI:** **3.421** servidos / **2.284** solicitados (2024); **Internacional 2024:** **146** servidos / **104** solicitados.<br/>• **Presupuesto complementario CBUA 2024:** **3.229.535 €**; revisión normativa Préstamo CBUA (2024).<br/>• **Alma + Primo (Granatensis):** TPS (tiempo real) y MIS/DSS (analítica); correo interno + aviso automático recogida; devolución en origen o buzones. | • Sin estadísticas públicas locales de intercampus o CBUA.<br/>• **Biblioguía** remite a Granatensis (Com./Doc. y Odontología). | • **ISO 9000:2026:** **3.7.17** *eficacia* y **3.5.12** *confiabilidad*.<br/>• **Brecha:** Anuario muestra volúmenes/totales (sin peticiones denegadas CBUA); extraer de **Alma** peticiones iniciadas o con punto de recogida en Colegio Máximo vs. satisfechas. |
+| **4. Tiempo medio de suministro intercampus y CBUA** | • Mismos datos globales BUG de satisfacción (**4,83/5**, 7.969 part.), **CBUA** (**1.556** en 2024) y **PI** (**3.421** servidos / **2.284** solicitados; **146/104** int.); revisión normativa **REBIUN/CBUA** (2024).<br/>• **Horario BUG 2024:** **88 h/semana** en **242 días**. | • **Horario:** L–V 8:30–20:30 h (8:30/9:00–20:30/21:00 según calendario UGR); vacaciones fijadas por Gerencia; cierres puntuales (ej. patrón Com./Doc., **20 de marzo de 2026**).<br/>• **5** personas (1 A1, 4 C1/GIII); sin métricas locales públicas. | • **ISO 9000:2026 3.10.1** Nota 3d: características de tiempo (*puntualidad, confiabilidad, disponibilidad, continuidad*).<br/>• **Brecha:** Calcular en **Alma** días hábiles entre petición en Granatensis y aviso de disponibilidad en mostrador (excluyendo cierres UGR) y cruzar con satisfacción local. |
+
+---
+
+## Bloque II (Indicadores 5–13): Fichas Operativas de Servicio
+
+| ID e Indicador | Servicio y Objetivo (2026–27) | Concepto, Fórmula y Definiciones | Fuente de Datos, Periodicidad y Limitaciones |
+| :--- | :--- | :--- | :--- |
+| **5. Tasa de resolución en primer contacto** | **Servicio:** Consulta y referencia en mostrador.<br/>**Objetivo:** Resolver al menos el **85%** en primer contacto en el curso **2026–27**. | • **Dimensión:** Rendimiento (**eficacia**).<br/>• **Consulta:** Solicitud por cualquier canal *(presencial, teléfono, correo o chat)* clasificada por tema *(acceso recursos-e, localización, bibliografía rec., servicios u otras)*.<br/>• **Resuelta 1.º contacto:** Respondida en el momento, sin derivar ni aplazar. | • **Fuente:** Registro de consultas del punto de información (hoja de cálculo o estadística).<br/>• **Periodicidad:** Curso (**1 sept. – 31 ago.**).<br/>• **Limitaciones:** Posible subregistro de consultas o derivaciones; criterio parcialmente subjetivo; derivar bien no es fallo; excluye *La Biblioteca Responde* si no se integra. |
+| **6. Valoración media de la atención recibida** | **Servicio:** Consulta y referencia en mostrador.<br/>**Objetivo:** Resolución satisfactoria complementaria al 1.º contacto. | • **Dimensión:** **Percepción de calidad** / satisfacción.<br/>• **Puntuación:** *"¿Cómo valoras la atención recibida en el punto de información?"* (**1** = muy mala, **5** = muy buena) a usuarios con consulta. | • **Fuente:** Encuesta breve con **QR** o encuesta general de satisfacción.<br/>• **Limitaciones:** Encuesta puede requerir creación; sesgo de respuesta (extremos); mide percepción y no exactitud técnica; media poco fiable con pocas respuestas. |
+| **7. Cantidad de personas que utilizan el Bibliomaker** | **Servicio:** Bibliomaker.<br/>**Objetivo:** Conocer número de personas que utilizan el espacio. | • **Definición:** Cuántas personas acuden al espacio Bibliomaker durante el horario de la biblioteca. | • **Fuente:** Registro de reserva del Bibliomaker.<br/>• **Limitaciones:** Personas pueden no aparecer pese a reservar (*no-show*) y no se sabe cuánto tiempo permanecieron. |
+| **8. Cantidad de personas en puestos de ordenadores** | **Servicio:** Puestos de ordenadores.<br/>**Objetivo:** Saber demanda de equipos y si son suficientes. | • **Definición:** Número de personas que utilizan los puestos de ordenadores. | • **Fuente:** Registro de personas que piden un puesto de ordenador.<br/>• **Limitaciones:** Sin registro de lista de espera; si hay puestos libres, se registra a la primera persona que solicita uso. |
+| **9. Formación** | **Servicio:** Cursos ofrecidos por la Biblioteca.<br/>**Objetivo:** Aumentar asistencias por usuario en **2026–27** respecto al curso anterior. | • **Modalidades:** Programación completa por centros *(inscripción talleres virtuales)*, cursos a la carta *(petición, sin créditos)*, talleres virtuales (**eCampus**) y talleres con reconocimiento de créditos. | • **Fuentes:** *GestorCursos* (`biblioteca.ugr.es/static/GestorCursos/*/cursos/bibliotecas`), formulario cursos a la carta y **ecampus.ugr.es**.<br/>• **Limitaciones:** Oferta dispersa en varios canales; cursos a la carta sin créditos; talleres con créditos sujetos a condiciones propias. |
+| **10. Porcentaje de solicitudes de préstamo atendidas** | **Servicio:** Préstamo de portátiles y otros dispositivos.<br/>**Objetivo:** Atender al menos el **90%** durante **2026–2027**. | • **Dimensión:** **Eficacia**.<br/>• **Fórmula:** `(Solicitudes atendidas / Total de solicitudes recibidas) × 100` *(dispositivo proporcionado)*. | • **Fuente:** Registro de préstamos y solicitudes.<br/>• **Periodicidad:** **Mensual**.<br/>• **Limitaciones:** No mide satisfacción del usuario ni calidad del dispositivo. |
+| **11. Nivel de satisfacción con préstamo de dispositivos** | **Servicio:** Préstamo de portátiles y otros dispositivos.<br/>**Objetivo:** Valoración media mínima de **4 / 5** durante **2026–2027**. | • **Dimensión:** **Satisfacción**.<br/>• **Fórmula:** `Suma de puntuaciones obtenidas / Número total de respuestas` (escala **1** muy insatisfecho a **5** muy satisfecho). | • **Fuente:** Encuestas realizadas a los usuarios.<br/>• **Periodicidad:** **Trimestral**.<br/>• **Limitaciones:** Depende de participación voluntaria. |
+| **12. Porcentaje de ocupación de puestos de estudio** | **Servicio:** Sala de lectura y puestos de estudio.<br/>**Objetivo:** Ocupación media mínima del **75%** durante **2026–2027**. | • **Dimensión:** **Eficiencia y utilización**.<br/>• **Fórmula:** `(Número de puestos ocupados / Número total de puestos disponibles) × 100` en el momento de medición. | • **Fuente:** Recuentos de ocupación realizados por el personal.<br/>• **Periodicidad:** **Diaria**, con cálculo de **media mensual**.<br/>• **Limitaciones:** Varía según época del año y horarios. |
+| **13. Nivel de satisfacción con la sala de lectura** | **Servicio:** Sala de lectura y puestos de estudio.<br/>**Objetivo:** Valoración media mínima de **4 / 5** durante **2026–2027**. | • **Dimensión:** **Satisfacción**.<br/>• **Fórmula:** `Suma de puntuaciones obtenidas / Número total de respuestas` (**1–5** sobre comodidad, iluminación, limpieza, silencio y disponibilidad). | • **Fuente:** Encuestas de satisfacción realizadas a los usuarios.<br/>• **Periodicidad:** **Trimestral**.<br/>• **Limitaciones:** Percepción subjetiva según necesidades de cada usuario. |
+
+---
+
+## Bloque III (Indicadores 14–20): Nuevos Indicadores Identificados con IA
+
+| ID e Indicador | Servicio / Ámbito | Datos Reales BUG | Datos Reales Colegio Máximo | Brecha / Lacuna Detectada |
+| :--- | :--- | :--- | :--- | :--- |
+| **14. Préstamo Interbibliotecario (PI) externo**<br/>*(Volumen y tasa suministro)* | PI nacional e internacional *(≠ intercampus/CBUA)* | **Servidos / Solicitados:** 2020 (2.916 / 2.468), 2021 (3.464 / 2.690), 2022 (3.044 / 2.094), 2023 (3.294 / 2.328: 2.422 art. y 872 libros), 2024 (3.421 / 2.284). **Internacional 2024:** 146 servidos / 104 solicitados. | **Servidos:** 112 (2018) y 109 (2019); aumento pedidos 2020 vs. 2019 *(Anuarios 2018–2020)*. | Sin datos locales desagregados **2021–2025** ni **tasa de éxito** publicada del centro. |
+| **15. Uso catálogo Granatensis, descargas y rentabilidad recursos-e** | Biblioteca Electrónica y Biblioguías *(Revistas, libros-e, BD, guías)* | **Granatensis:** 3.739.683 consultas (2023); 4.436.770 (2024; **68,18** acc./usuario); **63,13** acc./usuario (2025). **Colección 2025:** >883.000 libros-e, >64.000 revistas-e, 220 BD, **100% OpenAthens**. **2023:** 4.959.565 consultas BD y 3.138.168 descargas. **Rentabilidad 2020:** **81%** *(Anuario 2021)*. | **Biblioguía** curada para Com./Doc. y Odontología, sin estadísticas de accesos, búsquedas o descargas por facultad/punto. | Faltan métricas locales de clics en Biblioguías, descargas por área temática y tasa de éxito en acceso remoto (**OpenAthens / VPN**). |
+| **16. Solicitudes de digitalización de artículos atendidas** | Digitalización de revistas impresas *(PDI y doctorado vía Granatensis, desde mayo 2024)* | **57** solicitudes en **2024** (desde mayo) y **133** en **2025** (**+133,3%** vs. 2024). | Sin desagregación publicada sobre revistas impresas del Colegio Máximo o pedidos de su PDI/doctorandos. | Extraer de **Alma / Granatensis** pedidos por biblioteca propietaria (Colegio Máximo) y tiempo medio de respuesta. |
+| **17. Producción científica DIGIBUG, asesoramientos PDI y gestión APC** | Apoyo a Investigación *(DIGIBUG, CRIS, Acreditación/Sexenios, Publicación)* | **DIGIBUG:** 38.664 (2017), 71.112 (2023), 86.389 (2024) y **93.606** objetos en **2025** (11.457 tesis, 68.331 inv., 2.454 TFG/TFM, 1.095 docencia, 18.944 patrimonio, 217 datos); **Distintivo FECYT 2025** y **144.º / 4.522** repositorios. **2025:** **458** asesoramientos PDI en centros, 10.182 ítems, 293 evaluación curricular, 733 perfiles, 1.174 publicación, 85 datos, 600 evaluadas. **APC:** 547 / 10 acuerdos (2024) → **649 / 14 acuerdos** (2025). | *Anuario 2025* indica prestación en bibliotecas de centro, sin desglose local del Colegio Máximo ni depósitos de Com./Doc. y Odontología. | Falta registro local de asesorías de sexenios/acreditaciones y producción depositada por comunidad del centro. |
+| **18. Quejas, sugerencias, felicitaciones y solicitudes de compra (Desideratas)** | Relación usuarios y adquisiciones participativas *(Carta de Servicios)* | Acceso a formulario institucional *Quejas, sugerencias y felicitaciones* y *La Biblioteca Responde* (*Solicitud de Compra*); vinculada a **ISO 9001 cláusula 10.2** y Carta de Servicios. | Enlace directo en web del centro y canal de desideratas, pero sin estadísticas publicadas de volumen ni plazos. | Falta publicar o extraer internamente volumen, tipología y tiempo de resolución en el Colegio Máximo. |
+| **19. Volumen, exclusividad y organización colección física** *(Calidad Información)* | Colección física y catalogación *(Acceso libre)* | **Monografías impresas:** 895.730 tít. / 1.444.953 ej. (2024) → **909.180 tít. / 1.454.810 ej.** (2025). **Periódicas papel 2025:** **13.457** títulos. | **Única dimensión con datos locales confirmados:** acceso libre (**CDU**), revistas alfabéticas, Odontología (**Ad Hoc**). *Anuario 2020:* **27.864** ej., **61,00%** exclusividad, **129** fondo antiguo exclusivo y **288** revistas exclusivas. | Datos locales de exclusividad y volumen total sin actualizar de forma desagregada en **2024 y 2025**. |
+| **20. Sostenibilidad ambiental y accesibilidad / inclusión de espacios** | Infraestructuras, sostenibilidad y diversidad *(Estrategia BUG 2024–2031)* | **Totales UGR:** **2024:** 938.596 kWh (-18,11%), 5.973 m³ agua (-8,44%), 316.181 m³ gas (-94,34%), **133.715 kg CO₂/m²**. **2025:** 913.996 kWh (-2,62%), 5.936 m³ agua (-0,62%), 423.578 m³ gas (+33%). **Inclusión (2023):** *Equipo Discapacidad e Inclusión* (protocolo, **NEAE**, señalética, ayudas técnicas: lupas, atriles, auriculares). | Sin mediciones locales de consumo para los **489 m²** ni auditorías publicadas de accesibilidad/ayudas técnicas en el centro. | Consumos son estimaciones globales sobre totales UGR; planes de inclusión sin indicadores publicados por centro. |
+
+::: {.callout-tip appearance="simple"}
+## Síntesis 
+El diagnóstico conjunto de los **20 indicadores** revela una fuerte **asimetría entre la red BUG y el subsistema local**: mientras el nivel central dispone de series consolidadas (**312.618** préstamos, **4,83/5** en satisfacción con Secaba Lab, **93.606** objetos en DIGIBUG y **649** APC), en el **Colegio Máximo** solo la **Calidad de la Información** (CDU / *Ad Hoc* / 61% de exclusividad) cuenta con datos locales verificados, exigiendo explotar **Alma/Granatensis** y registros de mostrador bajo criterios **SMART**.
+:::

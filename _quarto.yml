@@ -15,7 +15,7 @@ website:
       - section: "Biblioteca Colegio Máximo"
         contents:
           - href: "presentacion de la biblioteca/t1s1.qmd"
-            text: "Datos generales y objetivos"
+            text: "Datos generales"
           - href: "descripcion del sistema/flujosdetrabajo.qmd"
             text: Flujos de trabajo
 
@@ -23,7 +23,7 @@ website:
         contents:
           - href: "descripcion del sistema/gestioncalidad.qmd"
             text: "Gestión de calidad"
-          - href: "descripcion del sistema/estandarescalidad"
+          - href: "evaluacion del sistema/estandarescalidad.qmd"
             text: Estandares de Calidad
           - href: evaluacion del sistema\iso.qmd
             text: ISO
@@ -35,6 +35,10 @@ website:
           - href: "benchmarking/benchmarking.qmd"
             text: "Benchmarking"
 
+      - section: "Dashboard"
+        contents:
+          - href: "benchmarking/objetivosdashboard.qmd"
+            text: "Objetivos del Dashboard"
           
 
 format:

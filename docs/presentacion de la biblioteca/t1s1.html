@@ -93,6 +93,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 <link rel="stylesheet" href="../styles.css">
@@ -107,7 +110,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Biblioteca Colegio Máximo</a></li><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Datos generales y objetivos</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Biblioteca Colegio Máximo</a></li><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Datos generales</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -161,7 +164,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../presentacion de la biblioteca/t1s1.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Datos generales y objetivos</span></a>
+ <span class="menu-text">Datos generales</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -189,7 +192,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../descripcion del sistema/estandarescalidad" class="sidebar-item-text sidebar-link">
+  <a href="../evaluacion del sistema/estandarescalidad.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Estandares de Calidad</span></a>
   </div>
 </li>
@@ -254,6 +257,23 @@ ul.task-list li input[type="checkbox"] {
 >>>>>>> d8b60ff4b74a5fc067a9f7b9851a71e858cde495
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Dashboard</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../benchmarking/objetivosdashboard.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Objetivos del Dashboard</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -275,7 +295,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Biblioteca Colegio Máximo</a></li><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Datos generales y objetivos</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Biblioteca Colegio Máximo</a></li><li class="breadcrumb-item"><a href="../presentacion de la biblioteca/t1s1.html">Datos generales</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Datos generales</h1>
 </div>
@@ -314,6 +334,53 @@ ul.task-list li input[type="checkbox"] {
 <section id="servicios-que-ofrece" class="level2">
 <h2 class="anchored" data-anchor-id="servicios-que-ofrece">Servicios que ofrece</h2>
 <p>La biblioteca ofrece diferentes servicios</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-servicios-biblioteca" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-servicios-biblioteca-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+<pre class="mermaid mermaid-js" data-label="fig-servicios-biblioteca">flowchart LR
+    A[Biblioteca Colegio Máximo]
+
+    A --&gt; B[Consulta y referencia]
+    B --&gt; B1["Consulta de fondos (Acceso libre y remoto solo personal univ.)"]
+    B --&gt; B2["Orientación y búsqueda (Presencial y remota)"]
+
+    A --&gt; C[Préstamo]
+    C --&gt; C1["Modalidades varias (Incluye interbibliotecario)"]
+    C --&gt; C2["Condiciones adaptadas (Plazos y material según usuario)"]
+
+    A --&gt; D[Formación de usuarios]
+    D --&gt; D1["Cursos sobre el uso de la biblioteca"]
+
+    A --&gt; E[Recursos digitales]
+    E --&gt; E1["Bases de datos, revistas y libros electrónicos"]
+    E --&gt; E2["Áreas: Odontología, Comunicación y Documentación"]
+
+    A --&gt; F[Espacios de estudio y lectura]
+    F --&gt; F1["Salas y puestos para consultar, estudiar y trabajar"]
+
+    A --&gt; G[Bibliomaker]
+    G --&gt; G1["Espacio de creación y herramientas (Todos los usuarios)"]
+
+    style A fill:#1b4965,stroke:#0d2838,color:#ffffff
+    style B fill:#cae9ff,stroke:#1b4965
+    style C fill:#cae9ff,stroke:#1b4965
+    style D fill:#cae9ff,stroke:#1b4965
+    style E fill:#cae9ff,stroke:#1b4965
+    style F fill:#cae9ff,stroke:#1b4965
+    style G fill:#cae9ff,stroke:#1b4965
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-servicios-biblioteca-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Mapa de servicios de la Biblioteca Colegio Máximo
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
 <ul>
 <li><p><strong>Consulta y referencia</strong>: Consulta de libros y otros materiales, con fondos disponibles en acceso libre y de forma remota, aunque solo a personal universitario. Y orientación sobre el uso de la biblioteca, sus recursos y la localización de información, tanto presencial como remota.</p></li>
 <li><p><strong>Prestamo</strong>: Ofrece diferentes prestamos, como el interbibliotecario, pero las exigencia de tiempo y tipo de material cambia según el tipo de usuario.</p></li>

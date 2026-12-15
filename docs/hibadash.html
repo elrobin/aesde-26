@@ -1,0 +1,2344 @@
+<!doctype html>
+<html lang="es">
+ <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline' blob: https://cdn.tailwindcss.com/3.4.17 https://unpkg.com/lucide@1.43.0/dist/umd/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/ https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/ https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/ https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.32.0/ https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/ https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://cdn.jsdelivr.net/npm/mathjs@12.4.3/lib/browser/ https://cdn.jsdelivr.net/npm/three@0.160.0/build/ https://cdn.jsdelivr.net/npm/tone@14.9.17/build/ https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/ https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/ https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/ https://cdn.jsdelivr.net/npm/cytoscape@3.34.3/dist/ https://unpkg.com/roughjs@4.6.6/bundled/;style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/css https://fonts.googleapis.com/css2 https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/ https://cdn.jsdelivr.net/npm/iconoir@7.12.1/css/;img-src 'self' blob: data: https://unpkg.com/leaflet@1.9.4/dist/images/ https://cdn.jsdelivr.net/npm/heroicons@2.2.0/ https://lh3.googleusercontent.com https://contribution.usercontent.google.com https://lh3.google.com/rd-notebooklm/ https://lh3-dz.googleusercontent.com/notebooklm-qual/ https://lh3-dz.sandbox.google.com/rd-notebooklm-qual/ https://lh3-dy.googleusercontent.com/notebooklm/ https://lh3-dy.sandbox.google.com/rd-notebooklm/;font-src 'self' data: https://fonts.gstatic.com/s/ https://fonts.gstatic.com/l/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/fonts/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/fonts/ https://www.gstatic.com/external_hosted/katex/dist/fonts/;connect-src 'self' https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/ https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/ https://cdn.jsdelivr.net/npm/plotly.js@2.32.0/dist/topojson/;frame-src 'none';media-src 'self' blob: data:;object-src 'none';base-uri 'none';form-action 'none';worker-src 'self' blob:">
+  <script>document.addEventListener('securitypolicyviolation',function(e){try{var u=e.blockedURI||'',s=e.sourceFile||'';if(!/^https?:/i.test(u)||/^(chrome|moz|safari|safari-web)-extension(:|$)/i.test(s)){return;}window.parent.postMessage({version:'1.0',action:'ResourceBlocked',payload:{uri:u,directive:e.effectiveDirective||''}},'*');}catch(_){}});</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="vitals">
+  <title>Cuadro de Mando de Calidad y Rendimiento — Biblioteca del Colegio Máximo (UGR)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&amp;family=Figtree:wght@300..900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Vitals) */
+      --background: #ffffff;
+      --surface-container-low: #f1f7f8;
+      --surface-container: #e3f1f3;
+      --surface-container-high: #d5e9ec;
+
+      /* Text */
+      --on-surface: #1b2b33;
+      --on-surface-variant: #46585f;
+
+      /* Rules */
+      --outline: #7b9198;
+      --outline-variant: #d5e3e5;
+
+      /* Accents */
+      --primary: #0f7c8a;
+      --on-primary: #ffffff;
+      --primary-container: #e3f1f3;
+      --on-primary-container: #0a5560;
+      --secondary: #1d5e3a;
+      --tertiary: #2e7d4f;
+      --error: #b3261e;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #0f7c8a;
+      --data-2: #2e7d4f;
+      --data-3: #b86e00;
+      --data-4: #5c5fb0;
+      --data-context: #b8c7ca;
+
+      /* Fonts */
+      --font-headline: 'Figtree', sans-serif;
+      --font-body: 'Atkinson Hyperlegible', sans-serif;
+      --font-label: 'Figtree', sans-serif;
+
+      /* Shape */
+      --rounded: 0.625rem;
+      --rounded-lg: 0.875rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --top-bar: 6px solid var(--primary);
+      --status-bar-width: 4px;
+      --card-border: 1px solid var(--outline-variant);
+      --card-lift: 0 1px 2px rgb(27 43 51 / 0.05), 0 6px 16px rgb(27 43 51 / 0.05);
+
+      /* Shared semantic & focus tokens */
+      --positive: #1d5e3a;
+      --warning: #8a5300;
+      --warning-bg: #fdf3e2;
+      --ok-bg: #e7f4ec;
+      --alert-bg: #fbeceb;
+      --focus: #0f7c8a;
+
+      /* Dashboard type scale */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      color: var(--on-surface);
+      background-color: var(--surface-container-low);
+      border-top: var(--top-bar);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-xl);
+      padding: var(--space-lg) var(--space-lg) var(--space-2xl);
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Header */
+    .hero-header {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg) var(--space-xl);
+      box-shadow: var(--card-lift);
+    }
+
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--on-primary-container);
+      margin: 0 0 var(--space-sm);
+    }
+
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--display-size);
+      letter-spacing: -0.015em;
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .lede {
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      color: var(--on-surface-variant);
+      max-width: 72ch;
+      margin: var(--space-sm) 0 var(--space-md);
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm) var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--card-border);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .meta-item strong {
+      color: var(--on-surface);
+      font-weight: 700;
+    }
+
+    /* Top KPI grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .status-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .status-card[data-status="ok"] { border-left-color: var(--tertiary); }
+    .status-card[data-status="alert"] { border-left-color: var(--error); }
+
+    .kpi-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+
+    .kpi-value {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: clamp(1.5rem, 1.25rem + 0.8vw, 1.875rem);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0 0;
+    }
+
+    .kpi-sub {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Chips */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--rounded-full);
+      white-space: nowrap;
+      line-height: 1.2;
+    }
+
+    .chip[data-status="ok"] {
+      background: var(--ok-bg);
+      color: var(--secondary);
+    }
+
+    .chip[data-status="alert"] {
+      background: var(--alert-bg);
+      color: var(--error);
+    }
+
+    .chip[data-status="info"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .chip[data-status="neutral"] {
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      border: var(--card-border);
+    }
+
+    .chip svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      letter-spacing: -0.015em;
+      line-height: 1.18;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .section-desc {
+      color: var(--on-surface-variant);
+      margin: 0;
+      max-width: 72ch;
+    }
+
+    /* Filter Bar (5 area buttons) */
+    .filter-panel {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .filter-btn:hover {
+      background: var(--surface-container-low);
+      box-shadow: 0 0 0 1px var(--primary);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .filter-btn[aria-pressed="true"]:hover {
+      background: var(--on-primary-container);
+    }
+
+    .filter-count {
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: 0.1rem 0.45rem;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--on-primary-container);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .filter-btn[aria-pressed="true"] .filter-count {
+      background: var(--background);
+      color: var(--on-primary-container);
+    }
+
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: var(--card-border);
+    }
+
+    .filter-status {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .text-action-btn {
+      min-height: 44px;
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-primary-container);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .text-action-btn:hover {
+      background: var(--surface-container);
+    }
+
+    /* Indicator Expandable Cards */
+    .cards-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-md);
+    }
+
+    .indicator-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+      transition: box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .indicator-card[data-status="ok"] { border-left-color: var(--tertiary); }
+    .indicator-card[data-status="alert"] { border-left-color: var(--error); }
+
+    .indicator-card.is-open {
+      box-shadow: var(--card-lift);
+    }
+
+    .card-toggle {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .card-toggle:hover {
+      background: var(--surface-container-low);
+    }
+
+    .card-header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      width: 100%;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-md);
+      width: 100%;
+    }
+
+    .card-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.3;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .chevron-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: 0.3rem 0.7rem;
+      border-radius: var(--rounded-full);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .chevron-icon {
+      width: 16px;
+      height: 16px;
+      transition: transform var(--dur-short) var(--ease-in-out);
+    }
+
+    .card-toggle[aria-expanded="true"] .chevron-icon {
+      transform: rotate(180deg);
+    }
+
+    .card-summary-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm) var(--space-lg);
+      width: 100%;
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    .summary-metric {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+
+    .summary-metric-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .summary-metric-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.0625rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    /* Card Expanded Body */
+    .card-body {
+      padding: 0 var(--space-lg) var(--space-lg);
+      border-top: var(--card-border);
+      background: var(--background);
+      animation: fadeSlideIn var(--dur-short) var(--ease-out);
+    }
+
+    .card-body[hidden] {
+      display: none;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card-chart-section {
+      margin-top: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .chart-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-sm);
+    }
+
+    .chart-heading {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .chart-sub {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0.15rem 0 0;
+    }
+
+    .chart-switch {
+      display: inline-flex;
+      gap: var(--space-xs);
+      flex-wrap: wrap;
+    }
+
+    .chart-switch-btn {
+      min-height: 36px;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+    }
+
+    .chart-switch-btn[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .chart-box {
+      position: relative;
+      min-height: 270px;
+      height: 280px;
+      width: 100%;
+      background: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+      border: 1px solid var(--outline-variant);
+    }
+
+    .chart-box-tall {
+      min-height: 420px;
+      height: 440px;
+    }
+
+    .chart-note {
+      margin: var(--space-sm) 0 0;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      color: var(--on-surface-variant);
+    }
+
+    .chart-note strong {
+      color: var(--on-surface);
+    }
+
+    /* Card Detail Grid */
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+
+    .detail-box {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .detail-box-gap {
+      background: var(--warning-bg);
+      border-color: var(--outline);
+    }
+
+    .detail-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-primary-container);
+      margin: 0;
+    }
+
+    .detail-box-gap .detail-label {
+      color: var(--warning);
+    }
+
+    .detail-text {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+
+    .formula-block {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      background: var(--surface-container-low);
+      padding: var(--space-sm);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      margin-top: var(--space-xs);
+      overflow-x: auto;
+    }
+
+    /* Benchmark Section */
+    .benchmark-panel {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: var(--card-border);
+      border-radius: var(--rounded);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+
+    thead th {
+      background: var(--surface-container-low);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface-variant);
+      text-align: left;
+      padding: 0.65rem 0.85rem;
+      border-bottom: 2px solid var(--outline-variant);
+      white-space: nowrap;
+    }
+
+    th.num, td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    tbody td {
+      padding: 0.55rem 0.85rem;
+      border-bottom: 1px solid var(--outline-variant);
+      color: var(--on-surface);
+    }
+
+    tbody tr.highlight-row {
+      background: var(--ok-bg);
+      font-weight: 700;
+    }
+
+    tbody tr.total-row {
+      background: var(--surface-container-low);
+      font-weight: 700;
+      border-top: 2px solid var(--outline);
+    }
+
+    /* Footer */
+    .dashboard-footer {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .dashboard-footer strong {
+      color: var(--on-surface);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 760px) {
+      .card-summary-metrics {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+      }
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-sm) var(--space-sm) var(--space-xl);
+        gap: var(--space-lg);
+      }
+      .hero-header,
+      .filter-panel,
+      .benchmark-panel,
+      .dashboard-footer {
+        padding: var(--space-md);
+      }
+      .card-toggle {
+        padding: var(--space-md);
+      }
+      .card-body {
+        padding: 0 var(--space-md) var(--space-md);
+      }
+      .card-chart-section {
+        padding: var(--space-sm);
+      }
+      .card-title-row {
+        flex-direction: column;
+        gap: var(--space-sm);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+ </head>
+ <body>
+  <main class="page-grid">
+   <!-- HEADER -->
+   <header class="hero-header">
+    <p class="kicker">Universidad de Granada · Biblioteca Universitaria (BUG) · Campus de Cartuja</p>
+    <h1 class="title">Cuadro de Mando de Calidad y Rendimiento — Biblioteca del Colegio Máximo</h1>
+    <p class="lede">Sistema interactivo de seguimiento para los 20 indicadores estratégicos orientados a las Facultades de Comunicación y Documentación y de Odontología. Integra series históricas reales de la BUG (2013–2025), ratios locales documentados, metas 2026–2027 y diagnóstico de brechas de datos.</p>
+    <div class="meta-strip">
+     <span class="meta-item"><strong>Punto de servicio:</strong> Colegio Máximo (1 de 21)</span> <span class="meta-item"><strong>Serie analizada:</strong> Anuarios BUG 2013–2025</span> <span class="meta-item"><strong>Horizonte de metas:</strong> 2026–2027</span> <span class="meta-item"><strong>Actualizado:</strong> diciembre 2026</span> <span class="meta-item"><strong>Contacto centro:</strong> bibinfomaximo@ugr.es</span>
+    </div>
+   </header>
+   <!-- TOP-LINE KPI SUMMARY -->
+   <section aria-label="Resumen ejecutivo de indicadores">
+    <div class="kpi-grid">
+     <article class="status-card" data-status="alert">
+      <div class="kpi-top">
+       <span class="kpi-label">Cobertura del cuadro</span> <span class="chip" data-status="alert"> 
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+         <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" />
+        </svg> Brecha 
+       </span>
+      </div>
+      <p class="kpi-value">20 indicadores</p>
+      <p class="kpi-sub">14 con series BUG reales · 6 con brecha crítica ILS/SLA (Meta: trazabilidad local completa)</p>
+     </article>
+     <article class="status-card" data-status="ok">
+      <div class="kpi-top">
+       <span class="kpi-label">Ratio alumnos / personal local</span> <span class="chip" data-status="ok"> 
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+         <polyline points="20 6 9 17 4 12" />
+        </svg> Cumple 
+       </span>
+      </div>
+      <p class="kpi-value">209,2</p>
+      <p class="kpi-sub">5 bibliotecarios · 1.046 alum. (−17,9 % carga frente a 254,7 global BUG)</p>
+     </article>
+     <article class="status-card" data-status="ok">
+      <div class="kpi-top">
+       <span class="kpi-label">Circulación y bibliografía BUG</span> <span class="chip" data-status="ok"> 
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+         <polyline points="20 6 9 17 4 12" />
+        </svg> Cumple 
+       </span>
+      </div>
+      <p class="kpi-value">329.881</p>
+      <p class="kpi-sub">Préstamos en 2025 (+5,5 % vs. 2024) · 100 % bibliografía básica enlazada</p>
+     </article>
+     <article class="status-card" data-status="ok">
+      <div class="kpi-top">
+       <span class="kpi-label">Satisfacción física (Tótems BUG)</span> <span class="chip" data-status="ok"> 
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+         <polyline points="20 6 9 17 4 12" />
+        </svg> Cumple 
+       </span>
+      </div>
+      <p class="kpi-value">8,02 / 10</p>
+      <p class="kpi-sub">Espacio 2024–2025 (7.969 resp.) · Meta ≥ 8,0/10 · 91,7 % satisfechos en 2023</p>
+     </article>
+    </div>
+   </section>
+   <!-- INTERACTIVE EXPLORER WITH 5 AREA FILTER BUTTONS -->
+   <section aria-labelledby="explorer-heading">
+    <div class="section-header" style="margin-bottom: var(--space-md);">
+     <h2 id="explorer-heading" class="section-title">Explorador interactivo de indicadores</h2>
+     <p class="section-desc">Filtra por área de gestión y pulsa sobre cualquier tarjeta desplegable para consultar su gráfico con línea de meta discontinua, fórmula de cálculo, comparativa local frente a la red BUG y diagnóstico de brechas.</p>
+    </div>
+    <div class="filter-panel" style="margin-bottom: var(--space-lg);">
+     <div class="filter-bar" role="group" aria-label="Filtrar indicadores por área de gestión">
+      <button type="button" class="filter-btn" data-area="Préstamo y circulación" aria-pressed="false" onclick="toggleAreaFilter(this)"> <span>Préstamo y circulación</span> <span class="filter-count" id="count-prestamo">8</span> </button> <button type="button" class="filter-btn" data-area="Espacios, equipamiento y tecnología" aria-pressed="false" onclick="toggleAreaFilter(this)"> <span>Espacios, equipamiento y tecnología</span> <span class="filter-count" id="count-espacios">4</span> </button> <button type="button" class="filter-btn" data-area="Formación de usuarios" aria-pressed="false" onclick="toggleAreaFilter(this)"> <span>Formación de usuarios</span> <span class="filter-count" id="count-formacion">1</span> </button> <button type="button" class="filter-btn" data-area="Recursos electrónicos, investigación y colección" aria-pressed="false" onclick="toggleAreaFilter(this)"> <span>Recursos electrónicos, investigación y colección</span> <span class="filter-count" id="count-recursos">5</span> </button> <button type="button" class="filter-btn" data-area="Quejas, transparencia y sostenibilidad" aria-pressed="false" onclick="toggleAreaFilter(this)"> <span>Quejas, transparencia y sostenibilidad</span> <span class="filter-count" id="count-quejas">2</span> </button>
+     </div>
+     <div class="filter-toolbar">
+      <p class="filter-status" id="filter-status-text">Mostrando los 20 indicadores estratégicos en las 5 áreas de gestión. Pulsa un área para filtrar.</p>
+      <div class="toolbar-actions">
+       <button type="button" class="text-action-btn" onclick="expandVisibleCards()">Expandir visibles</button> <button type="button" class="text-action-btn" onclick="collapseAllCards()">Contraer todas</button>
+      </div>
+     </div>
+    </div>
+    <div class="cards-stack" id="cards-container"></div>
+   </section>
+   <!-- STRUCTURAL POSITIONING BENCHMARK (TABLA 18 BUG) -->
+   <section aria-labelledby="benchmark-heading" class="benchmark-panel">
+    <div class="section-header">
+     <h2 id="benchmark-heading" class="section-title">¿Cómo se sitúa el Colegio Máximo en carga estudiantil frente al resto de bibliotecas de la UGR?</h2>
+     <p class="section-desc">Comparativa estructural de estudiantes de grado por bibliotecario según el Anuario BUG 2017 (Tabla 18, pág. 85). En este indicador, un valor más bajo indica mayor capacidad de atención personalizada.</p>
+    </div>
+    <div class="chart-box chart-box-tall">
+     <canvas id="benchmark-chart" aria-label="Gráfico de barras horizontales comparando alumnos por bibliotecario en 19 centros UGR frente a la media BUG de 254,7"></canvas>
+    </div>
+    <p class="chart-note"><strong>Cómo leer este gráfico:</strong> Las barras parten de cero y representan el número de estudiantes de grado por cada bibliotecario en los 19 centros con docencia de grado. El color <strong>verde</strong> destaca al Colegio Máximo (209,2 alumnos/bibliotecario, que cumple con −17,9 % menos carga que la red); el tono <strong>gris neutro</strong> identifica centros por debajo de la media sin sobrecarga; el color <strong>rojo alerta</strong> señala centros que superan la media de la red. La <strong>línea discontinua corta (- - - -)</strong> marca la media global de la Red BUG (254,7 alumnos/bibliotecario). Fuente: Anuario BUG 2017 (Tabla 18) · Ámbito: Red BUG y Colegio Máximo.</p>
+    <div class="table-wrap">
+     <table>
+      <thead>
+       <tr>
+        <th>Biblioteca de centro o servicio</th>
+        <th class="num">Personal</th>
+        <th class="num">Alumnos de grado</th>
+        <th class="num">Ratio alum./pers.</th>
+        <th>Valoración frente a media BUG (254,7)</th>
+       </tr>
+      </thead>
+      <tbody id="benchmark-tbody"></tbody>
+     </table>
+    </div>
+   </section>
+   <!-- TRANSPARENCY & SOURCES FOOTER -->
+   <footer class="dashboard-footer">
+    <p style="margin: 0;"><strong>Transparencia metodológica y fuentes documentales:</strong> Todas las cifras proceden exclusivamente de los Anuarios de la Biblioteca Universitaria de Granada (2017, 2018, 2019, 2020, 2021, 2023, 2024 y 2025), el Portal institucional de la Biblioteca del Colegio Máximo (Facultades de Comunicación y Documentación y de Odontología), la Biblioguía del Colegio Máximo y la <strong>Auditoría de calidad y trazabilidad web Hiba Taha</strong> (Wiki elrobin_aesde-26).</p>
+    <p style="margin: 0;"><strong>Ámbito y vigencia:</strong> Colegio Máximo (Campus de Cartuja, Granada) frente a Red BUG (21 puntos de servicio). Serie histórica 2013–2025; horizonte de metas 2026–2027. Donde no existe desagregación local publicada se señala explícitamente la brecha ILS o de encuesta. Actualizado: diciembre 2026.</p>
+   </footer>
+  </main>
+  <script>
+    // Read CSS custom properties so Canvas charts match :root tokens without hardcoded hex values
+    function getPalette() {
+      const styles = getComputedStyle(document.documentElement);
+      const getVar = (name) => styles.getPropertyValue(name).trim();
+      return {
+        primary: getVar('--primary'),
+        secondary: getVar('--secondary'),
+        tertiary: getVar('--tertiary'),
+        error: getVar('--error'),
+        data1: getVar('--data-1'),
+        data2: getVar('--data-2'),
+        data3: getVar('--data-3'),
+        data4: getVar('--data-4'),
+        context: getVar('--data-context'),
+        onSurface: getVar('--on-surface'),
+        onSurfaceVariant: getVar('--on-surface-variant'),
+        outline: getVar('--outline'),
+        outlineVariant: getVar('--outline-variant'),
+        background: getVar('--background')
+      };
+    }
+
+    // Plugin that draws short dashed target/reference lines ('-----------')
+    const targetDashLinePlugin = {
+      id: 'targetDashLine',
+      afterDatasetsDraw(chart) {
+        const ref = chart.options.plugins && chart.options.plugins.targetDashLine;
+        if (!ref || ref.value === undefined || ref.value === null) return;
+
+        const { ctx, chartArea, scales } = chart;
+        if (!chartArea) return;
+
+        const pal = getPalette();
+        const isHorizontal = chart.options.indexAxis === 'y';
+        const scale = isHorizontal ? scales.x : scales.y;
+        if (!scale) return;
+
+        const pixel = scale.getPixelForValue(ref.value);
+        if (isNaN(pixel)) return;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.setLineDash([4, 4]);
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = ref.color || pal.onSurface;
+
+        if (isHorizontal) {
+          if (pixel < chartArea.left || pixel > chartArea.right) {
+            ctx.restore();
+            return;
+          }
+          ctx.moveTo(pixel, chartArea.top);
+          ctx.lineTo(pixel, chartArea.bottom);
+          ctx.stroke();
+
+          if (ref.label) {
+            ctx.setLineDash([]);
+            ctx.font = '700 11px Figtree, sans-serif';
+            const textWidth = ctx.measureText(ref.label).width;
+            const boxX = Math.min(pixel + 6, chartArea.right - textWidth - 10);
+            const boxY = chartArea.top + 6;
+            ctx.fillStyle = pal.background;
+            ctx.fillRect(boxX - 4, boxY - 2, textWidth + 8, 18);
+            ctx.fillStyle = pal.onSurface;
+            ctx.textAlign = 'left';
+            ctx.textBaseline = 'top';
+            ctx.fillText(ref.label, boxX, boxY);
+          }
+        } else {
+          if (pixel < chartArea.top || pixel > chartArea.bottom) {
+            ctx.restore();
+            return;
+          }
+          ctx.moveTo(chartArea.left, pixel);
+          ctx.lineTo(chartArea.right, pixel);
+          ctx.stroke();
+
+          if (ref.label) {
+            ctx.setLineDash([]);
+            ctx.font = '700 11px Figtree, sans-serif';
+            const textWidth = ctx.measureText(ref.label).width;
+            const labelX = chartArea.right - textWidth - 8;
+            const labelY = pixel - 20 < chartArea.top ? pixel + 6 : pixel - 20;
+            ctx.fillStyle = pal.background;
+            ctx.fillRect(labelX - 4, labelY - 2, textWidth + 8, 17);
+            ctx.fillStyle = pal.onSurface;
+            ctx.textAlign = 'left';
+            ctx.textBaseline = 'top';
+            ctx.fillText(ref.label, labelX, labelY);
+          }
+        }
+        ctx.restore();
+      }
+    };
+
+    if (typeof Chart !== 'undefined') {
+      Chart.register(targetDashLinePlugin);
+      Chart.defaults.font.family = "'Figtree', sans-serif";
+      Chart.defaults.font.size = 12;
+    }
+
+    const INDICATORS = [
+      {
+        area: `Préstamo y circulación`,
+        level: `Producto y servicio`,
+        status: `ok`,
+        statusLabel: `Cumple (ref. BUG)`,
+        question: `¿Está disponible de inmediato la bibliografía básica recomendada?`,
+        metricMain: `100 % enlazada (BUG)`,
+        metricTarget: `≥ 80 % en estantería`,
+        metricCoverage: `Dato BUG + Biblioguía local`,
+        objective: `Garantizar que el estudiantado de las Facultades de Comunicación y Documentación y de Odontología disponga de ejemplares físicos o acceso electrónico inmediato de la bibliografía básica al inicio de cada cuatrimestre.`,
+        formula: `(Nº de títulos de bibliografía básica con ≥ 1 ejemplar disponible en sala o acceso multiusuario / Total de títulos recomendados en guías docentes del centro) × 100`,
+        comparison: `Red BUG: El 100 % de las asignaturas de grado tienen su bibliografía básica enlazada en Granatensis (Anuario 2023) y en 2025 se invirtieron 428.927 € en bibliografía recomendada sobre 909.180 títulos impresos. Colegio Máximo: La Biblioguía del centro enlaza directamente las guías de sus dos facultades (1.046 estudiantes).`,
+        gap: `El 100 % publicado mide la vinculación bibliográfica en catálogo, no la disponibilidad física en estantería durante picos de demanda. Acción 2026–2027: extraer en Alma el informe diario de ejemplares prestados frente a disponibles para Colegio Máximo.`,
+        sources: `Anuario Biblioteca UGR 2023 (Acción 2.2.2); Anuario Biblioteca UGR 2025 (Colecciones e Inversión); Biblioguía del Colegio Máximo.`,
+        charts: [
+          {
+            tabLabel: `Cobertura vs. Meta`,
+            title: `Cobertura curricular en Granatensis frente a la meta de disponibilidad`,
+            subtitle: `Porcentaje de cobertura en catálogo BUG (2023) y objetivo operativo local (%)`,
+            type: `bar`,
+            labels: [`Asignaturas grado enlazadas (BUG 2023)`, `Meta disponibilidad inmediata 2026–27`],
+            datasets: [
+              {
+                label: `Porcentaje (%)`,
+                data: [100, 80],
+                colorRoles: [`ok`, `context`]
+              }
+            ],
+            yMin: 0,
+            yMax: 115,
+            unit: `%`,
+            refLine: { value: 80, label: `Meta 2026–27: ≥ 80 %` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero. El color <strong>verde</strong> indica que la cobertura de enlace curricular en la BUG (100 %) supera el umbral operativo; la barra <strong>gris neutro</strong> muestra el valor de la meta local (80 %). La <strong>línea discontinua corta (- - - -)</strong> señala la meta de disponibilidad física inmediata 2026–2027 (≥ 80 %). Fuente: Anuario BUG 2023 y metas Colegio Máximo.`
+          },
+          {
+            tabLabel: `Inversión BUG 2025`,
+            title: `Asignación presupuestaria BUG en recursos de información (2025)`,
+            subtitle: `Importes en miles de euros (UGR y CBUA)`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`Bases de datos (UGR)`, `Revistas electrónicas (UGR)`, `Bibliografía recomendada`, `Libros electrónicos (UGR)`, `Libros electrónicos (CBUA)`, `Revistas impresas`],
+            datasets: [
+              {
+                label: `Inversión (miles €)`,
+                data: [1072.1, 813.2, 428.9, 401.5, 214.9, 63.1],
+                colorRoles: [`context`, `context`, `primary`, `context`, `context`, `context`]
+              }
+            ],
+            yMin: 0,
+            unit: ` k€`,
+            refLine: { value: 428.9, label: `Bibl. recomendada: 428,9 k€` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras horizontales comienzan en cero. El color <strong>azul petróleo</strong> destaca la partida de bibliografía recomendada (428,9 k€), principal inversión física para docencia de grado; las barras en <strong>gris neutro</strong> sitúan el resto de partidas de información. La <strong>línea discontinua corta (- - - -)</strong> sirve de referencia visual sobre la inversión en bibliografía básica. Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Resultado`,
+        status: `ok`,
+        statusLabel: `Cumple (ref. BUG)`,
+        question: `¿Cuál es la satisfacción con el préstamo domiciliario?`,
+        metricMain: `4,18 / 5 (Tótems BUG)`,
+        metricTarget: `≥ 4,0 / 5`,
+        metricCoverage: `Serie BUG 2021–2025`,
+        objective: `Asegurar una valoración media igual o superior a 4 sobre 5 respecto a plazos, renovaciones, cupos y agilidad del préstamo domiciliario en el mostrador del Colegio Máximo.`,
+        formula: `Σ (Puntuaciones en escala 1–5 otorgadas al servicio de préstamo domiciliario) / Nº total de respuestas válidas`,
+        comparison: `Red BUG: En 2025 se registraron 329.881 préstamos domiciliarios (+5,5 % frente a 312.618 en 2024). Las encuestas en tótems (7.969 respuestas en 2024–25) arrojan un Valor afectivo de 8,35/10 (4,18/5) y una satisfacción física del 91,7 % en 2023. Colegio Máximo: Sin informe público desagregado.`,
+        gap: `No se mide de forma aislada la satisfacción específica con el préstamo a domicilio, solo la satisfacción general en tótems. Acción 2026–2027: incorporar microencuesta específica tras transacción en Alma.`,
+        sources: `Anuario BUG 2025 (Préstamo 2021–2025); Anuario BUG 2024 (Encuestas 2024–2025); Auditoría Hiba Taha.`,
+        charts: [
+          {
+            tabLabel: `Satisfacción vs. Meta`,
+            title: `Indicadores de satisfacción BUG normalizados a escala /5 frente a meta`,
+            subtitle: `Dimensiones en tótems y encuestas 2024–2025 (n = 7.969 en tótems)`,
+            type: `bar`,
+            labels: [`Directivos UGR`, `Partners y proveedores`, `Valor afectivo (Tótems)`, `Biblioteca espacio (Tótems)`, `Control info (Tótems)`],
+            datasets: [
+              {
+                label: `Puntuación (/5)`,
+                data: [4.83, 4.5, 4.18, 4.01, 3.96],
+                colorRoles: [`ok`, `ok`, `ok`, `ok`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 5.2,
+            unit: ` /5`,
+            refLine: { value: 4.0, label: `Meta: ≥ 4,0 / 5` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical parte de cero hasta 5. Las barras en <strong>verde</strong> superan la meta de 4,0/5 (Valor afectivo 4,18 y Espacio 4,01); la barra en <strong>rojo alerta</strong> (Control de la información, 3,96/5) queda ligeramente por debajo. La <strong>línea discontinua corta (- - - -)</strong> indica la meta de satisfacción (≥ 4,0/5). Fuente: Anuario BUG 2024.`
+          },
+          {
+            tabLabel: `Serie préstamos 2021–25`,
+            title: `Evolución real del préstamo domiciliario en la BUG (2021–2025)`,
+            subtitle: `Número anual de préstamos domiciliarios en toda la red`,
+            type: `line`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              {
+                label: `Préstamos domiciliarios BUG`,
+                data: [210742, 325225, 280743, 312618, 329881],
+                colorRoles: [`primary`]
+              }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: { value: 312618, label: `Referencia 2024: 312.618` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje parte de cero. La línea en <strong>azul petróleo</strong> muestra la recuperación sostenida desde 2021 hasta el máximo de 329.881 préstamos en 2025 (+5,5 %). La <strong>línea discontinua corta (- - - -)</strong> marca el volumen de referencia del año previo (2024). Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Proceso`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Cumplimos las solicitudes de préstamo intercampus y CBUA?`,
+        metricMain: `74,3 % PI externo (2025)`,
+        metricTarget: `≥ 95 %`,
+        metricCoverage: `Serie CBUA/PI 2021–2025`,
+        objective: `Alcanzar una tasa de cumplimiento igual o superior al 95 % en peticiones intercampus (entre Cartuja y el resto de campus UGR) y préstamos consorciados CBUA.`,
+        formula: `(Nº de peticiones intercampus y CBUA suministradas con éxito / Total de peticiones válidas recibidas o emitidas) × 100`,
+        comparison: `Red BUG: El flujo CBUA creció un +324 % desde 2021 (350) hasta 2025 (1.485). En préstamo interbibliotecario externo se registraron 2.979 solicitados y 2.214 servidos en 2025 (74,3 %). Colegio Máximo: Sin cifra desagregada para Campus de Cartuja.`,
+        gap: `La tasa agregada del 74,3 % queda 20,7 puntos por debajo de la meta del 95 % y el Anuario 2025 no separa el tránsito interno intercampus UGR del volumen CBUA ni su origen en Colegio Máximo.`,
+        sources: `Anuario Biblioteca UGR 2025 (Préstamo interbibliotecario y CBUA 2021–2025).`,
+        charts: [
+          {
+            tabLabel: `Cumplimiento (%) vs. Meta`,
+            title: `Ratio de cumplimiento en préstamo interbibliotecario frente a meta (95 %)`,
+            subtitle: `Porcentaje anual (Servidos / Solicitados × 100) en la red BUG`,
+            type: `bar`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              {
+                label: `% cumplimiento`,
+                data: [77.7, 68.8, 70.7, 66.8, 74.3],
+                colorRoles: [`alert`, `alert`, `alert`, `alert`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 105,
+            unit: `%`,
+            refLine: { value: 95, label: `Meta: ≥ 95 %` },
+            note: `<strong>Cómo leer este gráfico:</strong> Todas las barras comienzan en cero y aparecen en <strong>rojo alerta</strong> porque ninguno de los ejercicios (entre 66,8 % y 77,7 %) alcanza la meta del 95 %. La <strong>línea discontinua corta (- - - -)</strong> señala el objetivo 2026–2027 (≥ 95 %). Fuente: Cálculo directo sobre Anuario BUG 2025.`
+          },
+          {
+            tabLabel: `Volumen CBUA y PI`,
+            title: `Evolución real del flujo CBUA y préstamo interbibliotecario (2021–2025)`,
+            subtitle: `Número de operaciones anuales en la red BUG`,
+            type: `bar`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              { label: `PI solicitados`, data: [3464, 3044, 3294, 3421, 2979], colorRoles: [`context`] },
+              { label: `PI servidos`, data: [2690, 2094, 2328, 2284, 2214], colorRoles: [`primary`] },
+              { label: `Operaciones CBUA`, data: [350, 1289, 1387, 1556, 1485], colorRoles: [`ok`] }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero y comparan cada año tres magnitudes: peticiones totales solicitadas (<strong>gris neutro</strong>), peticiones servidas con éxito (<strong>azul petróleo</strong>) y préstamos consorciados CBUA (<strong>verde</strong>), que pasan de 350 en 2021 a 1.485 en 2025. Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Proceso`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Cuánto tardan los envíos intercampus y CBUA y cómo se valoran?`,
+        metricMain: `SLA no publicado`,
+        metricTarget: `≤ 3–5 días y ≥ 4,5 / 5`,
+        metricCoverage: `Brecha crítica SLA`,
+        objective: `Mantener el tiempo medio de entrega de ejemplares intercampus por debajo de 3 días (y CBUA ≤ 5 días), logrando una satisfacción usuaria ≥ 4,5 sobre 5.`,
+        formula: `Tiempo medio = Σ (Fecha de recepción en Colegio Máximo − Fecha de solicitud) / Nº de solicitudes entregadas`,
+        comparison: `Red BUG: En 2024–25 la satisfacción de partners y proveedores fue de 4,50/5 (NPS 78 %) y la de directivos 4,83/5 (NPS 94 %). Colegio Máximo: La auditoría web (Auditoría Hiba Taha) clasifica Service Quality como «No» por carecer de indicadores públicos de SLA.`,
+        gap: `Brecha crítica doble: (1) los anuarios no reportan tiempos medios de tránsito en días desde Alma; (2) no se despliega encuesta al usuario final tras recoger un ejemplar intercampus o CBUA.`,
+        sources: `Auditoría Hiba Taha (Service Quality); Anuario BUG 2024 (Encuestas partners); Carta de Servicios UGR.`,
+        charts: [
+          {
+            tabLabel: `Satisfacción vs. Meta`,
+            title: `Referencia de satisfacción BUG frente a meta (4,5 / 5) y brecha local`,
+            subtitle: `Valoraciones normalizadas sobre 5 (0 indica ausencia de medición publicada)`,
+            type: `bar`,
+            labels: [`Responsables UGR`, `Partners / Proveedores (BUG)`, `Formación (Máx. 2018)`, `Valor afectivo Tótems`, `Satisfacción local CBUA (Brecha)`],
+            datasets: [
+              {
+                label: `Puntuación (/5)`,
+                data: [4.83, 4.5, 4.48, 4.18, 0],
+                colorRoles: [`ok`, `ok`, `context`, `context`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 5.2,
+            unit: ` /5`,
+            refLine: { value: 4.5, label: `Meta: ≥ 4,5 / 5` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical parte de cero. Las barras en <strong>verde</strong> alcanzan la meta (Responsables 4,83 y Partners 4,50); las barras en <strong>gris neutro</strong> quedan por debajo sin ser específicas de CBUA; el valor <strong>0 (en rojo brecha)</strong> refleja la ausencia de medición local publicada. La <strong>línea discontinua corta (- - - -)</strong> señala el umbral de 4,5/5. Fuente: Anuarios BUG 2018 y 2024; Auditoría Hiba Taha.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Producto y servicio`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Atendemos las solicitudes diarias de portátiles y dispositivos?`,
+        metricMain: `51.685 € Plan Tec. (sin conteo rechazos)`,
+        metricTarget: `≥ 90 % atendidas`,
+        metricCoverage: `Brecha inventario / demanda`,
+        objective: `Atender al menos el 90 % de las solicitudes de préstamo de ordenadores portátiles, cargadores y dispositivos auxiliares formuladas en el Colegio Máximo sin rechazo por falta de stock.`,
+        formula: `(Nº de préstamos de dispositivos efectuados / (Préstamos efectuados + Solicitudes denegadas por falta de disponibilidad)) × 100`,
+        comparison: `Red BUG: En 2025 se ejecutaron 51.685 € en el Plan Tecnológico y 14.695 € en Bibliomaker sobre un total de 329.881 préstamos. Colegio Máximo: Población diana de 1.046 estudiantes de grado atendida por 5 efectivos de personal.`,
+        gap: `Alma registra los préstamos realizados, pero no las solicitudes denegadas (turnaways) cuando se agota el stock de portátiles, ni se publica el desglose de dispositivos asignados al Colegio Máximo.`,
+        sources: `Anuario Biblioteca UGR 2025 (Inversión 2025 y Préstamo); Anuario BUG 2017 (Tabla 18).`,
+        charts: [
+          {
+            tabLabel: `Inversión soporte 2025`,
+            title: `Inversión BUG 2025 en equipamiento, espacios y apoyo práctico (€)`,
+            subtitle: `Partidas reales ejecutadas que sostienen el equipamiento tecnológico en red`,
+            type: `bar`,
+            labels: [`Plan Tecnológico`, `Alumnado en prácticas`, `Mejora de instalaciones`, `Bibliomaker`],
+            datasets: [
+              {
+                label: `Inversión ejecutada (€)`,
+                data: [51685, 44205, 37378, 14695],
+                colorRoles: [`primary`, `context`, `context`, `context`]
+              }
+            ],
+            yMin: 0,
+            unit: ` €`,
+            refLine: { value: 36991, label: `Media 4 partidas: 36.991 €` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero. El color <strong>azul petróleo</strong> destaca el Plan Tecnológico (51.685 €), principal soporte para renovación de dispositivos; las barras en <strong>gris neutro</strong> muestran el resto de partidas de infraestructura. La <strong>línea discontinua corta (- - - -)</strong> indica el promedio de estas cuatro partidas (36.991 €). Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Resultado`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Cómo valoran el estado y préstamo de dispositivos?`,
+        metricMain: `Sin encuesta local (4,18–4,83 BUG)`,
+        metricTarget: `≥ 4,0 / 5`,
+        metricCoverage: `Brecha encuesta específica`,
+        objective: `Mantener una satisfacción igual o superior a 4,0 sobre 5 respecto al estado operativo, batería, software y agilidad de entrega y devolución de dispositivos en el Colegio Máximo.`,
+        formula: `Media aritmética de las valoraciones (escala 1–5) sobre estado del equipo, agilidad de entrega y utilidad recibida`,
+        comparison: `Red BUG: Todas las métricas generales de satisfacción superan el 4,0/5 (Formación hasta 4,48/5; Valor afectivo Tótems 4,18/5; Directivos 4,83/5) con 51.685 € en Plan Tecnológico. Colegio Máximo: Sin medición específica del préstamo de hardware.`,
+        gap: `Las encuestas actuales no segregan la experiencia de uso de portátiles prestados frente al uso de sala. Acción 2026–2027: habilitar microencuesta QR opcional al devolver el equipo.`,
+        sources: `Anuarios BUG 2018, 2020, 2024 y 2025; Auditoría Hiba Taha.`,
+        charts: [
+          {
+            tabLabel: `Benchmarks vs. Meta`,
+            title: `Benchmarks de satisfacción BUG (/5) frente a meta de dispositivos (4,0 / 5)`,
+            subtitle: `Comparativa de referencias de servicio existentes y brecha local`,
+            type: `bar`,
+            labels: [`Directivos UGR`, `Partners / Proveedores`, `Formación BUG (máx. 2018)`, `Valor afectivo Tótems 24–25`, `Formación BUG (mín. serie)`, `Encuesta dispositivos local (Brecha)`],
+            datasets: [
+              {
+                label: `Satisfacción (/5)`,
+                data: [4.83, 4.5, 4.48, 4.18, 4.1, 0],
+                colorRoles: [`ok`, `ok`, `ok`, `ok`, `ok`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 5.2,
+            unit: ` /5`,
+            refLine: { value: 4.0, label: `Meta: ≥ 4,0 / 5` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical parte de cero. Las barras en <strong>verde</strong> muestran que todas las métricas publicadas en la BUG superan el umbral mínimo de 4,0/5; la barra en <strong>rojo alerta</strong> (valor 0) evidencia la ausencia de encuesta específica de dispositivos. La <strong>línea discontinua corta (- - - -)</strong> señala la meta (≥ 4,0/5). Fuente: Anuarios BUG 2018, 2020 y 2024.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Proceso`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Resolvemos las dudas en el primer contacto en mostrador y correo?`,
+        metricMain: `209,2 alum./pers. (sin FCR)`,
+        metricTarget: `≥ 85 % primer contacto`,
+        metricCoverage: `Ratio local + Brecha FCR`,
+        objective: `Resolver al menos el 85 % de las consultas informativas, bibliográficas y de acceso en la primera interacción (mostrador presencial o correo bibinfomaximo@ugr.es) sin necesidad de escalado.`,
+        formula: `(Nº de consultas resueltas íntegramente en primera interacción / Total de consultas recibidas en punto de información y buzón) × 100`,
+        comparison: `Colegio Máximo: Dotación favorable de 5 bibliotecarios para 1.046 estudiantes (ratio 209,2), mejor posicionada que Económicas (701,5) o San Jerónimo (443,4). Red BUG: Capacitación continua del PAS (456 asistencias en 51 cursos en 2019) y despliegue de Biblioguías.`,
+        gap: `No existe registro tipificado de consultas en mostrador ni sistema de tickets en el correo del centro que contabilice el porcentaje real de resolución en primer contacto (FCR).`,
+        sources: `Anuario BUG 2017 (Tabla 18); Anuarios BUG 2018 y 2019 (Tabla 4 Formación PAS); Anuario BUG 2021 (Biblioguías).`,
+        charts: [
+          {
+            tabLabel: `Ratio carga atención`,
+            title: `Alumnos de grado por bibliotecario en centros UGR (Tabla 18)`,
+            subtitle: `A menor ratio, mayor capacidad de atención personalizada en primer contacto`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`Políticas y Soc.`, `Bellas Artes`, `C. del Deporte`, `Psicología`, `Traducción`, `Colegio Máximo`, `Filosofía y Letras`, `Derecho`, `Ciencias`, `CC. Educación`, `Económicas`],
+            datasets: [
+              {
+                label: `Alumnos por bibliotecario`,
+                data: [154.8, 185.7, 189.8, 200.8, 206.7, 209.2, 287.1, 301.5, 393.1, 417.9, 701.5],
+                colorRoles: [`context`, `context`, `context`, `context`, `context`, `ok`, `alert`, `alert`, `alert`, `alert`, `alert`]
+              }
+            ],
+            yMin: 0,
+            unit: ` alum./pers.`,
+            refLine: { value: 254.7, label: `Media Red BUG: 254,7` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero. El color <strong>verde</strong> resalta al Colegio Máximo (209,2 alumnos/bibliotecario), un 17,9 % más favorable que la media; en <strong>gris neutro</strong> figuran centros también bajo la media; en <strong>rojo alerta</strong> los centros con mayor masificación. La <strong>línea discontinua corta (- - - -)</strong> indica la media de la Red BUG (254,7). Fuente: Anuario BUG 2017, Tabla 18.`
+          },
+          {
+            tabLabel: `Formación PAS (2019)`,
+            title: `Principales acciones formativas del personal bibliotecario BUG (2019)`,
+            subtitle: `456 asistencias totales en 51 acciones para reforzar la competencia de atención`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`Alma - Granatensis`, `Papel nuevos bibliotecarios`, `Catalogación RDA`, `Impresión 3D y láser`, `Recursos enseñanza virtual`, `Inglés presencial`],
+            datasets: [
+              {
+                label: `Asistentes del personal`,
+                data: [119, 113, 40, 19, 11, 8],
+                colorRoles: [`primary`, `primary`, `context`, `context`, `context`, `context`]
+              }
+            ],
+            yMin: 0,
+            unit: ` pers.`,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Barras horizontales desde cero con los asistentes por acción formativa. Las barras en <strong>azul petróleo</strong> destacan las dos acciones troncales de atención y plataforma (Alma y nuevos bibliotecarios, 232 asistencias conjuntas); las barras en <strong>gris neutro</strong> muestran formación técnica complementaria. Fuente: Anuario BUG 2019, Tabla 4.`
+          }
+        ]
+      },
+      {
+        area: `Préstamo y circulación`,
+        level: `Resultado`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Qué puntuación recibe el trato y atención en el punto de información?`,
+        metricMain: `8,35 / 10 BUG (91,7 % en 2023)`,
+        metricTarget: `≥ 4,5 / 5 (≥ 8,5 / 10)`,
+        metricCoverage: `Tótems BUG 2023–2025`,
+        objective: `Obtener una valoración media ≥ 4,5/5 (o ≥ 8,5/10 en tótems) en amabilidad, competencia técnica y rapidez de respuesta del equipo del Colegio Máximo.`,
+        formula: `Media aritmética de las valoraciones en tótems interactivos y encuestas de calidad referidas al personal y valor afectivo`,
+        comparison: `Red BUG: En 2024–25 (n = 7.969 en tótems), el «Valor afectivo» alcanzó 8,35/10 (+1,28 %) y «Control de la información» 7,92/10 (+1,46 %). El alumnado en prácticas obtuvo 8,87/9 (4,93/5). Colegio Máximo: Cuenta con tótem desde 2019, sin cifra desagregada publicada.`,
+        gap: `Aunque el Valor afectivo (8,35/10) evoluciona al alza, queda 0,15 puntos por debajo de la meta (8,5/10) y el Anuario no publica los resultados individuales del tótem del Colegio Máximo.`,
+        sources: `Anuario BUG 2023 (Acción 6.3.1); Anuario BUG 2024 (Encuestas 2024/2025); Anuario BUG 2020 (Encuesta prácticas).`,
+        charts: [
+          {
+            tabLabel: `Tótems 2024–25 (/10)`,
+            title: `Evaluación de calidad en Tótems BUG 2024–2025 frente a meta (8,5 / 10)`,
+            subtitle: `Escala 0–10 sobre 7.969 valoraciones registradas`,
+            type: `bar`,
+            labels: [`Valor afectivo (+1,28 %)`, `Biblioteca como espacio (+0,38 %)`, `Control de la información (+1,46 %)`],
+            datasets: [
+              {
+                label: `Puntuación media (/10)`,
+                data: [8.35, 8.02, 7.92],
+                colorRoles: [`alert`, `alert`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 10,
+            unit: ` /10`,
+            refLine: { value: 8.5, label: `Meta atención: ≥ 8,5 / 10` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical empieza en cero hasta 10. Aunque las tres dimensiones mejoran respecto al año previo, aparecen en <strong>rojo alerta</strong> porque todavía no alcanzan la meta de excelencia en atención fijada en 8,5/10 (<strong>línea discontinua corta - - - -</strong>). Fuente: Anuario BUG 2024.`
+          },
+          {
+            tabLabel: `Colectivos (/5)`,
+            title: `Satisfacción global por colectivo normalizada a escala /5 vs. Meta (4,5 / 5)`,
+            subtitle: `Comparativa entre grupos de interés de la BUG`,
+            type: `bar`,
+            labels: [`Alumnado en prácticas (8,87/9)`, `Responsables directivos UGR`, `Partners y proveedores`, `Tótems Valor afectivo (8,35/10)`],
+            datasets: [
+              {
+                label: `Valoración (/5)`,
+                data: [4.93, 4.83, 4.5, 4.18],
+                colorRoles: [`ok`, `ok`, `ok`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 5.2,
+            unit: ` /5`,
+            refLine: { value: 4.5, label: `Meta: ≥ 4,5 / 5` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje parte de cero. Las barras en <strong>verde</strong> alcanzan o superan la meta de 4,5/5 (Prácticas 4,93, Directivos 4,83, Partners 4,50); la barra en <strong>rojo alerta</strong> (Tótems 4,18/5) queda por debajo de la <strong>línea discontinua corta (- - - -)</strong> de meta (4,5/5). Fuente: Anuarios BUG 2020 y 2024.`
+          }
+        ]
+      },
+      {
+        area: `Espacios, equipamiento y tecnología`,
+        level: `Producto y servicio`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Participa la comunidad de Cartuja en los talleres Bibliomaker?`,
+        metricMain: `706+ asist. BUG (0 local)`,
+        metricTarget: `Consolidación y extensión a Cartuja`,
+        metricCoverage: `Datos Bibliomaker 2025`,
+        objective: `Fomentar el acceso del estudiantado y profesorado de Comunicación, Documentación y Odontología (prototipado biomédico y audiovisual) a los espacios y talleres Bibliomaker.`,
+        formula: `Nº anual de inscripciones y asistentes a talleres Bibliomaker + Nº de sesiones o impresiones realizadas por centro`,
+        comparison: `Red BUG: Inaugurado en 2018 y reestructurado en 2024 (Eje 3); en 2025 recibió 14.695 € sumando 15 impresoras 3D Sakata, 12 camas Ender 3/3 Pro y 1 secador Space Pi X4, con fuerte uso en Ciencias (459 asist.) e Informática (247). Colegio Máximo: Sin nodo registrado en la tabla 2025.`,
+        gap: `Los datos 2025 solo desglosan Ciencias, Informática y CC. Educación (2 inscripciones); no se registra la facultad de origen de usuarios de Odontología o Comunicación que acuden a otros nodos.`,
+        sources: `Anuario BUG 2018 (Inauguración); Anuario BUG 2024 (Eje 3); Anuario BUG 2025 (Bibliomaker).`,
+        charts: [
+          {
+            tabLabel: `Actividad 2025`,
+            title: `Actividad de talleres Bibliomaker por centro registrado (Anuario 2025)`,
+            subtitle: `Comparativa entre inscripciones y asistentes efectivos`,
+            type: `bar`,
+            labels: [`Ciencias`, `Informática`, `CC. Educación`, `Colegio Máximo (sin registro)`],
+            datasets: [
+              { label: `Inscripciones`, data: [346, 242, 2, 0], colorRoles: [`context`] },
+              { label: `Asistentes totales`, data: [459, 247, 0, 0], colorRoles: [`primary`] }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero y comparan inscripciones (<strong>gris neutro</strong>) con asistentes reales (<strong>azul petróleo</strong>). Colegio Máximo aparece en cero por ausencia de nodo y de registro desagregado por facultad de origen. Fuente: Anuario BUG 2025.`
+          },
+          {
+            tabLabel: `Equipamiento 2025`,
+            title: `Equipamiento adquirido para espacios Bibliomaker en 2025 (unidades)`,
+            subtitle: `Inversión total de 14.695 € orientada a impresión 3D y mantenimiento láser`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`Impresoras 3D (filamentos Sakata)`, `Camas Ender 3 y 3 Pro`, `Secador filamento Space Pi X4`],
+            datasets: [
+              {
+                label: `Unidades adquiridas`,
+                data: [15, 12, 1],
+                colorRoles: [`primary`, `context`, `context`]
+              }
+            ],
+            yMin: 0,
+            unit: ` uds.`,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Barras horizontales desde cero mostrando las unidades adquiridas en 2025. El tono <strong>azul petróleo</strong> destaca el bloque principal de 15 impresoras 3D frente a componentes auxiliares en <strong>gris neutro</strong>. Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Espacios, equipamiento y tecnología`,
+        level: `Producto y servicio`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Cuánto se utilizan los ordenadores fijos y el entorno digital?`,
+        metricMain: `1.425.814 visitas web (sin conteo PC)`,
+        metricTarget: `Uso activo y renovación`,
+        metricCoverage: `Web BUG + Brecha PCs sala`,
+        objective: `Adecuar la dotación de ordenadores fijos, software especializado y conectividad en el Colegio Máximo al uso real de estudiantes de grado y posgrado.`,
+        formula: `(Nº total de sesiones o horas de uso en puestos informáticos del centro / Puestos disponibles × horas de apertura) × 100`,
+        comparison: `Red BUG: El Plan Tecnológico 2025 ejecutó 51.685 €. Las visitas web pasaron de 2.175.617 en 2023 a 1.425.814 en 2025, reflejando migración hacia acceso directo a Granatensis y portátil propio. Colegio Máximo: Sin horas publicadas de uso de PCs de sala.`,
+        gap: `Los anuarios no miden la ocupación de terminales fijos (logins CSIRC en biblioteca), impidiendo dimensionar si conviene reconvertir puestos fijos en zonas para portátil propio.`,
+        sources: `Anuario Biblioteca UGR 2025 (Visitas a la Web e Inversión Plan Tecnológico); Anuario BUG 2024.`,
+        charts: [
+          {
+            tabLabel: `Visitas Web 2021–25`,
+            title: `Evolución real de visitas a la Web de la BUG (2021–2025)`,
+            subtitle: `Descenso desde el pico de 2023 (2,18 M) hacia accesos directos a plataformas`,
+            type: `line`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              {
+                label: `Visitas a la Web BUG`,
+                data: [2123004, 1925567, 2175617, 1488038, 1425814],
+                colorRoles: [`primary`]
+              }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: { value: 1827608, label: `Media 2021–25: 1.827.608` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical parte de cero. La línea en <strong>azul petróleo</strong> muestra el cambio de hábito hacia accesos directos a Granatensis y dispositivos propios (1,43 M en 2025), por debajo de la <strong>línea discontinua corta (- - - -)</strong> de la media quinquenal (1,83 M). No existe serie local de sesiones en PCs fijos. Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Espacios, equipamiento y tecnología`,
+        level: `Proceso`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Qué ocupación tienen los puestos de estudio en sala?`,
+        metricMain: `1.046 alum. (sin conteo aforo)`,
+        metricTarget: `≥ 75 % ocupación lectiva`,
+        metricCoverage: `Demanda local + Brecha aforo`,
+        objective: `Mantener una tasa de ocupación equilibrada (≥ 75 % en horario lectivo sin colapsos crónicos) y optimizar la reserva de espacios colectivos en Campus de Cartuja.`,
+        formula: `(Nº medio de puestos ocupados en muestreos horarios o reservas / Total de plazas de estudio ofertadas en Colegio Máximo) × 100`,
+        comparison: `Colegio Máximo: Atiende a 1.046 alumnos de grado (6.º centro más contenido de los 18 con docencia de grado en Tabla 18). Red BUG: En 2024 se impulsó la unificación de gestión de espacios colectivos (Eje 3) y la valoración espacial alcanza 8,02/10.`,
+        gap: `No se dispone de datos publicados sobre el número exacto de puestos de lectura en el edificio del Colegio Máximo ni registros horarios de ocupación mediante tornos o app de reserva.`,
+        sources: `Anuario BUG 2017 (Tabla 18); Anuario BUG 2024 (Eje 3 y Encuestas Tótems).`,
+        charts: [
+          {
+            tabLabel: `Demanda potencial BUG`,
+            title: `Estudiantes de grado por biblioteca de centro (Anuario 2017, Tabla 18)`,
+            subtitle: `Contexto de presión potencial de demanda física (Colegio Máximo: 1.046 estudiantes)`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`C. del Deporte`, `Colegio Máximo`, `Arquitectura`, `Ceuta`, `Melilla`, `Políticas`, `Traducción`, `Politécnica`, `Psicología`, `Telecom./Inf.`, `San Jerónimo`, `Farmacia`, `Biosanitaria`, `Derecho`, `Filosofía`, `Ciencias`, `Educación`, `Económicas`],
+            datasets: [
+              {
+                label: `Alumnos de grado`,
+                data: [949, 1046, 1219, 1285, 1376, 1393, 1447, 1724, 1807, 1883, 2217, 2928, 3025, 3618, 4306, 4717, 5015, 5612],
+                colorRoles: [`context`, `ok`, `context`, `context`, `context`, `context`, `context`, `context`, `context`, `context`, `context`, `alert`, `alert`, `alert`, `alert`, `alert`, `alert`, `alert`]
+              }
+            ],
+            yMin: 0,
+            unit: ` alum.`,
+            refLine: { value: 2474, label: `Media centros: 2.474 alum.` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero. El color <strong>verde</strong> destaca al Colegio Máximo (1.046 estudiantes, 6.º centro más contenido); en <strong>gris neutro</strong> figuran centros por debajo de la media; en <strong>rojo alerta</strong> los centros que superan la <strong>línea discontinua corta (- - - -)</strong> de la media de 2.474 alumnos por centro. Falta el dato de plazas físicas del centro. Fuente: Anuario BUG 2017, Tabla 18.`
+          }
+        ]
+      },
+      {
+        area: `Espacios, equipamiento y tecnología`,
+        level: `Resultado`,
+        status: `ok`,
+        statusLabel: `Cumple (ref. BUG)`,
+        question: `¿Es confortable y satisfactoria la sala de lectura del centro?`,
+        metricMain: `8,02 / 10 (91,7 % en 2023)`,
+        metricTarget: `≥ 4,0 / 5 (≥ 8,0 / 10)`,
+        metricCoverage: `Tótems BUG 2023–2025`,
+        objective: `Garantizar que la satisfacción con la comodidad, climatización, silencio e iluminación de la sala de lectura del Colegio Máximo se mantenga por encima de 8,0/10 (4,0/5).`,
+        formula: `Media aritmética en tótems para la dimensión «Biblioteca como espacio» / 2 (normalizada a escala 0–5)`,
+        comparison: `Red BUG: En 2023 el 91,7 % de visitantes se declaró satisfecho (≥ 2/3). En 2024–25 (7.969 respuestas), «Biblioteca como espacio» obtuvo 8,02/10 (4,01/5, +0,38 %) y en 2025 se invirtieron 37.378 € en mejora de instalaciones. Colegio Máximo: Sin desglose propio publicado del tótem.`,
+        gap: `La media global 8,02/10 cumple la meta de 8,0/10 por un margen muy estrecho (+0,02 puntos); sin los datos desagregados del Colegio Máximo no puede verificarse si el edificio histórico de Cartuja está por encima o por debajo de la media.`,
+        sources: `Anuario BUG 2023 (Acción 6.3.1); Anuario BUG 2024 (Encuestas 2024/2025); Anuario BUG 2025 (Inversión instalaciones).`,
+        charts: [
+          {
+            tabLabel: `Tótems vs. Meta espacial`,
+            title: `Percepción en Tótems BUG 2024–2025 frente a meta espacial (8,0 / 10)`,
+            subtitle: `Puntuación media sobre 10 (n = 7.969 valoraciones)`,
+            type: `bar`,
+            labels: [`Valor afectivo`, `Biblioteca como espacio`, `Control de la información`],
+            datasets: [
+              {
+                label: `Puntuación 2024–25 (/10)`,
+                data: [8.35, 8.02, 7.92],
+                colorRoles: [`ok`, `ok`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 10,
+            unit: ` /10`,
+            refLine: { value: 8.0, label: `Meta espacial: ≥ 8,0 / 10` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical empieza en cero hasta 10. Las barras en <strong>verde</strong> cumplen o superan la meta de 8,0/10 («Biblioteca como espacio» alcanza 8,02/10); la barra en <strong>rojo alerta</strong> queda levemente por debajo (7,92/10). La <strong>línea discontinua corta (- - - -)</strong> marca el umbral de 8,0/10. Fuente: Anuario BUG 2024.`
+          }
+        ]
+      },
+      {
+        area: `Formación de usuarios`,
+        level: `Producto y servicio`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Qué cobertura alcanzan los talleres de formación de usuarios?`,
+        metricMain: `7.040 asist. (10,87 % BUG)`,
+        metricTarget: `> 11 % cobertura anual`,
+        metricCoverage: `Serie BUG 2014–2023`,
+        objective: `Elevar la ratio de asistencias a talleres de competencias informacionales, Granatensis y gestores bibliográficos en Comunicación, Documentación y Odontología, manteniendo una satisfacción ≥ 4,4/5.`,
+        formula: `Asistencias por usuario = Total asistentes a sesiones formativas del centro / Población potencial del centro (PDI + Alumnado)`,
+        comparison: `Red BUG: Serie 2014–2023 con máximo de 11.476 asistentes en 2017 y 7.040 en 2023 (206 acciones; 10,87 % de la comunidad UGR; satisfacción máxima 4,48/5 en 2018). Destaca el auge de la modalidad virtual sin créditos desde 2020 (de 562 en 2019 a 2.031 en 2023). Colegio Máximo: Oferta en Biblioguía sin serie local 2024–2025.`,
+        gap: `Faltan las cifras globales de 2024–2025 en los extractos disponibles y el desglose de asistentes por facultad para calcular la ratio exacta del Colegio Máximo (asistentes / 1.046 alumnos + PDI), además de quedar por debajo del objetivo > 11 %.`,
+        sources: `Anuario BUG 2023 (Acción 2.2.3, tabla 2014–2023); Anuarios BUG 2017, 2018 y 2020; Biblioguía Colegio Máximo.`,
+        charts: [
+          {
+            tabLabel: `Por modalidad (2014–23)`,
+            title: `Asistentes a formación de usuarios BUG por modalidad (2014–2023)`,
+            subtitle: `Transformación estructural hacia la formación virtual desde 2020`,
+            type: `bar`,
+            stacked: true,
+            labels: [`2014`, `2015`, `2016`, `2017`, `2018`, `2019`, `2020`, `2021`, `2022`, `2023`],
+            datasets: [
+              { label: `Presencial sin créditos`, data: [4437, 5343, 6168, 7741, 6318, 6505, 3824, 3193, 4982, 3494], colorRoles: [`context`] },
+              { label: `Con créditos`, data: [2831, 2579, 2940, 3037, 1568, 2323, 1772, 1767, 1746, 1515], colorRoles: [`ok`] },
+              { label: `Virtual sin créditos`, data: [506, 560, 1300, 698, 479, 562, 4231, 3233, 2960, 2031], colorRoles: [`primary`] }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: { value: 9067, label: `Media 2014–23: 9.067 asist.` },
+            note: `<strong>Cómo leer este gráfico:</strong> Barras apiladas desde cero por modalidad: presencial sin créditos (<strong>gris neutro</strong>), formación con créditos (<strong>verde</strong>) y virtual sin créditos (<strong>azul petróleo</strong>). La <strong>línea discontinua corta (- - - -)</strong> indica la media decenal (9.067 asistentes), frente a los 7.040 de 2023 (10,87 % de cobertura). Fuente: Anuario BUG 2023.`
+          },
+          {
+            tabLabel: `Total anual (2014–23)`,
+            title: `Total anual de asistentes a formación BUG (2014–2023)`,
+            subtitle: `Máximo de 11.476 en 2017 y descenso a 7.040 en 2023`,
+            type: `line`,
+            labels: [`2014`, `2015`, `2016`, `2017`, `2018`, `2019`, `2020`, `2021`, `2022`, `2023`],
+            datasets: [
+              {
+                label: `Total asistentes`,
+                data: [7784, 8497, 10408, 11476, 8365, 9390, 9827, 8193, 9688, 7040],
+                colorRoles: [`primary`]
+              }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: { value: 9067, label: `Media histórica: 9.067` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje parte de cero. La línea en <strong>azul petróleo</strong> muestra el total anual de participantes; en 2023 (7.040) cae por debajo de la <strong>línea discontinua corta (- - - -)</strong> de la media decenal (9.067). Fuente: Anuario BUG 2023.`
+          }
+        ]
+      },
+      {
+        area: `Recursos electrónicos, investigación y colección`,
+        level: `Producto y servicio`,
+        status: `ok`,
+        statusLabel: `Cumple (red activa)`,
+        question: `¿Respondemos con eficacia al préstamo interbibliotecario externo?`,
+        metricMain: `2.214 servidos / 2.979 solic.`,
+        metricTarget: `Eficiencia suministro externo`,
+        metricCoverage: `Serie PI 2021–2025`,
+        objective: `Sostener la capacidad de suministro bibliográfico especializado para investigación en Odontología y Documentación mediante alianzas externas (24 redes: REBIUN, CBUA, OCLC, Dialnet).`,
+        formula: `Volumen absoluto anual de documentos solicitados y servidos + Tasa de satisfacción de demanda = (Servidos / Solicitados) × 100`,
+        comparison: `Red BUG: Entre 2021 y 2025 los solicitados oscilan entre 2.979 (2025, −12,9 % vs. 2024) y 3.464 (2021), mientras los servidos se mantienen estables en 2.214 (74,3 % en 2025) sobre 24 convenios activos. Colegio Máximo: Sin desglose departamental.`,
+        gap: `No se publica qué parte del préstamo interbibliotecario externo responde a peticiones de investigadores de Odontología (alta demanda clínica) o Comunicación.`,
+        sources: `Anuario Biblioteca UGR 2025 (Préstamo interbibliotecario 2021–2025); Anuario BUG 2020 (Acción 5.2.1).`,
+        charts: [
+          {
+            tabLabel: `Solicitados vs. Servidos`,
+            title: `Préstamo interbibliotecario BUG: solicitados frente a servidos (2021–2025)`,
+            subtitle: `Evolución comparada del flujo de peticiones externas y operaciones CBUA`,
+            type: `bar`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              { label: `Solicitados`, data: [3464, 3044, 3294, 3421, 2979], colorRoles: [`context`] },
+              { label: `Servidos`, data: [2690, 2094, 2328, 2284, 2214], colorRoles: [`primary`] },
+              { label: `CBUA`, data: [350, 1289, 1387, 1556, 1485], colorRoles: [`ok`] }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: { value: 2322, label: `Media servidos: 2.322` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero: peticiones solicitadas (<strong>gris neutro</strong>), peticiones servidas (<strong>azul petróleo</strong>) y flujo CBUA (<strong>verde</strong>). La <strong>línea discontinua corta (- - - -)</strong> señala la media quinquenal de documentos servidos (2.322/año). Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Recursos electrónicos, investigación y colección`,
+        level: `Resultado`,
+        status: `ok`,
+        statusLabel: `Cumple`,
+        question: `¿Qué rendimiento tienen las búsquedas y descargas digitales?`,
+        metricMain: `77,4 % conversión (3,36 M desc.)`,
+        metricTarget: `Optimización retorno digital`,
+        metricCoverage: `Serie digital 2013–2025`,
+        objective: `Maximizar el uso efectivo de las colecciones electrónicas seleccionadas en la Biblioguía del Colegio Máximo y mejorar la tasa de conversión de búsqueda a descarga.`,
+        formula: `Volumen anual de búsquedas y descargas (COUNTER) + Ratio de eficiencia = (Vistas y descargas / Búsquedas) × 100`,
+        comparison: `Red BUG: Inversión digital de 4,97 M€ en 2025 (UGR+CBUA). En 2021–2025 las vistas y descargas se mantienen sólidas (3,36 M en 2025 sobre 4,35 M búsquedas), elevando la eficiencia del 69,4 % (2021) al 77,4 % (2025). Colegio Máximo: Biblioguía disciplinar sin métricas COUNTER propias.`,
+        gap: `Las estadísticas de uso de plataformas electrónicas se consolidan por rango IP institucional de la UGR/VPN, impidiendo atribuir búsquedas o descargas concretas a los usuarios del Colegio Máximo.`,
+        sources: `Anuario BUG 2017 (Gráficos 3 y 4); Anuario BUG 2018; Anuario BUG 2025 (Recursos electrónicos e Inversión); Biblioguía Colegio Máximo.`,
+        charts: [
+          {
+            tabLabel: `Eficiencia digital (%)`,
+            title: `Ratio de conversión vistas-descargas sobre búsquedas BUG (2021–2025)`,
+            subtitle: `Porcentaje de descargas efectivas por búsqueda lanzada (%)`,
+            type: `bar`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              {
+                label: `Eficiencia (%)`,
+                data: [69.4, 72.7, 63.5, 78.7, 77.4],
+                colorRoles: [`context`, `context`, `alert`, `ok`, `ok`]
+              }
+            ],
+            yMin: 0,
+            yMax: 95,
+            unit: `%`,
+            refLine: { value: 75, label: `Referencia eficiencia: 75 %` },
+            note: `<strong>Cómo leer este gráfico:</strong> El eje vertical parte de cero. Las barras en <strong>verde</strong> (2024 con 78,7 % y 2025 con 77,4 %) superan el umbral de referencia del 75 % de retorno; el color <strong>gris neutro</strong> indica transición y el <strong>rojo alerta</strong> el descenso puntual de 2023 (63,5 %). La <strong>línea discontinua corta (- - - -)</strong> marca la referencia del 75 %. Fuente: Anuario BUG 2025.`
+          },
+          {
+            tabLabel: `Búsquedas vs. Descargas`,
+            title: `Uso real de recursos electrónicos BUG: búsquedas frente a descargas (2021–2025)`,
+            subtitle: `Volumen anual en millones de consultas`,
+            type: `bar`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              { label: `Búsquedas`, data: [5005232, 4533446, 4929063, 4518105, 4347139], colorRoles: [`context`] },
+              { label: `Vistas y descargas`, data: [3475374, 3295444, 3129761, 3556946, 3364993], colorRoles: [`primary`] }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Barras desde cero comparando búsquedas totales (<strong>gris neutro</strong>) frente a vistas y descargas efectivas (<strong>azul petróleo</strong>). Pese a moderarse el número de búsquedas en 2025 (4,35 M), las descargas mantienen un volumen sólido (3,36 M). Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Recursos electrónicos, investigación y colección`,
+        level: `Producto y servicio`,
+        status: `ok`,
+        statusLabel: `Cumple`,
+        question: `¿Avanza la digitalización patrimonial en DIGIBUG y bajo demanda?`,
+        metricMain: `18.944 digitalizados (2025)`,
+        metricTarget: `Crecimiento sostenido`,
+        metricCoverage: `Serie DIGIBUG 2021–2025`,
+        objective: `Incrementar la accesibilidad digital del patrimonio bibliográfico UGR y medir el tiempo y volumen de digitalización de artículos bajo demanda.`,
+        formula: `Total acumulado de obras digitalizadas en DIGIBUG + Nº anual de solicitudes de digitalización de artículos atendidas`,
+        comparison: `Red BUG: Serie continua en DIGIBUG desde 17.606 (2021) hasta 18.944 documentos en 2025 (+1.338 obras, +7,6 %), con nuevo espacio de digitalización en Hospital Real (2024) y cooperación con IMPACT/Europeana. Colegio Máximo: Sin cifra publicada de escaneo bajo demanda de hemeroteca.`,
+        gap: `Mientras la serie de digitalización patrimonial está auditada hasta 2025, no existen métricas públicas sobre digitalización bajo demanda de artículos de revistas en papel.`,
+        sources: `Anuario BUG 2024 (Eje 3 y Patrimonio); Anuario BUG 2025 (Colecciones patrimoniales 2021–2025); Anuario BUG 2020.`,
+        charts: [
+          {
+            tabLabel: `Serie DIGIBUG 2021–25`,
+            title: `Evolución real del patrimonio digitalizado en DIGIBUG (2021–2025)`,
+            subtitle: `Crecimiento acumulado continuo (+1.338 documentos en 5 años)`,
+            type: `line`,
+            labels: [`2021`, `2022`, `2023`, `2024`, `2025`],
+            datasets: [
+              {
+                label: `Documentos en DIGIBUG`,
+                data: [17606, 17929, 18120, 18483, 18944],
+                colorRoles: [`ok`]
+              }
+            ],
+            yMin: 16500,
+            unit: ``,
+            refLine: { value: 18500, label: `Umbral 2025: 18.500 docs.` },
+            note: `<strong>Cómo leer este gráfico:</strong> La línea en <strong>verde</strong> muestra el crecimiento sostenido del fondo digitalizado hasta 18.944 documentos en 2025 (eje ajustado a 16.500–19.200 para apreciar la pendiente anual de crecimiento). La <strong>línea discontinua corta (- - - -)</strong> señala el hito de 18.500 documentos superado en 2025. Fuente: Anuario BUG 2025.`
+          },
+          {
+            tabLabel: `Tipología patrimonial`,
+            title: `Volumen de colecciones patrimoniales BUG frente a fondo digitalizado (2025)`,
+            subtitle: `Comparativa por tipología histórica`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`Impresos 1801–1900`, `Impresos 1501–1800`, `Digitalizados DIGIBUG`, `Manuscritos`, `Incunables`],
+            datasets: [
+              {
+                label: `Documentos (2025)`,
+                data: [38231, 28382, 18944, 1997, 62],
+                colorRoles: [`context`, `context`, `ok`, `context`, `context`]
+              }
+            ],
+            yMin: 0,
+            unit: ``,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras horizontales parten de cero. El color <strong>verde</strong> destaca los 18.944 documentos ya digitalizados en DIGIBUG frente al volumen total de fondos históricos impresos y manuscritos en <strong>gris neutro</strong>. Fuente: Anuario BUG 2025.`
+          }
+        ]
+      },
+      {
+        area: `Recursos electrónicos, investigación y colección`,
+        level: `Producto y servicio`,
+        status: `ok`,
+        statusLabel: `Cumple`,
+        question: `¿Cómo crece el apoyo a ciencia abierta, DIGIBUG y bibliometría?`,
+        metricMain: `146.402 docs. (2025) · 941 reg. (2021)`,
+        metricTarget: `Impulso ciencia abierta`,
+        metricCoverage: `DIGIBUG 2013–21 + Bibliometría 2025`,
+        objective: `Consolidar el depósito institucional en DIGIBUG, el asesoramiento en planes de gestión de datos y sexenios al PDI de Comunicación, Documentación y Odontología, y la gestión de acuerdos APC.`,
+        formula: `Personas registradas e ítems depositados en DIGIBUG + Informes bibliométricos emitidos al PDI + Ayudas APC gestionadas`,
+        comparison: `Red BUG: Las personas registradas en DIGIBUG crecieron un +181,7 % entre 2013 (334) y 2021 (941). En 2024 se creó la Unidad de Bibliometría, alcanzando 146.402 documentos analizados en 2025 junto a acuerdos APC con MDPI y Springer y adhesión a EOSC/RECOLECTA. Colegio Máximo: Sin desglose por departamento.`,
+        gap: `Falta publicar la serie 2022–2025 de usuarios registrados en DIGIBUG y desagregar los asesoramientos bibliométricos e importes APC consumidos por las facultades del Colegio Máximo.`,
+        sources: `Anuario BUG 2021 (DIGIBUG 2013–2021); Anuario BUG 2020 (Convenios); Anuario BUG 2024 (Bibliometría); Anuario BUG 2025.`,
+        charts: [
+          {
+            tabLabel: `Registrados DIGIBUG`,
+            title: `Personas registradas en el repositorio institucional DIGIBUG (2013–2021)`,
+            subtitle: `Aceleración notable en 2020 (748) y 2021 (941): +181,7 % en el periodo`,
+            type: `bar`,
+            labels: [`2013`, `2014`, `2015`, `2016`, `2017`, `2018`, `2019`, `2020`, `2021`],
+            datasets: [
+              {
+                label: `Personas registradas`,
+                data: [334, 356, 406, 473, 540, 622, 687, 748, 941],
+                colorRoles: [`context`, `context`, `context`, `context`, `context`, `context`, `primary`, `ok`, `ok`]
+              }
+            ],
+            yMin: 0,
+            unit: ` pers.`,
+            refLine: { value: 700, label: `Umbral consolidación: 700 pers.` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero y muestran la expansión constante de autores en DIGIBUG hasta 941 en 2021; las barras en <strong>verde</strong> (2020–2021) superan el umbral de consolidación de 700 personas marcado por la <strong>línea discontinua corta (- - - -)</strong>. Fuente: Anuario BUG 2021.`
+          }
+        ]
+      },
+      {
+        area: `Recursos electrónicos, investigación y colección`,
+        level: `Recurso`,
+        status: `ok`,
+        statusLabel: `Cumple (colección y CDU)`,
+        question: `¿Mantiene equilibrio la inversión y exclusividad del fondo físico?`,
+        metricMain: `909.180 tít. · 9 % físico / 91 % digital`,
+        metricTarget: `Equilibrio físico-digital`,
+        metricCoverage: `Cierre 2025 + CDU local`,
+        objective: `Mantener actualizada la colección física especializada en Comunicación, Documentación y Odontología, identificando títulos únicos para preservar la exclusividad bibliográfica del centro.`,
+        formula: `Exclusividad = (Títulos físicos con ejemplares únicamente en Colegio Máximo / Total de títulos físicos del Colegio Máximo) × 100`,
+        comparison: `Red BUG: A cierre de 2025 cuenta con 909.180 títulos impresos (1.454.810 ejemplares) y 13.457 títulos de revistas en papel; gasto físico de 491.980 € (9,0 %) frente a 4.974.191 € en formato electrónico (91,0 %). Colegio Máximo: Information Quality validada («Sí») con clasificación CDU/ad hoc documentada.`,
+        gap: `No se publica en los anuarios el inventario exacto de ejemplares asignados a la sucursal Colegio Máximo ni el porcentaje de títulos exclusivos frente al resto de bibliotecas BUG (extraíble vía Alma Analytics).`,
+        sources: `Anuario BUG 2025 (Colecciones e Inversión); Anuario BUG 2019 (Catálogo histórico); Auditoría Hiba Taha.`,
+        charts: [
+          {
+            tabLabel: `Gasto UGR + CBUA 2025`,
+            title: `Distribución real del gasto en recursos de información 2025 (miles €)`,
+            subtitle: `El 91,0 % del gasto total (4,97 M€) se destina a formato electrónico frente al 9,0 % físico (492 k€)`,
+            type: `bar`,
+            stacked: true,
+            indexAxis: `y`,
+            labels: [`Revistas electrónicas`, `Bases de datos`, `Libros electrónicos`, `Bibliografía recomendada`, `Revistas impresas`],
+            datasets: [
+              { label: `Aportación UGR (k€)`, data: [813.2, 1072.1, 401.5, 428.9, 63.1], colorRoles: [`primary`] },
+              { label: `Aportación CBUA (k€)`, data: [1780.8, 691.6, 214.9, 0, 0], colorRoles: [`ok`] }
+            ],
+            yMin: 0,
+            unit: ` k€`,
+            refLine: null,
+            note: `<strong>Cómo leer este gráfico:</strong> Barras horizontales apiladas desde cero que suman la aportación UGR (<strong>azul petróleo</strong>) y la consorciada CBUA (<strong>verde</strong>). Se aprecia el claro predominio de las suscripciones electrónicas frente al fondo impreso (bibliografía recomendada y revistas en papel). Fuente: Anuario BUG 2025.`
+          },
+          {
+            tabLabel: `Serie catálogo BUG`,
+            title: `Evolución histórica del catálogo de la BUG (P1–P12, Anuario 2019)`,
+            subtitle: `Crecimiento sostenido desde 447.941 hasta 523.019 registros en la serie histórica`,
+            type: `line`,
+            labels: [`P1`, `P2`, `P3`, `P4`, `P5`, `P6`, `P7`, `P8`, `P9`, `P10`, `P11`, `P12`],
+            datasets: [
+              {
+                label: `Registros catálogo`,
+                data: [447941, 454401, 478597, 483639, 484787, 494542, 502460, 503587, 504295, 506234, 514815, 523019],
+                colorRoles: [`primary`]
+              }
+            ],
+            yMin: 400000,
+            unit: ``,
+            refLine: { value: 500000, label: `Hito: 500.000 registros` },
+            note: `<strong>Cómo leer este gráfico:</strong> La línea en <strong>azul petróleo</strong> refleja el crecimiento continuo del catálogo hasta superar la <strong>línea discontinua corta (- - - -)</strong> del hito de 500.000 registros a partir de P7. Fuente: Anuario BUG 2019.`
+          }
+        ]
+      },
+      {
+        area: `Quejas, transparencia y sostenibilidad`,
+        level: `Proceso`,
+        status: `alert`,
+        statusLabel: `Brecha`,
+        question: `¿Publicamos con transparencia quejas, sugerencias y compromisos SLA?`,
+        metricMain: `Buzón activo · 2 brechas SLA`,
+        metricTarget: `Trazabilidad total y publicación SLA`,
+        metricCoverage: `Auditoría local + Brecha SLA`,
+        objective: `Publicar anualmente el volumen de quejas, sugerencias y felicitaciones del Colegio Máximo, sus tiempos de respuesta (SLA) y los resultados locales de satisfacción usuaria.`,
+        formula: `Tasa de resolución en plazo = (Quejas y sugerencias respondidas dentro del SLA / Total recibidas en el centro) × 100`,
+        comparison: `Red BUG: NPS de responsables UGR del 94 % (4,83/5) y partners 78 % (4,50/5) en 2024. Colegio Máximo: El canal web de Quejas, sugerencias y felicitaciones está activo, pero la Auditoría Hiba Taha detecta brecha en Service Quality (No) y User Satisfaction (No).`,
+        gap: `Brecha de gobernanza y transparencia web: la persona usuaria del Colegio Máximo puede enviar una queja, pero no consultar estadísticas de resolución, tiempos comprometidos ni informes de encuestas del propio centro.`,
+        sources: `Auditoría Hiba Taha (Wiki elrobin_aesde-26: Information Quality, Service Quality, User Satisfaction); Portal Biblioteca Colegio Máximo; Anuario BUG 2024.`,
+        charts: [
+          {
+            tabLabel: `Madurez informativa`,
+            title: `Diagnóstico de madurez informativa y transparencia (Colegio Máximo vs. BUG)`,
+            subtitle: `Grado de implantación pública (100 % = criterio implantado y publicado; 0 % = brecha detectada)`,
+            type: `bar`,
+            indexAxis: `y`,
+            labels: [`Information Quality (CDU/fondos)`, `Canal Quejas y Sugerencias`, `Tótems globales BUG (7.969 resp.)`, `Service Quality / SLA local`, `Informes satisfacción local`],
+            datasets: [
+              {
+                label: `Implantación pública (%)`,
+                data: [100, 100, 100, 0, 0],
+                colorRoles: [`ok`, `ok`, `ok`, `alert`, `alert`]
+              }
+            ],
+            yMin: 0,
+            yMax: 110,
+            unit: `%`,
+            refLine: { value: 100, label: `Meta transparencia: 100 %` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero. En <strong>verde</strong> figuran los tres criterios implantados al 100 % (CDU/fondos, buzón y tótems globales); en <strong>rojo alerta</strong> (0 %) se señalan las dos brechas críticas detectadas por la Auditoría Hiba Taha (SLA local e informes de satisfacción). La <strong>línea discontinua corta (- - - -)</strong> indica la meta de transparencia total (100 %). Fuente: Auditoría Hiba Taha y Portal BUG.`
+          }
+        ]
+      },
+      {
+        area: `Quejas, transparencia y sostenibilidad`,
+        level: `Resultado`,
+        status: `ok`,
+        statusLabel: `Cumple (red BUG)`,
+        question: `¿Avanza el centro en sostenibilidad, accesibilidad e inclusión?`,
+        metricMain: `97,6 % revistas digital · 24 convenios`,
+        metricTarget: `Biblioteca socialmente responsable`,
+        metricCoverage: `Eje 3 + 24 convenios`,
+        objective: `Consolidar la transición ambiental digital, la accesibilidad física y web, y las alianzas de inclusión social de la biblioteca en el Campus de Cartuja.`,
+        formula: `Nº de acciones/convenios de inclusión y accesibilidad activos + % gasto digital sobre total de publicaciones periódicas`,
+        comparison: `Red BUG: Mantiene 24 convenios externos (5 de perfil social inclusivo: Plena Inclusión, Cáritas, Granada Down, Centro Penitenciario de Albolote, Asociación PIDES). En 2025, el 97,6 % del gasto en revistas (2,59 M€ vs. 63 k€) se destina a formato electrónico, con declaración de accesibilidad web y cookies técnicas sin cesión de datos. Colegio Máximo: Sin auditoría de barreras físicas del edificio histórico.`,
+        gap: `No existen indicadores públicos específicos sobre accesibilidad arquitectónica del edificio del Colegio Máximo (puestos adaptados, señalética accesible) ni medición de consumo energético o ahorro de papel por sede.`,
+        sources: `Anuario BUG 2020 (24 convenios); Anuario BUG 2024 (Eje 3); Anuario BUG 2025 (Inversión); Portal Biblioteca UGR.`,
+        charts: [
+          {
+            tabLabel: `Transición digital (%)`,
+            title: `Peso de la transición digital en presupuesto de colecciones y revistas (2025)`,
+            subtitle: `Porcentaje de inversión electrónica frente a soporte papel en la red BUG`,
+            type: `bar`,
+            labels: [`Revistas electrónicas vs. papel`, `Total colecciones digitales vs. físicas`],
+            datasets: [
+              { label: `Formato digital (%)`, data: [97.6, 91.0], colorRoles: [`ok`] },
+              { label: `Formato impreso (%)`, data: [2.4, 9.0], colorRoles: [`context`] }
+            ],
+            yMin: 0,
+            yMax: 108,
+            unit: `%`,
+            refLine: { value: 90, label: `Referencia transición: 90 %` },
+            note: `<strong>Cómo leer este gráfico:</strong> Las barras parten de cero y comparan la inversión digital (<strong>verde</strong>: 97,6 % en revistas y 91,0 % en el total de colecciones) frente a la inversión impresa (<strong>gris neutro</strong>: 2,4 % y 9,0 %), superando la <strong>línea discontinua corta (- - - -)</strong> de referencia (90 %). Fuente: Anuario BUG 2025.`
+          }
+        ]
+      }
+    ];
+
+    const TABLA_18 = [
+      { name: `Ciencias Económicas y Empres.`, staff: 8, students: 5612, ratio: 701.5 },
+      { name: `San Jerónimo`, staff: 5, students: 2217, ratio: 443.4 },
+      { name: `Ciencias de la Educación`, staff: 12, students: 5015, ratio: 417.9 },
+      { name: `Ciencias`, staff: 12, students: 4717, ratio: 393.1 },
+      { name: `Farmacia`, staff: 8, students: 2928, ratio: 366.0 },
+      { name: `E.T.S. Ing. Informat. y de Telecom.`, staff: 6, students: 1883, ratio: 313.8 },
+      { name: `Biosanitaria`, staff: 10, students: 3025, ratio: 302.5 },
+      { name: `Derecho`, staff: 12, students: 3618, ratio: 301.5 },
+      { name: `Filosofía y Letras`, staff: 15, students: 4306, ratio: 287.1 },
+      { name: `Campus de Melilla`, staff: 5, students: 1376, ratio: 275.2 },
+      { name: `E.T.S. Arquitectura`, staff: 5, students: 1219, ratio: 243.8 },
+      { name: `Politécnica`, staff: 8, students: 1724, ratio: 215.5 },
+      { name: `Campus de Ceuta`, staff: 6, students: 1285, ratio: 214.2 },
+      { name: `Colegio Máximo (Sede)`, staff: 5, students: 1046, ratio: 209.2, highlight: true },
+      { name: `Traducción e Interpretación`, staff: 7, students: 1447, ratio: 206.7 },
+      { name: `Psicología`, staff: 9, students: 1807, ratio: 200.8 },
+      { name: `Ciencias del Deporte`, staff: 5, students: 949, ratio: 189.8 },
+      { name: `Bellas Artes`, staff: 7, students: 1300, ratio: 185.7 },
+      { name: `Ciencias Políticas y Sociología`, staff: 9, students: 1393, ratio: 154.8 },
+      { name: `B. Institutos`, staff: 5, students: null, ratio: null },
+      { name: `Hospital Real`, staff: 7, students: null, ratio: null },
+      { name: `Servicios Centrales`, staff: 18, students: null, ratio: null },
+      { name: `Total Red BUG`, staff: 184, students: 46867, ratio: 254.7, total: true }
+    ];
+
+    const chartInstances = {};
+    const activeChartTab = {};
+    let activeAreaFilter = null;
+
+    function resolveColorRole(role, pal) {
+      if (role === 'ok') return pal.tertiary;
+      if (role === 'alert') return pal.error;
+      if (role === 'primary') return pal.data1;
+      if (role === 'warning') return pal.data3;
+      return pal.context;
+    }
+
+    function getStatusChipHtml(status, label) {
+      if (status === 'ok') {
+        return `<span class="chip" data-status="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>${label}</span>`;
+      }
+      return `<span class="chip" data-status="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>${label}</span>`;
+    }
+
+    function renderCards() {
+      const container = document.getElementById('cards-container');
+      if (!container) return;
+
+      const html = INDICATORS.map((item, idx) => {
+        const visible = !activeAreaFilter || item.area === activeAreaFilter;
+        const chartTabsHtml = item.charts.length > 1
+          ? `<div class="chart-switch" role="group" aria-label="Vistas de gráfico para este indicador">
+              ${item.charts.map((c, cIdx) => `
+                <button type="button" class="chart-switch-btn" aria-pressed="${cIdx === 0 ? 'true' : 'false'}" onclick="switchCardChart(${idx}, ${cIdx})">${c.tabLabel}</button>
+              `).join('')}
+            </div>`
+          : '';
+
+        const initialChart = item.charts[0];
+        return `
+          <article class="indicator-card" id="card-${idx}" data-area="${item.area}" data-status="${item.status}" ${visible ? '' : 'hidden'}>
+            <button type="button" class="card-toggle" id="toggle-${idx}" aria-expanded="false" aria-controls="card-body-${idx}" onclick="toggleCard(${idx})">
+              <div class="card-header-top">
+                <div class="card-tags">
+                  <span class="chip" data-status="info">${item.area}</span>
+                  <span class="chip" data-status="neutral">Nivel: ${item.level}</span>
+                </div>
+                ${getStatusChipHtml(item.status, item.statusLabel)}
+              </div>
+              <div class="card-title-row">
+                <h3 class="card-title">${item.question}</h3>
+                <span class="chevron-pill">
+                  <span class="chevron-text">Ver gráfico</span>
+                  <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </div>
+              <div class="card-summary-metrics">
+                <div class="summary-metric">
+                  <span class="summary-metric-label">Dato actual / ref.</span>
+                  <span class="summary-metric-val">${item.metricMain}</span>
+                </div>
+                <div class="summary-metric">
+                  <span class="summary-metric-label">Meta 2026–2027</span>
+                  <span class="summary-metric-val">${item.metricTarget}</span>
+                </div>
+                <div class="summary-metric">
+                  <span class="summary-metric-label">Cobertura</span>
+                  <span class="summary-metric-val">${item.metricCoverage}</span>
+                </div>
+              </div>
+            </button>
+
+            <div class="card-body" id="card-body-${idx}" hidden>
+              <div class="card-chart-section">
+                <div class="chart-header-row">
+                  <div>
+                    <h4 class="chart-heading" id="chart-title-${idx}">${initialChart.title}</h4>
+                    <p class="chart-sub" id="chart-sub-${idx}">${initialChart.subtitle}</p>
+                  </div>
+                  ${chartTabsHtml}
+                </div>
+                <div class="chart-box">
+                  <canvas id="chart-${idx}" aria-label="${initialChart.title}"></canvas>
+                </div>
+                <p class="chart-note" id="chart-note-${idx}">${initialChart.note}</p>
+              </div>
+
+              <div class="detail-grid">
+                <div class="detail-box">
+                  <h4 class="detail-label">Objetivo estratégico y fórmula</h4>
+                  <p class="detail-text">${item.objective}</p>
+                  <div class="formula-block">${item.formula}</div>
+                </div>
+                <div class="detail-box">
+                  <h4 class="detail-label">Colegio Máximo (Local) frente a Red BUG (Global)</h4>
+                  <p class="detail-text">${item.comparison}</p>
+                </div>
+                <div class="detail-box detail-box-gap">
+                  <h4 class="detail-label">Limitaciones, brechas de datos y acción 2026–2027</h4>
+                  <p class="detail-text">${item.gap}</p>
+                </div>
+                <div class="detail-box">
+                  <h4 class="detail-label">Fuentes documentales</h4>
+                  <p class="detail-text">${item.sources}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      container.innerHTML = html;
+      updateFilterStatusText();
+    }
+
+    function renderIndicatorChart(idx, chartIdx) {
+      if (typeof Chart === 'undefined') return;
+      const item = INDICATORS[idx];
+      if (!item) return;
+      const cfg = item.charts[chartIdx] || item.charts[0];
+      activeChartTab[idx] = chartIdx;
+
+      const titleEl = document.getElementById(`chart-title-${idx}`);
+      const subEl = document.getElementById(`chart-sub-${idx}`);
+      const noteEl = document.getElementById(`chart-note-${idx}`);
+      const canvas = document.getElementById(`chart-${idx}`);
+      if (!canvas) return;
+
+      if (titleEl) titleEl.textContent = cfg.title;
+      if (subEl) subEl.textContent = cfg.subtitle;
+      if (noteEl) noteEl.innerHTML = cfg.note;
+      canvas.setAttribute('aria-label', cfg.title);
+
+      if (chartInstances[idx]) {
+        chartInstances[idx].destroy();
+      }
+
+      const pal = getPalette();
+      const isHorizontal = cfg.indexAxis === 'y';
+
+      const builtDatasets = cfg.datasets.map((ds) => {
+        if (cfg.type === 'line') {
+          const strokeColor = resolveColorRole(ds.colorRoles[0], pal);
+          return {
+            label: ds.label,
+            data: ds.data,
+            borderColor: strokeColor,
+            backgroundColor: strokeColor,
+            borderWidth: 2.5,
+            pointRadius: 4,
+            pointHoverRadius: 6,
+            tension: 0.15,
+            fill: false
+          };
+        }
+
+        const bgColors = ds.data.map((_, dIdx) => {
+          const role = ds.colorRoles.length > 1 ? ds.colorRoles[dIdx] : ds.colorRoles[0];
+          return resolveColorRole(role, pal);
+        });
+
+        return {
+          label: ds.label,
+          data: ds.data,
+          backgroundColor: bgColors,
+          borderRadius: 3,
+          borderSkipped: false,
+          maxBarThickness: 44
+        };
+      });
+
+      const showLegend = cfg.datasets.length > 1;
+
+      const valueScaleConfig = {
+        beginAtZero: cfg.yMin === 0,
+        min: cfg.yMin !== undefined ? cfg.yMin : 0,
+        max: cfg.yMax !== undefined ? cfg.yMax : undefined,
+        stacked: Boolean(cfg.stacked),
+        grid: { color: pal.outlineVariant },
+        ticks: {
+          color: pal.onSurfaceVariant,
+          callback(val) {
+            return Number(val).toLocaleString('es-ES') + (cfg.unit || '');
+          }
+        }
+      };
+
+      const categoryScaleConfig = {
+        stacked: Boolean(cfg.stacked),
+        grid: { display: false },
+        ticks: { color: pal.onSurface }
+      };
+
+      chartInstances[idx] = new Chart(canvas.getContext('2d'), {
+        type: cfg.type,
+        data: {
+          labels: cfg.labels,
+          datasets: builtDatasets
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: isHorizontal ? 'y' : 'x',
+          plugins: {
+            legend: {
+              display: showLegend,
+              position: 'top',
+              labels: {
+                color: pal.onSurface,
+                boxWidth: 12,
+                padding: 12
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label(ctx) {
+                  const val = isHorizontal ? ctx.parsed.x : ctx.parsed.y;
+                  return `${ctx.dataset.label}: ${Number(val).toLocaleString('es-ES')}${cfg.unit || ''}`;
+                }
+              }
+            },
+            targetDashLine: cfg.refLine || null
+          },
+          scales: isHorizontal
+            ? { x: valueScaleConfig, y: categoryScaleConfig }
+            : { x: categoryScaleConfig, y: valueScaleConfig }
+        }
+      });
+    }
+
+    function toggleCard(idx) {
+      const card = document.getElementById(`card-${idx}`);
+      const btn = document.getElementById(`toggle-${idx}`);
+      const body = document.getElementById(`card-body-${idx}`);
+      if (!card || !btn || !body) return;
+
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      const nextState = !isExpanded;
+
+      btn.setAttribute('aria-expanded', String(nextState));
+      const labelSpan = btn.querySelector('.chevron-text');
+      if (labelSpan) labelSpan.textContent = nextState ? 'Ocultar detalle' : 'Ver gráfico';
+
+      if (nextState) {
+        body.hidden = false;
+        card.classList.add('is-open');
+        const currentTab = activeChartTab[idx] || 0;
+        renderIndicatorChart(idx, currentTab);
+      } else {
+        body.hidden = true;
+        card.classList.remove('is-open');
+      }
+    }
+
+    function switchCardChart(idx, chartIdx) {
+      const card = document.getElementById(`card-${idx}`);
+      if (!card) return;
+      const btns = card.querySelectorAll('.chart-switch-btn');
+      btns.forEach((b, bIdx) => {
+        b.setAttribute('aria-pressed', String(bIdx === chartIdx));
+      });
+      renderIndicatorChart(idx, chartIdx);
+    }
+
+    function toggleAreaFilter(btn) {
+      const area = btn.getAttribute('data-area');
+      const allBtns = document.querySelectorAll('.filter-btn');
+
+      if (activeAreaFilter === area) {
+        activeAreaFilter = null;
+        btn.setAttribute('aria-pressed', 'false');
+      } else {
+        activeAreaFilter = area;
+        allBtns.forEach((b) => {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+      }
+
+      INDICATORS.forEach((item, idx) => {
+        const card = document.getElementById(`card-${idx}`);
+        if (!card) return;
+        const show = !activeAreaFilter || item.area === activeAreaFilter;
+        card.hidden = !show;
+      });
+
+      updateFilterStatusText();
+    }
+
+    function updateFilterStatusText() {
+      const el = document.getElementById('filter-status-text');
+      if (!el) return;
+      if (!activeAreaFilter) {
+        el.textContent = `Mostrando los 20 indicadores estratégicos en las 5 áreas de gestión. Pulsa un área para filtrar.`;
+        return;
+      }
+      const count = INDICATORS.filter((i) => i.area === activeAreaFilter).length;
+      el.textContent = `Mostrando ${count} ${count === 1 ? 'indicador' : 'indicadores'} en «${activeAreaFilter}» (pulsa de nuevo el botón para ver las 5 áreas).`;
+    }
+
+    function expandVisibleCards() {
+      INDICATORS.forEach((item, idx) => {
+        const card = document.getElementById(`card-${idx}`);
+        const btn = document.getElementById(`toggle-${idx}`);
+        if (!card || !btn || card.hidden) return;
+        if (btn.getAttribute('aria-expanded') !== 'true') {
+          toggleCard(idx);
+        }
+      });
+    }
+
+    function collapseAllCards() {
+      INDICATORS.forEach((item, idx) => {
+        const btn = document.getElementById(`toggle-${idx}`);
+        if (!btn) return;
+        if (btn.getAttribute('aria-expanded') === 'true') {
+          toggleCard(idx);
+        }
+      });
+    }
+
+    function renderBenchmarkSection() {
+      const tbody = document.getElementById('benchmark-tbody');
+      if (tbody) {
+        tbody.innerHTML = TABLA_18.map((row) => {
+          const rowClass = row.highlight ? 'highlight-row' : row.total ? 'total-row' : '';
+          let statusCell = '— (servicio central / investigación)';
+          if (row.total) {
+            statusCell = 'Media global Red BUG (referencia)';
+          } else if (row.ratio !== null) {
+            statusCell = row.ratio <= 254.7
+              ? getStatusChipHtml('ok', 'Cumple (≤ 254,7)')
+              : getStatusChipHtml('alert', 'Brecha (> 254,7)');
+          }
+          return `
+            <tr class="${rowClass}">
+              <td>${row.name}</td>
+              <td class="num">${row.staff.toLocaleString('es-ES')}</td>
+              <td class="num">${row.students !== null ? row.students.toLocaleString('es-ES') : '—'}</td>
+              <td class="num">${row.ratio !== null ? row.ratio.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : '—'}</td>
+              <td>${statusCell}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      if (typeof Chart === 'undefined') return;
+      const canvas = document.getElementById('benchmark-chart');
+      if (!canvas) return;
+
+      const pal = getPalette();
+      const centers = TABLA_18.filter((r) => !r.total && r.ratio !== null).slice().sort((a, b) => a.ratio - b.ratio);
+      const colors = centers.map((c) => {
+        if (c.highlight) return pal.tertiary;
+        if (c.ratio > 254.7) return pal.error;
+        return pal.context;
+      });
+
+      new Chart(canvas.getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: centers.map((c) => c.name),
+          datasets: [
+            {
+              label: `Alumnos de grado / bibliotecario`,
+              data: centers.map((c) => c.ratio),
+              backgroundColor: colors,
+              borderRadius: 3
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: 'y',
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label(ctx) {
+                  return `${ctx.parsed.x.toLocaleString('es-ES', { minimumFractionDigits: 1 })} alumnos / bibliotecario`;
+                }
+              }
+            },
+            targetDashLine: {
+              value: 254.7,
+              label: `Media Red BUG: 254,7`
+            }
+          },
+          scales: {
+            x: {
+              beginAtZero: true,
+              grid: { color: pal.outlineVariant },
+              ticks: { color: pal.onSurfaceVariant }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: pal.onSurface }
+            }
+          }
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      renderCards();
+      renderBenchmarkSection();
+    });
+  </script>
+ </body>
+</html>

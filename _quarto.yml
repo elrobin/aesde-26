@@ -39,6 +39,8 @@ website:
         contents:
           - href: "benchmarking/objetivosdashboard.qmd"
             text: "Objetivos del Dashboard"
+          - href: hibadash.html
+            text: Dashboard
           
 
 format:

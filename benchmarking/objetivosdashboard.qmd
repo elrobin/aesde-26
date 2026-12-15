@@ -90,7 +90,7 @@ flowchart TD
 
 ---
 
-## 3. Estructura del Dashboard de Indicadores *(CMI / Scrumtegy)*
+## 3. Estructura del Dashboard de Indicadores *(CMI)*
 
 ::: {style="display: flex; justify-content: center; width: 100%;"}
 ```{mermaid}

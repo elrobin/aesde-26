@@ -8,9 +8,7 @@ website:
     style: "docked"
     search: true
     contents:
-      - section: "Introducción"
-        contents:
-          - href: index.qmd
+      - href: index.qmd
 
       - section: "Biblioteca Colegio Máximo"
         contents:
@@ -32,7 +30,7 @@ website:
         contents: 
           - href: "presentacion de la biblioteca/elcontextodelaorganizacion.qmd"
             text: "El contexto de la organización"
-          - href: "benchmarking/benchmarking.qmd"
+          - href: "benchmarking/benchmarkingpracticaguiada.qmd"
             text: "Benchmarking"
 
       - section: "Dashboard"
@@ -45,10 +43,9 @@ website:
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmos
     css: styles.css
-    toc: true
+    toc: false
+    page-layout: full
 
 editor: source

@@ -35,6 +35,10 @@ website:
           - href: "benchmarking/benchmarking.qmd"
             text: "Benchmarking"
 
+      - section: "Dashboard"
+        contents:
+          - href: "benchmarking/objetivosdashboard.qmd"
+            text: "Objetivos del Dashboard"
           
 
 format:

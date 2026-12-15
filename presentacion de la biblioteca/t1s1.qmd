@@ -17,6 +17,42 @@ Atiende a todo el mundo, pero se centra en los miembros de la Universidad de Gra
 
 ## Servicios que ofrece
 La biblioteca ofrece diferentes servicios
+```{mermaid}
+%%| label: fig-servicios-biblioteca
+%%| fig-cap: "Mapa de servicios de la Biblioteca Colegio Máximo"
+
+flowchart LR
+    A[Biblioteca Colegio Máximo]
+
+    A --> B[Consulta y referencia]
+    B --> B1["Consulta de fondos (Acceso libre y remoto solo personal univ.)"]
+    B --> B2["Orientación y búsqueda (Presencial y remota)"]
+
+    A --> C[Préstamo]
+    C --> C1["Modalidades varias (Incluye interbibliotecario)"]
+    C --> C2["Condiciones adaptadas (Plazos y material según usuario)"]
+
+    A --> D[Formación de usuarios]
+    D --> D1["Cursos sobre el uso de la biblioteca"]
+
+    A --> E[Recursos digitales]
+    E --> E1["Bases de datos, revistas y libros electrónicos"]
+    E --> E2["Áreas: Odontología, Comunicación y Documentación"]
+
+    A --> F[Espacios de estudio y lectura]
+    F --> F1["Salas y puestos para consultar, estudiar y trabajar"]
+
+    A --> G[Bibliomaker]
+    G --> G1["Espacio de creación y herramientas (Todos los usuarios)"]
+
+    style A fill:#1b4965,stroke:#0d2838,color:#ffffff
+    style B fill:#cae9ff,stroke:#1b4965
+    style C fill:#cae9ff,stroke:#1b4965
+    style D fill:#cae9ff,stroke:#1b4965
+    style E fill:#cae9ff,stroke:#1b4965
+    style F fill:#cae9ff,stroke:#1b4965
+    style G fill:#cae9ff,stroke:#1b4965
+```
 
 - **Consulta y referencia**: Consulta de libros y otros materiales, con fondos disponibles en acceso libre y de forma remota, aunque solo a personal universitario. Y orientación sobre el uso de la biblioteca, sus recursos y la localización de información, tanto presencial como remota.
 

@@ -59,16 +59,35 @@ flowchart TD
 
 ## Ítem 2 — Auditoría de los 7 Principios de Gestión de la Calidad (ISO 9001 / EFQM)
 
-::: {style="display: flex; justify-content: center;"}
-```{mermaid}
-flowchart TD
-  P["<b>7 Principios de Gestión de la Calidad</b>"] --> G1["<b>Aplicación Real Transversal (BUG + Local)</b><br/>• Enfoque al cliente • Enfoque a procesos<br/>• Mejora (EFQM) • Decisiones con evidencia (CMI)<br/>• Gestión de relaciones (CBUA, REBIUN, ONCE)"]
-  P --> G2["<b>Brecha de Despliegue Local (Colegio Máximo)</b><br/>• Liderazgo • Compromiso de las personas<br/><i>(Aplicados en BUG, pero solo declarados/expuestos<br/>sin práctica efectiva en la unidad local)</i>"]
+::: {.grid}
+::: {.g-col-12}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:8px;padding:10px 16px;text-align:center;font-weight:700;color:#1d4ed8;margin-bottom:12px;"}
+7 Principios de Gestión de la Calidad
+:::
+:::
 
-  style P fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style G1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
-  style G2 fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
-```
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:14px 18px;height:100%;"}
+**Aplicación Real Transversal (BUG + Local)**
+
+- Enfoque al cliente
+- Enfoque a procesos
+- Mejora (EFQM)
+- Decisiones con evidencia (CMI)
+- Gestión de relaciones (CBUA, REBIUN, ONCE)
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#fef0f0;border:2px solid #f56c6c;border-radius:8px;padding:14px 18px;height:100%;"}
+**Brecha de Despliegue Local (Colegio Máximo)**
+
+- Liderazgo
+- Compromiso de las personas
+
+*Aplicados en BUG, pero solo declarados/expuestos sin práctica efectiva en la unidad local.*
+:::
+:::
 :::
 
 | Principio de Calidad | Evidencia Documentada | Nivel y Alcance | Diagnóstico: ¿Se aplica o solo se declara? | Fuentes |
@@ -85,5 +104,3 @@ flowchart TD
 ## Hallazgo Crítico
 Aunque la **BUG** demuestra una madurez institucional sólida (ISO 9001, EFQM 600+, CMI), existe una **brecha de aterrizaje operativo** en la unidad local (**Colegio Máximo**): principios como el **Liderazgo** y el **Compromiso de las personas** quedan documentados en el plano declarativo sin trasladarse efectivamente a la gestión diaria de la sala.
 :::
-
-

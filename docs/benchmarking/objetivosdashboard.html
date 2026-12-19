@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-d55203e86ba1a699a1ae3c3642d34712.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -278,38 +278,42 @@ window.Quarto = {
 
 <section id="objetivos-institucionales-y-estratégicos-estrategia-bug-20242031" class="level2">
 <h2 class="anchored" data-anchor-id="objetivos-institucionales-y-estratégicos-estrategia-bug-20242031">1. Objetivos Institucionales y Estratégicos <em>(Estrategia BUG 2024–2031)</em></h2>
-<div style="display: flex; justify-content: center; width: 100%;">
+<div style="text-align: center;">
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
-<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
+<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 12, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 50, 'padding': 16}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
-  SUB["&lt;br/&gt;&lt;b&gt;Colegio Máximo (Subsistema Local)&lt;/b&gt;&lt;br/&gt;Integrado en la red BUG (Sistema Matriz)&lt;br/&gt;Facultades de Comunicación y Documentación y Odontología&lt;br/&gt;&amp;nbsp;"]
+  SUB["&lt;b&gt;Colegio Máximo (Biblioteca local)&lt;/b&gt;&lt;br/&gt;Parte de la red BUG&lt;br/&gt;Com. y Documentación + Odontología"]
 
-  subgraph EJES ["Ejes Estratégicos BUG 2024–2031&lt;br/&gt;&amp;nbsp;"]
+  subgraph F1 ["Docencia, investigación y formación"]
     direction TB
-    subgraph F1 ["Docencia, Investigación y Competencias&lt;br/&gt;&amp;nbsp;"]
-      direction LR
-      E1["&lt;b&gt;Aprendizaje Transformador&lt;/b&gt;&lt;br/&gt;Leganto/PRADO + eficacia préstamo&lt;br/&gt;(domiciliario, intercampus y CBUA)"]
-      E2["&lt;b&gt;Generación de Conocimiento&lt;/b&gt;&lt;br/&gt;Rentabilidad recursos-e, DIGIBUG&lt;br/&gt;y acuerdos transformativos (OA)"]
-      E3["&lt;b&gt;Competencias Informacionales&lt;/b&gt;&lt;br/&gt;Cursos, a la carta y talleres&lt;br/&gt;eCampus (con/sin créditos)"]
-    end
-    subgraph F2 ["Espacios, Tecnología y Gobernanza&lt;br/&gt;&amp;nbsp;"]
-      direction LR
-      E4["&lt;b&gt;Campus Singulares y Maker&lt;/b&gt;&lt;br/&gt;Silencio/estudio Odontología vs.&lt;br/&gt;TIC/colaboración Com./Doc. (Bibliomaker)"]
-      E5["&lt;b&gt;Equipamiento y Soporte&lt;/b&gt;&lt;br/&gt;PCs públicos, portátiles en préstamo&lt;br/&gt;y herramientas maker"]
-      E6["&lt;b&gt;Gobierno Excelente y Sostenible&lt;/b&gt;&lt;br/&gt;Eficiencia, reciclaje, islas ecológicas,&lt;br/&gt;accesibilidad inclusiva y mejora"]
-    end
+    E1["&lt;b&gt;Apoyo al estudio&lt;/b&gt;&lt;br/&gt;Leganto/PRADO y préstamo&lt;br/&gt;(casa, intercampus y CBUA)"]
+    E2["&lt;b&gt;Apoyo a la investigación&lt;/b&gt;&lt;br/&gt;Uso recursos digitales, DIGIBUG&lt;br/&gt;y publicación en abierto"]
+    E3["&lt;b&gt;Formación de usuarios&lt;/b&gt;&lt;br/&gt;Cursos, a la carta y talleres&lt;br/&gt;eCampus (con o sin créditos)"]
   end
 
-  SUB ==&gt; EJES
+  subgraph F2 ["Espacios, equipos y sostenibilidad"]
+    direction TB
+    E4["&lt;b&gt;Espacios adaptados&lt;/b&gt;&lt;br/&gt;Silencio (Odontología) y trabajo&lt;br/&gt;colaborativo (Bibliomaker)"]
+    E5["&lt;b&gt;Equipos y tecnología&lt;/b&gt;&lt;br/&gt;PCs públicos, portátiles en préstamo&lt;br/&gt;y herramientas maker"]
+    E6["&lt;b&gt;Gestión eficiente y sostenible&lt;/b&gt;&lt;br/&gt;Reciclaje, islas ecológicas,&lt;br/&gt;accesibilidad y mejora continua"]
+  end
+
+  SUB --&gt; F1
+  SUB --&gt; F2
 
   style SUB fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style EJES fill:#ffffff,stroke:#90caf9,stroke-width:1px
-  style F1 fill:#f0f9eb,stroke:#67c23a,stroke-width:1px
-  style F2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:1px
+  style F1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style F2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style E1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style E2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style E3 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style E4 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style E5 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style E6 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -325,29 +329,29 @@ flowchart TD
 <thead>
 <tr class="header">
 <th style="text-align: left;">Eje Estratégico (BUG 2024–2031)</th>
-<th style="text-align: left;">Despliegue Operativo en el Colegio Máximo y la BUG</th>
+<th style="text-align: left;">Cómo se aplica en el Colegio Máximo y la BUG</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Apoyo a la Enseñanza y el Aprendizaje</strong> <em>(Aprendizaje Transformador)</em></td>
-<td style="text-align: left;">• Dinamizar consulta y disponibilidad de bibliografía recomendada (<strong>Leganto</strong> en <strong>PRADO</strong>).<br>• Garantizar altos niveles de eficacia en préstamo domiciliario, intercampus y <strong>CBUA</strong>.</td>
+<td style="text-align: left;"><strong>Apoyo a la docencia y al estudio</strong></td>
+<td style="text-align: left;">• Facilitar la consulta y disponibilidad de la bibliografía recomendada (<strong>Leganto</strong> en <strong>PRADO</strong>).<br>• Mantener un buen funcionamiento del préstamo a casa, entre campus y <strong>CBUA</strong>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Apoyo a la Investigación y Ciencia Abierta</strong> <em>(Generación de Conocimiento)</em></td>
-<td style="text-align: left;">• Rentabilizar inversión en colección electrónica (bases de datos, revistas y libros electrónicos).<br>• Impulsar depósito y visibilidad en <strong>DIGIBUG</strong> y gestionar acuerdos transformativos de <strong>Acceso Abierto</strong>.</td>
+<td style="text-align: left;"><strong>Apoyo a la investigación y ciencia abierta</strong></td>
+<td style="text-align: left;">• Aprovechar bien la inversión en recursos digitales (bases de datos, revistas y libros electrónicos).<br>• Fomentar el depósito de trabajos en <strong>DIGIBUG</strong> y los acuerdos para publicar en abierto sin coste extra.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Innovación en Espacios y Servicios</strong> <em>(Campus Singulares &amp; Espacios Maker)</em></td>
-<td style="text-align: left;">• Adecuar instalaciones a perfiles distintos: silencio y estudio individual (<strong>Odontología</strong>) vs.&nbsp;espacios tecnológicos/colaborativos (<strong>Bibliomaker Máximo</strong>, <strong>Comunicación y Documentación</strong>).<br>• Facilitar equipamiento y tecnología de apoyo (ordenadores públicos, portátiles en préstamo y herramientas <em>maker</em>).</td>
+<td style="text-align: left;"><strong>Innovación en espacios y servicios</strong></td>
+<td style="text-align: left;">• Adaptar las zonas a cada facultad: silencio y estudio individual (<strong>Odontología</strong>) y espacios tecnológicos o colaborativos (<strong>Bibliomaker Máximo</strong>, <strong>Comunicación y Documentación</strong>).<br>• Ofrecer ordenadores públicos, portátiles en préstamo y herramientas <em>maker</em>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Desarrollo de Competencias Informacionales</strong></td>
-<td style="text-align: left;">• Ofertar formación variada (cursos programados, a la carta y talleres virtuales en <strong>eCampus</strong>, con y sin reconocimiento de créditos).</td>
+<td style="text-align: left;"><strong>Formación de usuarios</strong></td>
+<td style="text-align: left;">• Impartir cursos variados (programados, a la carta y talleres virtuales en <strong>eCampus</strong>, con y sin créditos).</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Modelo de Gobierno Excelente, Innovador y Sostenible</strong></td>
-<td style="text-align: left;">• Asegurar eficiencia operativa, sostenibilidad ambiental y social (reciclaje, islas ecológicas y accesibilidad inclusiva) y mejora continua de la gestión.</td>
+<td style="text-align: left;"><strong>Gestión eficiente y sostenible</strong></td>
+<td style="text-align: left;">• Cuidar la eficiencia diaria, la sostenibilidad (reciclaje, islas ecológicas y accesibilidad) y la mejora continua.</td>
 </tr>
 </tbody>
 </table>
@@ -355,37 +359,38 @@ flowchart TD
 </section>
 <section id="modelos-y-marcos-de-evaluación-de-la-calidad" class="level2">
 <h2 class="anchored" data-anchor-id="modelos-y-marcos-de-evaluación-de-la-calidad">2. Modelos y Marcos de Evaluación de la Calidad</h2>
-<div style="display: flex; justify-content: center; width: 100%;">
+<div style="text-align: center;">
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
-<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 45}}}%%
+<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 12, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 50, 'padding': 16}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
-  MOD["&lt;br/&gt;&lt;b&gt;Evaluación de la Calidad (BUG / Colegio Máximo)&lt;/b&gt;&lt;br/&gt;&amp;nbsp;"]
+  MOD["&lt;b&gt;Evaluación de la Calidad (BUG / Colegio Máximo)&lt;/b&gt;"]
 
-  subgraph FILA1 [" "]
-    direction LR
-    M1["&lt;br/&gt;&lt;b&gt;A) ISO 9001:2015 y Ciclo PDCA&lt;/b&gt;&lt;br/&gt;Red certificada y auditada&lt;br/&gt;Planificar · Hacer · Verificar · Actuar&lt;br/&gt;&lt;i&gt;(Alma, CDU / Ad Hoc Odontología)&lt;/i&gt;&lt;br/&gt;&amp;nbsp;"]
-    M2["&lt;br/&gt;&lt;b&gt;B) Modelo EFQM (Sello 600+)&lt;/b&gt;&lt;br/&gt;Embajadora de Excelencia&lt;br/&gt;Grupos de interés y benchmarking&lt;br/&gt;&amp;nbsp;"]
+  subgraph FILA1 ["Normas y excelencia"]
+    direction TB
+    M1["&lt;b&gt;A) ISO 9001:2015 y ciclo PDCA&lt;/b&gt;&lt;br/&gt;Red certificada y auditada&lt;br/&gt;Planificar · Hacer · Verificar · Actuar&lt;br/&gt;&lt;i&gt;(Alma, CDU y método propio de Odontología)&lt;/i&gt;"]
+    M2["&lt;b&gt;B) Modelo EFQM (Sello 600+)&lt;/b&gt;&lt;br/&gt;Reconocimiento europeo&lt;br/&gt;Comparación con otras bibliotecas"]
   end
 
-  subgraph FILA2 [" "]
-    direction LR
-    M3["&lt;br/&gt;&lt;b&gt;C) Calidad Percibida (Subjetiva)&lt;/b&gt;&lt;br/&gt;LibQUAL+ (Secaba Lab, desde 2007)&lt;br/&gt;Tótems (≥88% sat.) · Formación (≥4/5)&lt;br/&gt;y Carta de Servicios&lt;br/&gt;&amp;nbsp;"]
-    M4["&lt;br/&gt;&lt;b&gt;D) DeLone &amp; McLean (SI)&lt;/b&gt;&lt;br/&gt;System, Information (CDU/Ad Hoc),&lt;br/&gt;Service, Use, User Satisfaction&lt;br/&gt;y Net Benefits&lt;br/&gt;&amp;nbsp;"]
+  subgraph FILA2 ["Opinión y sistemas"]
+    direction TB
+    M3["&lt;b&gt;C) Opinión de los usuarios&lt;/b&gt;&lt;br/&gt;LibQUAL+ (Secaba Lab, desde 2007)&lt;br/&gt;Pantallas (≥88% sat.) · Cursos (≥4/5)&lt;br/&gt;y Carta de Servicios"]
+    M4["&lt;b&gt;D) Modelo DeLone &amp; McLean&lt;/b&gt;&lt;br/&gt;Calidad del sistema, información,&lt;br/&gt;servicio, uso, satisfacción y resultados"]
   end
 
-  MOD --&gt; FILA1 --&gt; FILA2
+  MOD --&gt; FILA1
+  MOD --&gt; FILA2
 
   style MOD fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style FILA1 fill:none,stroke:none
-  style FILA2 fill:none,stroke:none
-  style M1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
-  style M2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
-  style M3 fill:#ffffff,stroke:#90caf9,stroke-width:2px
-  style M4 fill:#f4f4f5,stroke:#606266,stroke-width:2px
+  style FILA1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style FILA2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style M1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style M2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style M3 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style M4 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -401,25 +406,25 @@ flowchart TD
 <thead>
 <tr class="header">
 <th style="text-align: left;">Pilar / Modelo</th>
-<th style="text-align: left;">Componentes Clave y Aplicación</th>
+<th style="text-align: left;">Qué incluye y cómo se usa</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>A) ISO 9001:2015 y Ciclo PDCA</strong></td>
-<td style="text-align: left;">• Red de bibliotecas UGR certificada y auditada periódicamente.<br>• <strong>Planificar:</strong> metas alineadas con <strong>CMI</strong> y <strong>Carta de Servicios</strong>.<br>• <strong>Hacer:</strong> préstamo diario, mostrador y colección (<strong>CDU</strong> y método <strong>Ad Hoc</strong> para Odontología).<br>• <strong>Verificar:</strong> evidencias locales (transacciones <strong>Alma</strong>, ocupación, encuestas).<br>• <strong>Actuar:</strong> acciones correctivas de auditorías y no conformidades.</td>
+<td style="text-align: left;"><strong>A) ISO 9001:2015 y ciclo PDCA</strong></td>
+<td style="text-align: left;">• Red de bibliotecas UGR certificada y revisada con auditorías.<br>• <strong>Planificar:</strong> fijar metas según el cuadro de mando (<strong>CMI</strong>) y la <strong>Carta de Servicios</strong>.<br>• <strong>Hacer:</strong> préstamo diario, atención en mostrador y orden de la colección (<strong>CDU</strong> y método propio para Odontología).<br>• <strong>Verificar:</strong> recoger datos locales (préstamos en <strong>Alma</strong>, ocupación, encuestas).<br>• <strong>Actuar:</strong> corregir los fallos detectados en auditorías.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>B) Modelo EFQM (Sello 600+)</strong></td>
-<td style="text-align: left;">• Revalidación del <strong>Sello de Excelencia Europea EFQM 600+</strong> (<em>Embajadora de Excelencia</em>).<br>• Enfoque holístico sobre grupos de interés (<em>Personas usuarias, Personal, Inversores, Reguladores, Partners y Sociedad</em>) y <em>benchmarking</em> con bibliotecas universitarias líderes.</td>
+<td style="text-align: left;">• Renovación del <strong>Sello de Excelencia Europea EFQM 600+</strong>.<br>• Evalúa a la biblioteca teniendo en cuenta a todos (usuarios, personal, responsables, proveedores y sociedad) y se compara con otras bibliotecas universitarias.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>C) Calidad Percibida (Subjetiva)</strong></td>
-<td style="text-align: left;">• <strong>LibQUAL+ (Secaba Lab):</strong> anual desde <strong>2007</strong> en <em>Affect of Service</em> (histórico <span class="math inline">\(\ge 8,30\)</span> sobre 9), <em>Information Control</em> y <em>Library as Place</em>.<br>• <strong>Tótems presenciales:</strong> satisfacción inmediata (histórico <span class="math inline">\(\ge 88\%\)</span> de visitantes satisfechos).<br>• <strong>Formación y Carta de Servicios:</strong> evaluación formativa (meta <span class="math inline">\(\ge 4,0\)</span> sobre 5) y seguimiento de compromisos legales.</td>
+<td style="text-align: left;"><strong>C) Opinión de los usuarios</strong></td>
+<td style="text-align: left;">• <strong>LibQUAL+ (Secaba Lab):</strong> encuesta anual desde <strong>2007</strong> sobre trato del personal (histórico <span class="math inline">\(\ge 8,30\)</span> sobre 9), acceso a la información y el espacio.<br>• <strong>Pantallas de valoración en la sala:</strong> satisfacción inmediata (histórico <span class="math inline">\(\ge 88\%\)</span> de usuarios satisfechos).<br>• <strong>Cursos y Carta de Servicios:</strong> valoración de la formación (meta <span class="math inline">\(\ge 4,0\)</span> sobre 5) y cumplimiento de los compromisos públicos.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>D) DeLone &amp; McLean (Sistemas de Información)</strong></td>
-<td style="text-align: left;">• Evalúa <em>System Quality</em>, <em>Information Quality</em> (destacando el rigor de clasificación/organización temática del <strong>Colegio Máximo</strong>), <em>Service Quality</em>, <em>Use</em>, <em>User Satisfaction</em> y <em>Net Benefits</em>.</td>
+<td style="text-align: left;">• Evalúa la calidad del sistema, la calidad de la información (donde el <strong>Colegio Máximo</strong> destaca por el orden de sus fondos), la calidad del servicio, el uso, la satisfacción y el beneficio final.</td>
 </tr>
 </tbody>
 </table>
@@ -427,36 +432,42 @@ flowchart TD
 </section>
 <section id="estructura-del-dashboard-de-indicadores-cmi" class="level2">
 <h2 class="anchored" data-anchor-id="estructura-del-dashboard-de-indicadores-cmi">3. Estructura del Dashboard de Indicadores <em>(CMI)</em></h2>
-<div style="display: flex; justify-content: center; width: 100%;">
+<div style="text-align: center;">
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
-<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
+<pre class="mermaid mermaid-js">%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 12, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 50, 'padding': 16}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
-  CMI["&lt;br/&gt;&lt;b&gt;Dashboard de Indicadores (BUG / Colegio Máximo)&lt;/b&gt;&lt;br/&gt;Alineado con CMI / Scrumtegy · Metas 2026–2027 vs. Datos 2017–2025&lt;br/&gt;Señala disponibilidad real y brechas locales&lt;br/&gt;&amp;nbsp;"]
+  CMI["&lt;b&gt;Cuadro de Indicadores (BUG / Colegio Máximo)&lt;/b&gt;&lt;br/&gt;Metas 2026–2027 vs. Datos 2017–2025&lt;br/&gt;Muestra dónde faltan datos locales"]
 
-  subgraph E13 ["Ejes 1 a 3: Circulación, Atención y Espacios&lt;br/&gt;&amp;nbsp;"]
-    direction LR
-    X1["&lt;b&gt;1. Préstamo y Circulación&lt;/b&gt;&lt;br/&gt;Disp. bibliografía, satisfacción,&lt;br/&gt;éxito/tiempo PI/CBUA, dispositivos"]
-    X2["&lt;b&gt;2. Atención y Referencia&lt;/b&gt;&lt;br/&gt;Resolución 1.º contacto, valoración&lt;br/&gt;mostrador, plazos ticketing / Responde"]
-    X3["&lt;b&gt;3. Espacios y Tecnología&lt;/b&gt;&lt;br/&gt;Bibliomaker, PCs fijos/portátiles,&lt;br/&gt;% ocupación sala y satisfacción"]
+  subgraph E13 ["Ejes 1 a 3: Préstamo, atención y espacios"]
+    direction TB
+    X1["&lt;b&gt;1. Préstamo y circulación&lt;/b&gt;&lt;br/&gt;Bibliografía disponible, satisfacción,&lt;br/&gt;éxito/tiempo PI y CBUA, dispositivos"]
+    X2["&lt;b&gt;2. Atención y referencia&lt;/b&gt;&lt;br/&gt;Dudas resueltas en el acto, nota del&lt;br/&gt;mostrador y tiempos en La Biblioteca Responde"]
+    X3["&lt;b&gt;3. Espacios y tecnología&lt;/b&gt;&lt;br/&gt;Uso del Bibliomaker, PCs y portátiles,&lt;br/&gt;% ocupación de sala y satisfacción"]
   end
 
-  subgraph E46 ["Ejes 4 a 6: Formación, Investigación y Sostenibilidad&lt;br/&gt;&amp;nbsp;"]
-    direction LR
-    X4["&lt;b&gt;4. Formación de Usuarios&lt;/b&gt;&lt;br/&gt;Asistencias/usuario,&lt;br/&gt;% cobertura y satisfacción"]
-    X5["&lt;b&gt;5. Recursos e Investigación&lt;/b&gt;&lt;br/&gt;Granatensis, digitalización,&lt;br/&gt;DIGIBUG, asesoría PDI, exclusividad"]
-    X6["&lt;b&gt;6. Sostenibilidad y Gestión&lt;/b&gt;&lt;br/&gt;Resolución quejas/sugerencias,&lt;br/&gt;consumos energéticos y accesibilidad"]
+  subgraph E46 ["Ejes 4 a 6: Formación, investigación y gestión"]
+    direction TB
+    X4["&lt;b&gt;4. Formación de usuarios&lt;/b&gt;&lt;br/&gt;Asistencias por usuario,&lt;br/&gt;cobertura y satisfacción"]
+    X5["&lt;b&gt;5. Recursos e investigación&lt;/b&gt;&lt;br/&gt;Uso de Granatensis, digitalización,&lt;br/&gt;DIGIBUG, apoyo al PDI y fondos únicos"]
+    X6["&lt;b&gt;6. Sostenibilidad y gestión&lt;/b&gt;&lt;br/&gt;Quejas y sugerencias resueltas,&lt;br/&gt;consumo energético y accesibilidad"]
   end
 
   CMI --&gt; E13
   CMI --&gt; E46
 
   style CMI fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style E13 fill:#f0f9eb,stroke:#67c23a,stroke-width:1px
-  style E46 fill:#fdf6ec,stroke:#e6a23c,stroke-width:1px
+  style E13 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style E46 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style X1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style X2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style X3 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style X4 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style X5 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style X6 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -472,33 +483,33 @@ flowchart TD
 <thead>
 <tr class="header">
 <th style="text-align: left;">Eje Temático</th>
-<th style="text-align: left;">Indicadores Principales Incluidos</th>
+<th style="text-align: left;">Indicadores principales incluidos</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>1. Préstamo y Circulación</strong></td>
+<td style="text-align: left;"><strong>1. Préstamo y circulación</strong></td>
 <td style="text-align: left;">Disponibilidad de bibliografía, satisfacción con el préstamo, tasa de éxito y tiempo en PI/CBUA, y préstamo de dispositivos.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>2. Atención y Referencia</strong></td>
-<td style="text-align: left;">Resolución en 1.º contacto, valoración del mostrador y plazos del servicio de <em>ticketing</em> / <em>La Biblioteca Responde</em>.</td>
+<td style="text-align: left;"><strong>2. Atención y referencia</strong></td>
+<td style="text-align: left;">Dudas resueltas al momento, valoración del mostrador y tiempos de respuesta en <em>La Biblioteca Responde</em>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>3. Espacios y Tecnología</strong></td>
-<td style="text-align: left;">Utilización del <strong>Bibliomaker</strong>, ocupación de ordenadores fijos y portátiles, % de ocupación de sala y satisfacción con el espacio.</td>
+<td style="text-align: left;"><strong>3. Espacios y tecnología</strong></td>
+<td style="text-align: left;">Uso del <strong>Bibliomaker</strong>, ocupación de ordenadores fijos y portátiles, % de ocupación de la sala y satisfacción con el espacio.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>4. Formación de Usuarios</strong></td>
-<td style="text-align: left;">Asistencias por usuario, % de cobertura y satisfacción formativa.</td>
+<td style="text-align: left;"><strong>4. Formación de usuarios</strong></td>
+<td style="text-align: left;">Asistencias por usuario, % de cobertura y satisfacción con los cursos.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>5. Recursos e Investigación</strong></td>
-<td style="text-align: left;">Acciones en catálogo <strong>Granatensis</strong>, digitalización, depósitos en <strong>DIGIBUG</strong>, asesoramiento al PDI y exclusividad de colección.</td>
+<td style="text-align: left;"><strong>5. Recursos e investigación</strong></td>
+<td style="text-align: left;">Búsquedas en el catálogo <strong>Granatensis</strong>, digitalización, depósitos en <strong>DIGIBUG</strong>, apoyo al profesorado y fondos que solo tiene este centro.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>6. Sostenibilidad y Gestión</strong></td>
-<td style="text-align: left;">Resolución de quejas/sugerencias, consumos energéticos y accesibilidad inclusiva.</td>
+<td style="text-align: left;"><strong>6. Sostenibilidad y gestión</strong></td>
+<td style="text-align: left;">Resolución de quejas y sugerencias, consumos energéticos y accesibilidad.</td>
 </tr>
 </tbody>
 </table>
@@ -508,11 +519,11 @@ flowchart TD
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Lectura Operativa del Dashboard
+<span class="screen-reader-only">Note</span>Cómo leer el cuadro de indicadores
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Cada indicador contrasta las <strong>metas 2026–2027</strong> con las <strong>series históricas de la BUG (2017–2025)</strong> e identifica la disponibilidad real de los datos para ubicar con precisión las <strong>brechas de recogida local en el Colegio Máximo</strong>.</p>
+<p>Cada indicador compara las <strong>metas para 2026–2027</strong> con los <strong>datos históricos de la BUG (2017–2025)</strong> y señala si existen datos reales o no, para ver exactamente <strong>qué falta por medir en el Colegio Máximo</strong>.</p>
 </div>
 </div>
 

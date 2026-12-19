@@ -8,129 +8,140 @@ title: Objetivos, modelos de calidad y estructura del dashboard
 
 ## 1. Objetivos Institucionales y Estratégicos *(Estrategia BUG 2024–2031)*
 
-::: {style="display: flex; justify-content: center; width: 100%;"}
+::: {style="text-align: center;"}
 ```{mermaid}
-%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 12, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 50, 'padding': 16}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
-  SUB["<br/><b>Colegio Máximo (Subsistema Local)</b><br/>Integrado en la red BUG (Sistema Matriz)<br/>Facultades de Comunicación y Documentación y Odontología<br/>&nbsp;"]
+  SUB["<b>Colegio Máximo (Biblioteca local)</b><br/>Parte de la red BUG<br/>Com. y Documentación + Odontología"]
 
-  subgraph EJES ["Ejes Estratégicos BUG 2024–2031<br/>&nbsp;"]
+  subgraph F1 ["Docencia, investigación y formación"]
     direction TB
-    subgraph F1 ["Docencia, Investigación y Competencias<br/>&nbsp;"]
-      direction LR
-      E1["<b>Aprendizaje Transformador</b><br/>Leganto/PRADO + eficacia préstamo<br/>(domiciliario, intercampus y CBUA)"]
-      E2["<b>Generación de Conocimiento</b><br/>Rentabilidad recursos-e, DIGIBUG<br/>y acuerdos transformativos (OA)"]
-      E3["<b>Competencias Informacionales</b><br/>Cursos, a la carta y talleres<br/>eCampus (con/sin créditos)"]
-    end
-    subgraph F2 ["Espacios, Tecnología y Gobernanza<br/>&nbsp;"]
-      direction LR
-      E4["<b>Campus Singulares y Maker</b><br/>Silencio/estudio Odontología vs.<br/>TIC/colaboración Com./Doc. (Bibliomaker)"]
-      E5["<b>Equipamiento y Soporte</b><br/>PCs públicos, portátiles en préstamo<br/>y herramientas maker"]
-      E6["<b>Gobierno Excelente y Sostenible</b><br/>Eficiencia, reciclaje, islas ecológicas,<br/>accesibilidad inclusiva y mejora"]
-    end
+    E1["<b>Apoyo al estudio</b><br/>Leganto/PRADO y préstamo<br/>(casa, intercampus y CBUA)"]
+    E2["<b>Apoyo a la investigación</b><br/>Uso recursos digitales, DIGIBUG<br/>y publicación en abierto"]
+    E3["<b>Formación de usuarios</b><br/>Cursos, a la carta y talleres<br/>eCampus (con o sin créditos)"]
   end
 
-  SUB ==> EJES
+  subgraph F2 ["Espacios, equipos y sostenibilidad"]
+    direction TB
+    E4["<b>Espacios adaptados</b><br/>Silencio (Odontología) y trabajo<br/>colaborativo (Bibliomaker)"]
+    E5["<b>Equipos y tecnología</b><br/>PCs públicos, portátiles en préstamo<br/>y herramientas maker"]
+    E6["<b>Gestión eficiente y sostenible</b><br/>Reciclaje, islas ecológicas,<br/>accesibilidad y mejora continua"]
+  end
+
+  SUB --> F1
+  SUB --> F2
 
   style SUB fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style EJES fill:#ffffff,stroke:#90caf9,stroke-width:1px
-  style F1 fill:#f0f9eb,stroke:#67c23a,stroke-width:1px
-  style F2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:1px
+  style F1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style F2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style E1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style E2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style E3 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style E4 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style E5 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style E6 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
 ```
 :::
 
-| Eje Estratégico (BUG 2024–2031) | Despliegue Operativo en el Colegio Máximo y la BUG |
+| Eje Estratégico (BUG 2024–2031) | Cómo se aplica en el Colegio Máximo y la BUG |
 | :--- | :--- |
-| **Apoyo a la Enseñanza y el Aprendizaje** *(Aprendizaje Transformador)* | • Dinamizar consulta y disponibilidad de bibliografía recomendada (**Leganto** en **PRADO**).<br/>• Garantizar altos niveles de eficacia en préstamo domiciliario, intercampus y **CBUA**. |
-| **Apoyo a la Investigación y Ciencia Abierta** *(Generación de Conocimiento)* | • Rentabilizar inversión en colección electrónica (bases de datos, revistas y libros electrónicos).<br/>• Impulsar depósito y visibilidad en **DIGIBUG** y gestionar acuerdos transformativos de **Acceso Abierto**. |
-| **Innovación en Espacios y Servicios** *(Campus Singulares & Espacios Maker)* | • Adecuar instalaciones a perfiles distintos: silencio y estudio individual (**Odontología**) vs. espacios tecnológicos/colaborativos (**Bibliomaker Máximo**, **Comunicación y Documentación**).<br/>• Facilitar equipamiento y tecnología de apoyo (ordenadores públicos, portátiles en préstamo y herramientas *maker*). |
-| **Desarrollo de Competencias Informacionales** | • Ofertar formación variada (cursos programados, a la carta y talleres virtuales en **eCampus**, con y sin reconocimiento de créditos). |
-| **Modelo de Gobierno Excelente, Innovador y Sostenible** | • Asegurar eficiencia operativa, sostenibilidad ambiental y social (reciclaje, islas ecológicas y accesibilidad inclusiva) y mejora continua de la gestión. |
+| **Apoyo a la docencia y al estudio** | • Facilitar la consulta y disponibilidad de la bibliografía recomendada (**Leganto** en **PRADO**).<br/>• Mantener un buen funcionamiento del préstamo a casa, entre campus y **CBUA**. |
+| **Apoyo a la investigación y ciencia abierta** | • Aprovechar bien la inversión en recursos digitales (bases de datos, revistas y libros electrónicos).<br/>• Fomentar el depósito de trabajos en **DIGIBUG** y los acuerdos para publicar en abierto sin coste extra. |
+| **Innovación en espacios y servicios** | • Adaptar las zonas a cada facultad: silencio y estudio individual (**Odontología**) y espacios tecnológicos o colaborativos (**Bibliomaker Máximo**, **Comunicación y Documentación**).<br/>• Ofrecer ordenadores públicos, portátiles en préstamo y herramientas *maker*. |
+| **Formación de usuarios** | • Impartir cursos variados (programados, a la carta y talleres virtuales en **eCampus**, con y sin créditos). |
+| **Gestión eficiente y sostenible** | • Cuidar la eficiencia diaria, la sostenibilidad (reciclaje, islas ecológicas y accesibilidad) y la mejora continua. |
 
 ---
 
 ## 2. Modelos y Marcos de Evaluación de la Calidad
 
-::: {style="display: flex; justify-content: center; width: 100%;"}
+::: {style="text-align: center;"}
 ```{mermaid}
-%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 45}}}%%
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 12, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 50, 'padding': 16}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
-  MOD["<br/><b>Evaluación de la Calidad (BUG / Colegio Máximo)</b><br/>&nbsp;"]
+  MOD["<b>Evaluación de la Calidad (BUG / Colegio Máximo)</b>"]
 
-  subgraph FILA1 [" "]
-    direction LR
-    M1["<br/><b>A) ISO 9001:2015 y Ciclo PDCA</b><br/>Red certificada y auditada<br/>Planificar · Hacer · Verificar · Actuar<br/><i>(Alma, CDU / Ad Hoc Odontología)</i><br/>&nbsp;"]
-    M2["<br/><b>B) Modelo EFQM (Sello 600+)</b><br/>Embajadora de Excelencia<br/>Grupos de interés y benchmarking<br/>&nbsp;"]
+  subgraph FILA1 ["Normas y excelencia"]
+    direction TB
+    M1["<b>A) ISO 9001:2015 y ciclo PDCA</b><br/>Red certificada y auditada<br/>Planificar · Hacer · Verificar · Actuar<br/><i>(Alma, CDU y método propio de Odontología)</i>"]
+    M2["<b>B) Modelo EFQM (Sello 600+)</b><br/>Reconocimiento europeo<br/>Comparación con otras bibliotecas"]
   end
 
-  subgraph FILA2 [" "]
-    direction LR
-    M3["<br/><b>C) Calidad Percibida (Subjetiva)</b><br/>LibQUAL+ (Secaba Lab, desde 2007)<br/>Tótems (≥88% sat.) · Formación (≥4/5)<br/>y Carta de Servicios<br/>&nbsp;"]
-    M4["<br/><b>D) DeLone & McLean (SI)</b><br/>System, Information (CDU/Ad Hoc),<br/>Service, Use, User Satisfaction<br/>y Net Benefits<br/>&nbsp;"]
+  subgraph FILA2 ["Opinión y sistemas"]
+    direction TB
+    M3["<b>C) Opinión de los usuarios</b><br/>LibQUAL+ (Secaba Lab, desde 2007)<br/>Pantallas (≥88% sat.) · Cursos (≥4/5)<br/>y Carta de Servicios"]
+    M4["<b>D) Modelo DeLone & McLean</b><br/>Calidad del sistema, información,<br/>servicio, uso, satisfacción y resultados"]
   end
 
-  MOD --> FILA1 --> FILA2
+  MOD --> FILA1
+  MOD --> FILA2
 
   style MOD fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style FILA1 fill:none,stroke:none
-  style FILA2 fill:none,stroke:none
-  style M1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
-  style M2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
-  style M3 fill:#ffffff,stroke:#90caf9,stroke-width:2px
-  style M4 fill:#f4f4f5,stroke:#606266,stroke-width:2px
+  style FILA1 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style FILA2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style M1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style M2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style M3 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style M4 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
 ```
 :::
 
-| Pilar / Modelo | Componentes Clave y Aplicación |
+| Pilar / Modelo | Qué incluye y cómo se usa |
 | :--- | :--- |
-| **A) ISO 9001:2015 y Ciclo PDCA** | • Red de bibliotecas UGR certificada y auditada periódicamente.<br/>• **Planificar:** metas alineadas con **CMI** y **Carta de Servicios**.<br/>• **Hacer:** préstamo diario, mostrador y colección (**CDU** y método **Ad Hoc** para Odontología).<br/>• **Verificar:** evidencias locales (transacciones **Alma**, ocupación, encuestas).<br/>• **Actuar:** acciones correctivas de auditorías y no conformidades. |
-| **B) Modelo EFQM (Sello 600+)** | • Revalidación del **Sello de Excelencia Europea EFQM 600+** (*Embajadora de Excelencia*).<br/>• Enfoque holístico sobre grupos de interés (*Personas usuarias, Personal, Inversores, Reguladores, Partners y Sociedad*) y *benchmarking* con bibliotecas universitarias líderes. |
-| **C) Calidad Percibida (Subjetiva)** | • **LibQUAL+ (Secaba Lab):** anual desde **2007** en *Affect of Service* (histórico $\ge 8,30$ sobre 9), *Information Control* y *Library as Place*.<br/>• **Tótems presenciales:** satisfacción inmediata (histórico $\ge 88\%$ de visitantes satisfechos).<br/>• **Formación y Carta de Servicios:** evaluación formativa (meta $\ge 4,0$ sobre 5) y seguimiento de compromisos legales. |
-| **D) DeLone & McLean (Sistemas de Información)** | • Evalúa *System Quality*, *Information Quality* (destacando el rigor de clasificación/organización temática del **Colegio Máximo**), *Service Quality*, *Use*, *User Satisfaction* y *Net Benefits*. |
+| **A) ISO 9001:2015 y ciclo PDCA** | • Red de bibliotecas UGR certificada y revisada con auditorías.<br/>• **Planificar:** fijar metas según el cuadro de mando (**CMI**) y la **Carta de Servicios**.<br/>• **Hacer:** préstamo diario, atención en mostrador y orden de la colección (**CDU** y método propio para Odontología).<br/>• **Verificar:** recoger datos locales (préstamos en **Alma**, ocupación, encuestas).<br/>• **Actuar:** corregir los fallos detectados en auditorías. |
+| **B) Modelo EFQM (Sello 600+)** | • Renovación del **Sello de Excelencia Europea EFQM 600+**.<br/>• Evalúa a la biblioteca teniendo en cuenta a todos (usuarios, personal, responsables, proveedores y sociedad) y se compara con otras bibliotecas universitarias. |
+| **C) Opinión de los usuarios** | • **LibQUAL+ (Secaba Lab):** encuesta anual desde **2007** sobre trato del personal (histórico $\ge 8,30$ sobre 9), acceso a la información y el espacio.<br/>• **Pantallas de valoración en la sala:** satisfacción inmediata (histórico $\ge 88\%$ de usuarios satisfechos).<br/>• **Cursos y Carta de Servicios:** valoración de la formación (meta $\ge 4,0$ sobre 5) y cumplimiento de los compromisos públicos. |
+| **D) DeLone & McLean (Sistemas de Información)** | • Evalúa la calidad del sistema, la calidad de la información (donde el **Colegio Máximo** destaca por el orden de sus fondos), la calidad del servicio, el uso, la satisfacción y el beneficio final. |
 
 ---
 
 ## 3. Estructura del Dashboard de Indicadores *(CMI)*
 
-::: {style="display: flex; justify-content: center; width: 100%;"}
+::: {style="text-align: center;"}
 ```{mermaid}
-%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
+%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 12, 'bottom': 20}, 'nodeSpacing': 35, 'rankSpacing': 50, 'padding': 16}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
-  CMI["<br/><b>Dashboard de Indicadores (BUG / Colegio Máximo)</b><br/>Alineado con CMI / Scrumtegy · Metas 2026–2027 vs. Datos 2017–2025<br/>Señala disponibilidad real y brechas locales<br/>&nbsp;"]
+  CMI["<b>Cuadro de Indicadores (BUG / Colegio Máximo)</b><br/>Metas 2026–2027 vs. Datos 2017–2025<br/>Muestra dónde faltan datos locales"]
 
-  subgraph E13 ["Ejes 1 a 3: Circulación, Atención y Espacios<br/>&nbsp;"]
-    direction LR
-    X1["<b>1. Préstamo y Circulación</b><br/>Disp. bibliografía, satisfacción,<br/>éxito/tiempo PI/CBUA, dispositivos"]
-    X2["<b>2. Atención y Referencia</b><br/>Resolución 1.º contacto, valoración<br/>mostrador, plazos ticketing / Responde"]
-    X3["<b>3. Espacios y Tecnología</b><br/>Bibliomaker, PCs fijos/portátiles,<br/>% ocupación sala y satisfacción"]
+  subgraph E13 ["Ejes 1 a 3: Préstamo, atención y espacios"]
+    direction TB
+    X1["<b>1. Préstamo y circulación</b><br/>Bibliografía disponible, satisfacción,<br/>éxito/tiempo PI y CBUA, dispositivos"]
+    X2["<b>2. Atención y referencia</b><br/>Dudas resueltas en el acto, nota del<br/>mostrador y tiempos en La Biblioteca Responde"]
+    X3["<b>3. Espacios y tecnología</b><br/>Uso del Bibliomaker, PCs y portátiles,<br/>% ocupación de sala y satisfacción"]
   end
 
-  subgraph E46 ["Ejes 4 a 6: Formación, Investigación y Sostenibilidad<br/>&nbsp;"]
-    direction LR
-    X4["<b>4. Formación de Usuarios</b><br/>Asistencias/usuario,<br/>% cobertura y satisfacción"]
-    X5["<b>5. Recursos e Investigación</b><br/>Granatensis, digitalización,<br/>DIGIBUG, asesoría PDI, exclusividad"]
-    X6["<b>6. Sostenibilidad y Gestión</b><br/>Resolución quejas/sugerencias,<br/>consumos energéticos y accesibilidad"]
+  subgraph E46 ["Ejes 4 a 6: Formación, investigación y gestión"]
+    direction TB
+    X4["<b>4. Formación de usuarios</b><br/>Asistencias por usuario,<br/>cobertura y satisfacción"]
+    X5["<b>5. Recursos e investigación</b><br/>Uso de Granatensis, digitalización,<br/>DIGIBUG, apoyo al PDI y fondos únicos"]
+    X6["<b>6. Sostenibilidad y gestión</b><br/>Quejas y sugerencias resueltas,<br/>consumo energético y accesibilidad"]
   end
 
   CMI --> E13
   CMI --> E46
 
   style CMI fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style E13 fill:#f0f9eb,stroke:#67c23a,stroke-width:1px
-  style E46 fill:#fdf6ec,stroke:#e6a23c,stroke-width:1px
+  style E13 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
+  style E46 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
+  style X1 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style X2 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style X3 fill:#ffffff,stroke:#b3e19d,stroke-width:1px
+  style X4 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style X5 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
+  style X6 fill:#ffffff,stroke:#f3d19e,stroke-width:1px
 ```
 :::
 
-| Eje Temático | Indicadores Principales Incluidos |
+| Eje Temático | Indicadores principales incluidos |
 | :--- | :--- |
-| **1. Préstamo y Circulación** | Disponibilidad de bibliografía, satisfacción con el préstamo, tasa de éxito y tiempo en PI/CBUA, y préstamo de dispositivos. |
-| **2. Atención y Referencia** | Resolución en 1.º contacto, valoración del mostrador y plazos del servicio de *ticketing* / *La Biblioteca Responde*. |
-| **3. Espacios y Tecnología** | Utilización del **Bibliomaker**, ocupación de ordenadores fijos y portátiles, % de ocupación de sala y satisfacción con el espacio. |
-| **4. Formación de Usuarios** | Asistencias por usuario, % de cobertura y satisfacción formativa. |
-| **5. Recursos e Investigación** | Acciones en catálogo **Granatensis**, digitalización, depósitos en **DIGIBUG**, asesoramiento al PDI y exclusividad de colección. |
-| **6. Sostenibilidad y Gestión** | Resolución de quejas/sugerencias, consumos energéticos y accesibilidad inclusiva. |
+| **1. Préstamo y circulación** | Disponibilidad de bibliografía, satisfacción con el préstamo, tasa de éxito y tiempo en PI/CBUA, y préstamo de dispositivos. |
+| **2. Atención y referencia** | Dudas resueltas al momento, valoración del mostrador y tiempos de respuesta en *La Biblioteca Responde*. |
+| **3. Espacios y tecnología** | Uso del **Bibliomaker**, ocupación de ordenadores fijos y portátiles, % de ocupación de la sala y satisfacción con el espacio. |
+| **4. Formación de usuarios** | Asistencias por usuario, % de cobertura y satisfacción con los cursos. |
+| **5. Recursos e investigación** | Búsquedas en el catálogo **Granatensis**, digitalización, depósitos en **DIGIBUG**, apoyo al profesorado y fondos que solo tiene este centro. |
+| **6. Sostenibilidad y gestión** | Resolución de quejas y sugerencias, consumos energéticos y accesibilidad. |
 
 ::: {.callout-note appearance="simple"}
-## Lectura Operativa del Dashboard
-Cada indicador contrasta las **metas 2026–2027** con las **series históricas de la BUG (2017–2025)** e identifica la disponibilidad real de los datos para ubicar con precisión las **brechas de recogida local en el Colegio Máximo**.
+## Cómo leer el cuadro de indicadores
+Cada indicador compara las **metas para 2026–2027** con los **datos históricos de la BUG (2017–2025)** y señala si existen datos reales o no, para ver exactamente **qué falta por medir en el Colegio Máximo**.
 :::

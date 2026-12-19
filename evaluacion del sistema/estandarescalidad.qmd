@@ -101,6 +101,6 @@ flowchart TD
 | **7. Gestión de las relaciones** | Mapa de Alianzas, consorcios (**CBUA, REBIUN**), convenios sociales (**ONCE**, centros penitenciarios) y proveedores. | **Ambos**<br/>*(Marcos BUG / Acción local)* | ✅ **Aplicación activa:** Acuerdos formalizados, evaluación de resultados y proyectos conjuntos vigentes con el entorno. | Moreno Pascual (2016), págs. 89-90, 93-95, 97<br/>[Servicios](https://biblioteca.ugr.es/servicios) · [LibGuide](https://bibliotecaugr.libguides.com/maximo) |
 
 ::: {.callout-important appearance="simple"}
-## Hallazgo Crítico
+## Comentario Crítico
 Aunque la **BUG** demuestra una madurez institucional sólida (ISO 9001, EFQM 600+, CMI), existe un desfase entre lo que se declara y lo que se hace en el día a día en la unidad local (**Colegio Máximo**): principios como el **Liderazgo** y el **Compromiso de las personas** quedan documentados en el plano declarativo sin trasladarse efectivamente a la gestión diaria de la sala.
 :::

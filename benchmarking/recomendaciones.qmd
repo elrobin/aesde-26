@@ -1,0 +1,166 @@
+---
+text: Recomendaciones
+---
+
+---
+title: "Recomendaciones y plan de acción prioritario"
+---
+
+# **Recomendaciones y Plan de Acción Prioritario (PDCA)**
+
+## 1. Recomendaciones para la Estructura Organizativa
+
+::: {.grid .gap-3 .my-3}
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:8px;padding:14px 16px;height:100%;"}
+**1. Formalizar el organigrama local *(ISO 9001)***
+
+- Corrige el cumplimiento parcial de los apartados **5.3** y **7.1.2**.
+- Definir y documentar las funciones de las **5 personas** del equipo local: mostrador, **Bibliomaker Máximo**, colección, recogida de datos y formación.
+- Coordinar con la **Guía de Liderazgo** y la estructura de puestos de la **BUG**.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:14px 16px;height:100%;"}
+**2. Mayor autonomía en el seguimiento del CMI**
+
+- Hoy la **BUG** centraliza el **CMI / Scrumtegy** y el centro solo recoge datos.
+- Para usar los **20 indicadores en 2026–2027**, el Colegio Máximo debe revisar **mensualmente** sus propios datos: ocupación de sala, solicitudes no atendidas e incidencias en mostrador.
+- La **BUG** mantiene el análisis global anual.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#fdf6ec;border:2px solid #e6a23c;border-radius:8px;padding:14px 16px;height:100%;"}
+**3. Más participación en EM y GT de la BUG**
+
+- Integrar al equipo local en **Equipos de Mejora (EM)** y **Grupos de Trabajo (GT)**: Personas Usuarias, IA, Open Access y Comunicación.
+- Permite trasladar directamente a los **Planes de Mejora** las necesidades de **Comunicación y Documentación** y **Odontología**.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f4f4f5;border:2px solid #909399;border-radius:8px;padding:14px 16px;height:100%;"}
+**4. Responsabilidades en Campus Singulares**
+
+- La estrategia **2024–2031** y la inversión se deciden en **BUG/UGR**.
+- Establecer una **reunión anual** entre la dirección local y los dos **decanatos** para ajustar horarios, formación a la carta y **Bibliomaker** a exámenes y trabajos prácticos.
+:::
+:::
+:::
+
+---
+
+## 2. Recomendaciones para la Biblioteca y sus Servicios
+
+::: {.grid .gap-3 .my-3}
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:8px;padding:14px 16px;height:100%;"}
+**Datos propios en Alma / Granatensis y Secaba Lab**
+
+- Configurar informes en **Alma** separados por centro: bibliografía recomendada (**Leganto / PRADO**), éxito y plazos **PI / CBUA** y reservas locales (**352** registradas).
+- Pedir a **Secaba Lab** y a la **BUG** publicar **LibQUAL+** (*Affect of Service, Information Control, Library as Place*) y los tótems separados por biblioteca.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:14px 16px;height:100%;"}
+**Recogida sencilla en mostrador y QR**
+
+- **Registro diario en mostrador:** dudas resueltas en primer contacto, solicitudes de portátiles/dispositivos no atendidas por falta de stock y ocupación de los **170 puestos**.
+- **Encuestas QR:** breves en el mostrador y tras devolver equipos, para complementar los tótems generales de salida.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {style="background:#fdf6ec;border:2px solid #e6a23c;border-radius:8px;padding:14px 16px;height:100%;"}
+**Adaptar la sala *(Campus Singulares)***
+
+- Ratio favorable: **5,25** estudiantes/puesto (2023) vs. **8,63** en la **BUG**.
+- El problema no es falta de plazas, sino usos distintos: separar zonas de **silencio (Odontología)** de zonas tecnológicas y de grupo (**Bibliomaker / Com. y Doc.**) con mejor distribución y aislamiento acústico.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {style="background:#ffffff;border:2px solid #90caf9;border-radius:8px;padding:14px 16px;height:100%;"}
+**Colección propia y tecnología**
+
+- **60,05 % de exclusividad** (**17.359** de **28.906** títulos: **128** fondo antiguo y **290** series exclusivas).
+- Mantener el orden por **CDU** y método **Ad Hoc** (Odontología), impulsar el **Bibliomaker Máximo** y compensar menos PCs fijos con más **portátiles en préstamo**.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {style="background:#f4f4f5;border:2px solid #909399;border-radius:8px;padding:14px 16px;height:100%;"}
+**Accesibilidad y sostenibilidad**
+
+- Alineado con *Gobierno Excelente y Sostenible* y el *Plan General de Inclusión UGR*.
+- Revisar accesibilidad física y ayudas técnicas en los **489 m²**.
+- Seguir las medidas de reciclaje y ahorro energético del centro.
+:::
+:::
+:::
+
+---
+
+## 3. Plan de Acción Prioritario *(Ciclo PDCA)*
+
+::: {.callout-note appearance="simple"}
+Conecta el **Colegio Máximo** (**5 personas**, **489 m²**, **170 puestos**) con la **BUG / UGR** para resolver las carencias frente a la **ISO 9001** y alcanzar los objetivos del **Dashboard 2026–2027**.
+:::
+
+### Resumen de acciones según plazo y prioridad
+
+| Plazo | Prioridad | Fase PDCA | Acción | Responsable | Indicador / Evidencia |
+| :--- | :---: | :---: | :--- | :--- | :--- |
+| **Corto plazo** *(0–3 meses)* | **Alta** | **Planificar (Plan)** | Formalizar el organigrama local y definir funciones de las **5 personas** (mostrador, Bibliomaker, colección, formación y datos). | Colegio Máximo + BUG | Organigrama publicado y adaptado a los apartados **5.3** y **7.1.2** de la **ISO 9001**. |
+| **Corto plazo** *(0–3 meses)* | **Alta** | **Hacer (Do)** | Crear registros sencillos en mostrador: dudas resueltas en 1.º contacto, portátiles rechazados y ocupación diaria de los **170 puestos**. | Colegio Máximo | Registro diario en mostrador y encuestas breves con **QR** (escala 1–5). |
+| **Corto plazo** *(0–3 meses)* | **Media** | **Planificar (Plan)** | Organizar y señalizar los **489 m²**, separando silencio (**Odontología**) de zonas tecnológicas/grupo (**Com. y Doc. / Bibliomaker**). | Colegio Máximo | Plano de distribución y reducción de quejas por ruido y espacio. |
+| **Medio plazo** *(3–9 meses)* | **Alta** | **Verificar (Check)** | Separar los datos del Colegio Máximo en **Alma / Granatensis** y **Secaba Lab** (**Leganto/PRADO**, **PI/CBUA**, **LibQUAL+** y tótems). | BUG *(Estadística)* + Secaba Lab | Informes trimestrales del centro integrados en **CMI / Scrumtegy**. |
+| **Medio plazo** *(3–9 meses)* | **Media** | **Actuar (Act)** | Aumentar participación local en **EM** y **GT** de la **BUG** para trasladar necesidades de ambas facultades. | Colegio Máximo + BUG | Actas de participación en **EM/GT** y mejoras aplicadas en la biblioteca. |
+| **Medio plazo** *(3–9 meses)* | **Media** | **Hacer (Do)** | Reforzar recursos tecnológicos y actividades del **Bibliomaker Máximo**, compensando menos PCs fijos con más portátiles en préstamo y formación práctica. | BUG + Colegio Máximo | N.º de sesiones/usuarios del **Bibliomaker** y % de portátiles atendidos. |
+| **Largo plazo** *(9–18+ meses)* | **Media** | **Actuar (Act)** | Revisar accesibilidad física, ayudas técnicas y sostenibilidad (*Biblioteca Inclusiva*, señalización y energía en **489 m²**). | BUG / UGR + Colegio Máximo | Lista de comprobación de accesibilidad y seguimiento de energía y reciclaje. |
+| **Largo plazo** *(9–18+ meses)* | **Estratégica** | **Verificar (Check)** | Revisión anual del **Dashboard (CMI)**, comparando **2026–2027** con **2017–2025** para fijar nuevos objetivos. | BUG + Colegio Máximo | Informe anual de revisión por la dirección (**apartado 9.3 ISO 9001**). |
+
+---
+
+### Organización visual de las acciones por fase PDCA
+
+::: {.grid .gap-3 .my-3}
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:8px;padding:14px 16px;height:100%;"}
+**P — Planificar *(Plan)***
+
+- Corregir el cumplimiento parcial de los apartados **5.3** y **7.1.2** de la **ISO 9001** con un organigrama formal del Colegio Máximo.
+- Fijar una reunión anual con los decanatos de **Comunicación y Documentación** y **Odontología** para adaptar horarios, formación a la carta y **Bibliomaker** al calendario académico.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:14px 16px;height:100%;"}
+**D — Hacer *(Do)***
+
+- Activar los registros diarios en mostrador (1.º contacto, ocupación de **170 puestos**, portátiles no atendidos) y encuestas de satisfacción con **QR**.
+- Mantener el orden de la colección exclusiva (**60,05 %**; **17.359** títulos, **128** fondo antiguo y **290** publicaciones seriadas) con **CDU** y método **Ad Hoc**.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#fdf6ec;border:2px solid #e6a23c;border-radius:8px;padding:14px 16px;height:100%;"}
+**C — Verificar *(Check)***
+
+- Dar mayor participación al Colegio Máximo en el seguimiento del **CMI (Scrumtegy)**.
+- La **BUG** gestiona los datos generales; el centro revisa **mensualmente** sus propios indicadores y los informes específicos de **Alma** y **Secaba Lab**.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#fef0f0;border:2px solid #f56c6c;border-radius:8px;padding:14px 16px;height:100%;"}
+**A — Actuar *(Act)***
+
+- Convertir las diferencias frente a los objetivos **2026–2027**, más quejas y sugerencias, en medidas correctivas locales y propuestas para los **EM** de la **BUG** (**apartado 10.2 ISO 9001**).
+- Mejorar accesibilidad (*Biblioteca Inclusiva*) y separar la sala según ruido (**5,25** estudiantes/puesto vs. **8,63** BUG).
+:::
+:::
+:::

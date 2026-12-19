@@ -80,7 +80,7 @@ FRONTERA Y ALCANCE: 489 m² · 170 puestos · Colección libre · Certificado gl
 
 ---
 
-## Trazabilidad Normativa (ISO 9001) y Evidencias Empíricas
+## Comprobación de requisitos (ISO 9001) y Evidencias Empíricas
 
 ::: {.grid .gap-3 .my-3}
 ::: {.g-col-12}

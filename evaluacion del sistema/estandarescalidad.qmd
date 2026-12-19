@@ -102,5 +102,5 @@ flowchart TD
 
 ::: {.callout-important appearance="simple"}
 ## Hallazgo Crítico
-Aunque la **BUG** demuestra una madurez institucional sólida (ISO 9001, EFQM 600+, CMI), existe una **brecha de aterrizaje operativo** en la unidad local (**Colegio Máximo**): principios como el **Liderazgo** y el **Compromiso de las personas** quedan documentados en el plano declarativo sin trasladarse efectivamente a la gestión diaria de la sala.
+Aunque la **BUG** demuestra una madurez institucional sólida (ISO 9001, EFQM 600+, CMI), existe un desfase entre lo que se declara y lo que se hace en el día a día en la unidad local (**Colegio Máximo**): principios como el **Liderazgo** y el **Compromiso de las personas** quedan documentados en el plano declarativo sin trasladarse efectivamente a la gestión diaria de la sala.
 :::

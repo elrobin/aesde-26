@@ -1,9 +1,5 @@
 ---
-text: Recomendaciones
----
-
----
-title: "Recomendaciones y plan de acción prioritario"
+title: Recomendaciones
 ---
 
 # **Recomendaciones y Plan de Acción Prioritario (PDCA)**

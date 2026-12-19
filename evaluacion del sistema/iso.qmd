@@ -6,49 +6,65 @@ text: ISOs
 
 ## Arquitectura Sistémica y Ciclo PDCA (Colegio Máximo)
 
-::: {style="display: flex; justify-content: center;"}
-```{mermaid}
-%%{init: {'flowchart': {'subGraphTitleMargin': {'top': 10, 'bottom': 20}, 'nodeSpacing': 25, 'rankSpacing': 40}}}%%
-flowchart TD
-  ENT["<br/><b>ENTRADAS</b><br/>Presupuesto, 63 PCs, Bibliomaker,<br/>demandas usuarios y normativa<br/><i>(Decide: UGR / BUG)</i><br/>&nbsp;"]
+::: {.grid .gap-3 .align-items-center .my-3}
+::: {.g-col-12}
+::: {style="background:#f4f4f5;border:2px solid #909399;border-radius:8px;padding:12px 16px;text-align:center;"}
+**ENTRADAS** *(Decide: UGR / BUG)* — Presupuesto, 63 PCs, Bibliomaker, demandas de usuarios y normativa
+:::
+:::
 
-  subgraph FR ["FRONTERA Y ALCANCE: 489 m² · 170 puestos · Colección libre · Certificado global UGR<br/>&nbsp;"]
-    direction TB
-    LID["<br/><b>LIDERAZGO (Eje Central)</b><br/>Define BUG (Guía/Código Ético) → Ejecuta Colegio Máximo<br/>&nbsp;"]
-    
-    subgraph PDCA ["Ciclo Operativo PDCA<br/>&nbsp;"]
-      direction TB
-      subgraph R1 [" "]
-        direction LR
-        P["<br/><b>1. Planificar</b><br/>Estrategia 2024–31 +<br/>Turnos/Horarios locales<br/>&nbsp;"]
-        H["<br/><b>2. Hacer</b><br/>Préstamo, CDU/Ad Hoc,<br/>Granatensis, Bibliomaker<br/>&nbsp;"]
-      end
-      subgraph R2 [" "]
-        direction LR
-        A["<br/><b>4. Actuar</b><br/>Acciones correctoras,<br/>EM y Grupos Trabajo<br/>&nbsp;"]
-        V["<br/><b>3. Verificar</b><br/>CMI/Scrumtegy, LibQUAL<br/>y auditorías ISO 9001<br/>&nbsp;"]
-      end
-      P --> H
-      H --> V
-      V --> A
-      A --> P
-    end
+::: {.g-col-12}
+::: {style="text-align:center;font-weight:700;color:#4a90e2;margin:2px 0;"}
+⬇
+:::
+:::
 
-    LID --> PDCA
-  end
+::: {.g-col-12}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:10px;padding:16px;"}
+<div style="text-align:center;font-weight:700;color:#1d4ed8;margin-bottom:10px;">
+FRONTERA Y ALCANCE: 489 m² · 170 puestos · Colección libre · Certificado global UGR
+</div>
 
-  SAL["<br/><b>SALIDAS</b><br/>Usuarios atendidos, préstamos,<br/>formación, prototipos y Anuario<br/><i>(Emite Local / Consolida BUG)</i><br/>&nbsp;"]
+<div style="background:#fdf6ec;border:1.5px solid #e6a23c;border-radius:8px;padding:10px 14px;text-align:center;margin-bottom:12px;">
+<strong>LIDERAZGO (Eje Central)</strong> — Define BUG (Guía / Código Ético) → Ejecuta Colegio Máximo
+</div>
 
-  ENT ==> FR ==> SAL
+::: {.grid .gap-2}
+::: {.g-col-6 .g-col-md-3}
+::: {style="background:#ffffff;border:1.5px solid #90caf9;border-radius:8px;padding:10px;height:100%;text-align:center;"}
+**1. Planificar**<br/>Estrategia 2024–31 + Turnos/Horarios locales
+:::
+:::
+::: {.g-col-6 .g-col-md-3}
+::: {style="background:#ffffff;border:1.5px solid #90caf9;border-radius:8px;padding:10px;height:100%;text-align:center;"}
+**2. Hacer**<br/>Préstamo, CDU/Ad Hoc, Granatensis, Bibliomaker
+:::
+:::
+::: {.g-col-6 .g-col-md-3}
+::: {style="background:#ffffff;border:1.5px solid #90caf9;border-radius:8px;padding:10px;height:100%;text-align:center;"}
+**3. Verificar**<br/>CMI/Scrumtegy, LibQUAL y auditorías ISO 9001
+:::
+:::
+::: {.g-col-6 .g-col-md-3}
+::: {style="background:#ffffff;border:1.5px solid #90caf9;border-radius:8px;padding:10px;height:100%;text-align:center;"}
+**4. Actuar ↻**<br/>Acciones correctoras, EM y Grupos Trabajo
+:::
+:::
+:::
+:::
+:::
 
-  style FR fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style PDCA fill:#ffffff,stroke:#90caf9,stroke-width:1px
-  style R1 fill:none,stroke:none
-  style R2 fill:none,stroke:none
-  style LID fill:#fdf6ec,stroke:#e6a23c,stroke-width:1px
-  style ENT fill:#f4f4f5,stroke:#909399,stroke-width:1px
-  style SAL fill:#f0f9eb,stroke:#67c23a,stroke-width:1px
-```
+::: {.g-col-12}
+::: {style="text-align:center;font-weight:700;color:#67c23a;margin:2px 0;"}
+⬇
+:::
+:::
+
+::: {.g-col-12}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:12px 16px;text-align:center;"}
+**SALIDAS** *(Emite Local / Consolida BUG)* — Usuarios atendidos, préstamos, formación, prototipos y Anuario
+:::
+:::
 :::
 
 | Parte del Sistema | ¿Qué entra dentro del Colegio Máximo? | Decisión / Responsabilidad (UGR · BUG · Local) |
@@ -66,16 +82,30 @@ flowchart TD
 
 ## Trazabilidad Normativa (ISO 9001) y Evidencias Empíricas
 
-::: {style="display: flex; justify-content: center;"}
-```{mermaid}
-flowchart TD
-  EV["<b>Auditoría de Evidencias (Sesión 1 → ISO 9001)</b>"] --> OK["<b>✅ Conformidad Documental y de Resultados</b><br/>Cláusulas 4.2, 4.4, 5.1, 5.2, 7.2, 7.3, 8.1, 8.2.1, 8.4, 9.1, 9.3, 10.1–10.3<br/><i>(Carta Servicios BOJA, LibQUAL+, ISO 9001, EFQM 500+, CMI/Scrumtegy, DIGIBUG)</i>"]
-  EV --> NC["<b>🚨 NO CONFORMIDAD DETECTADA (Cláusula 5.3)</b><br/><i>Roles, responsabilidades y autoridades en la organización</i><br/>Ausencia de organigrama formal publicado o definición explícita<br/>de puestos y responsabilidades para la plantilla del Colegio Máximo"]
+::: {.grid .gap-3 .my-3}
+::: {.g-col-12}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:8px;padding:10px 16px;text-align:center;font-weight:700;color:#1d4ed8;"}
+Auditoría de Evidencias (Sesión 1 → ISO 9001)
+:::
+:::
 
-  style EV fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style OK fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
-  style NC fill:#fef0f0,stroke:#f56c6c,stroke-width:2px
-```
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:14px 18px;height:100%;"}
+**✅ Conformidad Documental y de Resultados**
+
+Cláusulas 4.2, 4.4, 5.1, 5.2, 7.2, 7.3, 8.1, 8.2.1, 8.4, 9.1, 9.3, 10.1–10.3  
+*(Carta Servicios BOJA, LibQUAL+, ISO 9001, EFQM 500+, CMI/Scrumtegy, DIGIBUG)*
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {style="background:#fef0f0;border:2px solid #f56c6c;border-radius:8px;padding:14px 18px;height:100%;"}
+**🚨 NO CONFORMIDAD DETECTADA (Cláusula 5.3)**
+
+*Roles, responsabilidades y autoridades en la organización*  
+Ausencia de organigrama formal publicado o definición explícita de puestos y responsabilidades para la plantilla del Colegio Máximo
+:::
+:::
 :::
 
 | Evidencia Analizada | Principio | Cláusula ISO 9001 | Tipología de Evidencia (Documento vs. Resultados) |

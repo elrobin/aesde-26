@@ -6,42 +6,51 @@ text: Flujos de trabajo
 
 ## Modelo de Análisis: De la Infraestructura al Impacto
 
-```{mermaid}
-flowchart LR
-  subgraph N1 [1. Nivel Técnico]
-    direction TB
-    T1[Infraestructura y Equipos]
-    T2[Ordenación Física y Software]
-  end
+::: {.grid .gap-3 .my-3}
+::: {.g-col-12 .g-col-md-4}
+::: {style="background:#f0f4f8;border:2px solid #4a90e2;border-radius:8px;padding:14px 16px;height:100%;"}
+**1. Nivel Técnico**  
+*Soporta al nivel semántico*
 
-  subgraph N2 [2. Nivel Semántico]
-    direction TB
-    S1[Lenguaje Documental / CDU]
-    S2[Claridad de Normas y Avisos]
-  end
+- Infraestructura y Equipos
+- Ordenación Física y Software
 
-  subgraph N3 [3. Nivel Efectivo]
-    direction TB
-    E1[Autonomía y Uso Real]
-    E2[Satisfacción y Retorno]
-  end
+**Mide:** `System Quality`
+:::
+:::
 
-  N1 -->|Soporta| N2 -->|Condiciona| N3
+::: {.g-col-12 .g-col-md-4}
+::: {style="background:#fdf6ec;border:2px solid #e6a23c;border-radius:8px;padding:14px 16px;height:100%;"}
+**2. Nivel Semántico**  
+*Condiciona al nivel efectivo*
 
-  N1 -.->|Mide| D1([System Quality])
-  N2 -.->|Mide| D2([Information Quality])
-  N3 -.->|Mide| D3([Use & User Satisfaction])
+- Lenguaje Documental / CDU
+- Claridad de Normas y Avisos
 
-  style N1 fill:#f0f4f8,stroke:#4a90e2,stroke-width:2px
-  style N2 fill:#fdf6ec,stroke:#e6a23c,stroke-width:2px
-  style N3 fill:#f0f9eb,stroke:#67c23a,stroke-width:2px
-```
+**Mide:** `Information Quality`
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {style="background:#f0f9eb;border:2px solid #67c23a;border-radius:8px;padding:14px 16px;height:100%;"}
+**3. Nivel Efectivo**  
+*Resultado observable*
+
+- Autonomía y Uso Real
+- Satisfacción y Retorno
+
+**Mide:** `Use & User Satisfaction`
+:::
+:::
+:::
 
 ---
 
 ## Bloque A: Flujos del Espacio Físico y Colección
 
+::: {style="text-align: center;"}
 ```{mermaid}
+%%{init: {'flowchart': {'nodeSpacing': 45, 'rankSpacing': 55, 'padding': 18}, 'themeVariables': {'fontSize': '22px'}}}%%
 flowchart TD
   U((Usuario en Sala)) --> F1[Flujo 1: Estanterías]
   U --> F2[Flujo 2: Puestos y TIC]
@@ -52,6 +61,7 @@ flowchart TD
   R1 -->|No| M[Derivación al Mostrador]
   R2 -->|No| A[Abandono de la Sala]
 ```
+:::
 
 | Flujo de Trabajo | Nivel Técnico (Fallo Físico/TIC) | Nivel Semántico (Fallo de Comprensión) | Nivel Efectivo (Impacto Conductual) |
 | :--- | :--- | :--- | :--- |
@@ -62,16 +72,19 @@ flowchart TD
 
 ## Bloque B: Flujos de Sistemas, Préstamo y Mediación
 
+::: {style="text-align: center;"}
 ```{mermaid}
-flowchart LR
-  OPAC[Flujo 4: Catálogo] -->|Localiza| PREST[Flujo 5: Préstamo]
-  MOST[Flujo 3: Mostrador] -->|Orienta| OPAC
+%%{init: {'flowchart': {'nodeSpacing': 40, 'rankSpacing': 55, 'padding': 18}, 'themeVariables': {'fontSize': '22px'}}}%%
+flowchart TD
+  MOST[Flujo 3: Mostrador] -->|Orienta| OPAC[Flujo 4: Catálogo]
   FORM[Flujo 6: Formación] -->|Capacita| OPAC
+  OPAC -->|Localiza| PREST[Flujo 5: Préstamo]
   
   PREST --> RES((Cumplimiento Plazos))
   MOST --> CONF((Confianza Usuario))
   FORM --> COMP((Competencia Info.))
 ```
+:::
 
 | Flujo de Trabajo | Nivel Técnico (Disponibilidad/Sistema) | Nivel Semántico (Lenguaje/Interfaz) | Nivel Efectivo (Resultado Final) |
 | :--- | :--- | :--- | :--- |
@@ -91,4 +104,3 @@ flowchart LR
 | **Calidad del Servicio** *(Service Quality)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Código Ético de la BUG y Reglamento / Derechos de Personas Usuarias |
 | **Uso / Intención de Uso** *(Use / Intention to Use)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Guía de Préstamo de la BUG y Normas de uso de instalaciones/equipos |
 | **Satisfacción del Usuario** *(User Satisfaction)* | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (Gestión de Quejas y Sugerencias) |
-  
